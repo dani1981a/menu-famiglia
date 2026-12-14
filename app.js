@@ -98,13 +98,63 @@
   }
 
   /* ---------- rendering: bilancio ---------- */
+  var STORE_SWAPS = 'menu.cambi';
+
+  function slotKey(week, idx, slot) { return toISO(addDays(weekStart(week), idx)) + '|' + slot; }
+
+  // ricetta effettiva di un pasto: quella scelta con "Cambia" oppure quella del piano
+  function mealId(week, idx, slot) {
+    var swaps = load(STORE_SWAPS, {});
+    var id = swaps[slotKey(week, idx, slot)];
+    return id && RICETTE[id] ? id : SETTIMANE[week].giorni[idx][slot];
+  }
+
   function weekMeals(i) {
     var out = [];
-    SETTIMANE[i].giorni.forEach(function (g) {
-      if (g.pranzo) out.push(g.pranzo);
-      if (g.cena) out.push(g.cena);
+    SETTIMANE[i].giorni.forEach(function (g, idx) {
+      if (g.pranzo) out.push(mealId(i, idx, 'pranzo'));
+      if (g.cena) out.push(mealId(i, idx, 'cena'));
     });
     return out;
+  }
+
+  function mainProt(id) {
+    var p = RICETTE[id].prot.filter(function (x) { return x !== 'salumi'; });
+    return p[0] || 'salumi';
+  }
+
+  // equivalenti: stessa fonte principale di proteine, non già presenti nella settimana,
+  // e in settimana solo piatti veloci. Si include sempre l'originale per poter tornare indietro.
+  function swapPool(week, idx, slot) {
+    var original = SETTIMANE[week].giorni[idx][slot];
+    var current = mealId(week, idx, slot);
+    var used = weekMeals(week);
+    var weekday = idx < 5;
+    var prot = mainProt(original);
+    var pool = Object.keys(RICETTE).filter(function (id) {
+      if (id === original) return true;
+      if (mainProt(id) !== prot) return false;
+      if (id !== current && used.indexOf(id) !== -1) return false;
+      if (weekday && RICETTE[id].tempo > 40) return false;
+      return true;
+    });
+    pool.sort();
+    return { pool: pool, original: original, current: current };
+  }
+
+  function swapMeal(week, idx, slot) {
+    var s = swapPool(week, idx, slot);
+    var next = s.pool[(s.pool.indexOf(s.current) + 1) % s.pool.length];
+    var swaps = load(STORE_SWAPS, {});
+    if (next === s.original) delete swaps[slotKey(week, idx, slot)];
+    else swaps[slotKey(week, idx, slot)] = next;
+    var keys = Object.keys(swaps).sort();
+    while (keys.length > 80) delete swaps[keys.shift()];
+    save(STORE_SWAPS, swaps);
+    renderAll();
+    var btn = document.querySelector('[data-swap="' + idx + '-' + slot + '"]');
+    if (btn) btn.focus();
+    $('live').textContent = (slot === 'pranzo' ? 'Pranzo' : 'Cena') + ' di ' + GIORNI[idx] + ': ' + RICETTE[next].nome;
   }
 
   function renderBalance() {
@@ -130,9 +180,11 @@
   /* ---------- rendering: giorni ---------- */
   function costString(n) { return new Array(n + 1).join('€'); }
 
-  function mealButton(label, id) {
+  function mealButton(label, week, idx, slot) {
+    var id = mealId(week, idx, slot);
     var r = RICETTE[id];
-    return el('button', {
+    var changed = id !== SETTIMANE[week].giorni[idx][slot];
+    var main = el('button', {
       type: 'button',
       class: 'meal',
       'aria-haspopup': 'dialog',
@@ -140,12 +192,22 @@
     }, [
       el('span', { class: 'emoji', 'aria-hidden': 'true', text: r.emoji }),
       el('span', {}, [
-        el('span', { class: 'label', text: label }),
+        el('span', { class: 'label', text: label + (changed ? ' · cambiato' : '') }),
         el('span', { class: 'name', text: r.nome }),
         el('span', { class: 'mini', text: r.tempo + ' min · ' + costString(r.costo) })
       ]),
       el('span', { class: 'go', 'aria-hidden': 'true', text: '›' })
     ]);
+    var alt = swapPool(week, idx, slot).pool.length > 1;
+    var swap = el('button', {
+      type: 'button',
+      class: 'swap',
+      'data-swap': idx + '-' + slot,
+      disabled: !alt,
+      'aria-label': alt ? 'Cambia ' + label.toLowerCase() + ' di ' + GIORNI[idx] + ' con un piatto equivalente' : 'Nessun piatto equivalente disponibile',
+      onclick: function () { swapMeal(week, idx, slot); }
+    }, [el('span', { 'aria-hidden': 'true', text: '⇄' }), el('span', { class: 'swap-t', 'aria-hidden': 'true', text: 'Cambia' })]);
+    return el('div', { class: 'meal-row' }, [main, swap]);
   }
 
   function renderDays() {
@@ -160,8 +222,8 @@
       var day = el('article', { class: 'day' + (isToday ? ' today' : '') }, [
         el('div', { class: 'day-head' }, [title, el('span', { class: 'date', text: fmtShort(date) })])
       ]);
-      if (g.pranzo) day.appendChild(mealButton('Pranzo', g.pranzo));
-      if (g.cena) day.appendChild(mealButton('Cena', g.cena));
+      if (g.pranzo) day.appendChild(mealButton('Pranzo', state.week, idx, 'pranzo'));
+      if (g.cena) day.appendChild(mealButton('Cena', state.week, idx, 'cena'));
       box.appendChild(day);
     });
   }
