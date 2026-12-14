@@ -79,7 +79,7 @@ const RICETTE = {
   "ingr": [
    [
     "Petto di pollo a fettine",
-    400,
+    350,
     "g",
     "c"
    ],
@@ -109,7 +109,7 @@ const RICETTE = {
    ],
    [
     "Burro",
-    20,
+    30,
     "g",
     "l"
    ],
@@ -126,20 +126,20 @@ const RICETTE = {
     "v"
    ]
   ],
-  "dispensa": "olio extravergine, sale, pepe, aglio, dado vegetale",
+  "dispensa": "olio extravergine, sale, pepe, aglio",
   "passi": [
-   "Accendi il forno a 220 gradi ventilato. Sbuccia le patate, tagliale a tocchetti di 2 cm e sciacquale sotto l'acqua fredda per togliere l'amido in eccesso, poi asciugale bene con un canovaccio: da asciutte diventano croccanti.",
-   "Metti le patate su una teglia con 3 cucchiai di olio, sale, due spicchi d'aglio in camicia e un ciuffo di rosmarino tritato grossolanamente. Mescola con le mani e inforna per 30-35 minuti, girandole a meta' cottura. Sono pronte quando sono dorate fuori e morbide se le punzecchi con una forchetta.",
-   "Porta a bollore una pentola d'acqua salata. Spunta i fagiolini e lessali per 8-10 minuti, finche' si lasciano mordere ma non sono piu' croccanti. Scolali e tienili da parte con un filo d'olio e una grattata di scorza di limone.",
-   "Se le fettine di pollo sono spesse, appiattiscile con un batticarne o il fondo di un pentolino fino a circa 5 mm: cuoceranno in fretta e resteranno tenere. Salale leggermente.",
-   "Spremi i limoni (circa 100 ml di succo) e filtra il succo. Passa le fettine nella farina da entrambi i lati e scuoti via l'eccesso, altrimenti la salsa verra' pastosa.",
-   "Scalda in una larga padella antiaderente 2 cucchiai d'olio e meta' del burro a fuoco medio-alto. Rosola le fettine 2 minuti per lato, poche alla volta per non abbassare la temperatura, finche' sono dorate. Toglile dal fuoco su un piatto.",
-   "Nella stessa padella, a fuoco medio, versa il succo di limone con 50 ml di acqua e un pizzico di dado sciolto: raschia il fondo con un cucchiaio di legno per recuperare i succhi di cottura. Lascia ridurre 2 minuti.",
-   "Spegni il fuoco, aggiungi il burro rimasto e mescola per far diventare la salsa lucida e leggermente cremosa. Rimetti le scaloppine nella salsa per 1 minuto girandole, cosi' si insaporiscono ma non si asciugano.",
-   "Cospargi con prezzemolo tritato e un po' di scorza di limone e servi subito con le patate e i fagiolini."
+   "Accendi il forno a 220 gradi ventilato. Sbuccia le patate, tagliale a tocchetti di 2 cm, sciacquale e asciugale a fondo con un canovaccio: se restano bagnate non diventano croccanti.",
+   "Condisci le patate in teglia con 3 cucchiai d'olio, sale, due spicchi d'aglio in camicia e rosmarino tritato. Infornale per 30-35 minuti girandole a meta': devono essere dorate fuori e tenere dentro.",
+   "Porta a bollore una pentola d'acqua salata. Spunta i fagiolini e lessali 8-10 minuti, finche' si lasciano mordere senza essere duri. Scolali e condiscili con un filo d'olio e un po' di scorza di limone.",
+   "Spremi un limone e filtra il succo: ne servono circa 40 ml. Se le fettine di pollo sono spesse, schiacciale con un batticarne fino a 4-5 mm cosi' cuociono in pochi minuti e restano morbide. Salale appena.",
+   "Passa le fettine nella farina da entrambi i lati e scuoti bene l'eccesso: uno strato sottile e' sufficiente, troppa farina rende la salsa collosa.",
+   "Sciogli il burro in una padella larga a fuoco basso, poi alza leggermente la fiamma e rosola le fettine per circa 2 minuti per lato, poche alla volta, finche' sono dorate. La carne di pollo richiede un minuto in piu' rispetto al vitello della ricetta originale.",
+   "Abbassa il fuoco, versa il succo di limone sulle scaloppine e cuoci 2-3 minuti girandole una volta, finche' il fondo di cottura si lega e forma una salsina lucida. Se si restringe troppo aggiungi un cucchiaio d'acqua calda.",
+   "Controlla la cottura tagliando la fettina piu' spessa: dentro deve essere bianca e asciutta, senza parti rosate. Spegni e cospargi con prezzemolo tritato.",
+   "Impiatta le scaloppine con la salsa, le patate croccanti e i fagiolini, e servi subito."
   ],
-  "nota": "Per la bimba taglia le scaloppine a striscioline e lascia la scorza di limone a parte per chi la gradisce. I fagiolini si possono lessare anche la sera prima.",
-  "varianti": "Variante economica: usa fesa di tacchino al posto del petto di pollo. Per i bambini: impana le fettine con uovo e pangrattato e cuocile in forno insieme alle patate.",
+  "nota": "Adattamento mio: la ricetta ufficiale usa fettine di vitello (430 g per 4, 50 g di succo di limone, 40 g di burro), qui sono sostituite da petto di pollo e le dosi sono ridotte a 3 persone. Patate e fagiolini sono un contorno aggiunto da me. Per la bimba taglia le scaloppine a striscioline.",
+  "varianti": "Variante economica: fesa di tacchino al posto del pollo. Per i bambini: cuoci le fettine con pangrattato e uovo, oppure lasciale al naturale con meno limone.",
   "fonte": {
    "nome": "GialloZafferano - Scaloppine al limone",
    "url": "https://ricette.giallozafferano.it/Scaloppine-al-limone.html"
@@ -166,14 +166,14 @@ const RICETTE = {
   },
   "ingr": [
    [
-    "Bistecche di maiale (lonza o arista)",
-    450,
+    "Bistecche di maiale sottili (lonza o arista)",
+    350,
     "g",
     "c"
    ],
    [
     "Passata di pomodoro",
-    400,
+    300,
     "ml",
     "d"
    ],
@@ -190,13 +190,7 @@ const RICETTE = {
     "v"
    ],
    [
-    "Capperi sotto sale",
-    1,
-    "pz",
-    "d"
-   ],
-   [
-    "Prezzemolo",
+    "Basilico",
     1,
     "mazzetto",
     "v"
@@ -210,18 +204,18 @@ const RICETTE = {
   ],
   "dispensa": "olio extravergine, sale, pepe, aglio, origano, aceto o limone per l'insalata",
   "passi": [
-   "Accendi il forno a 220 gradi ventilato. Pela le patate, tagliale a spicchi regolari, sciacquale e asciugale bene. Condiscile in teglia con olio, sale e rosmarino tritato.",
-   "Inforna le patate per 30-35 minuti, girandole una volta. Dovranno risultare dorate e croccanti ai bordi.",
-   "Intanto prepara il sugo: in una padella ampia scalda 2 cucchiai d'olio con 2 spicchi d'aglio schiacciati a fuoco dolce per 1 minuto, senza farli bruciare.",
-   "Versa la passata, aggiungi un pizzico di sale e un cucchiaino di origano e cuoci a fuoco medio per 10 minuti, finche' il sugo si restringe e perde l'acidita'. Se usi i capperi, sciacquali bene e uniscili ora, tritati.",
-   "Mentre il sugo cuoce, togli le bistecche dal frigo e incidi con dei piccoli tagli il bordo di grasso, cosi' non si arricciano in cottura. Asciugale con carta da cucina.",
-   "Scalda una padella a parte con un filo d'olio a fuoco vivace e rosola le bistecche 2 minuti per lato, finche' sono ben colorate. Il maiale e' magro e diventa stopposo se cotto troppo.",
-   "Trasferisci le bistecche nel sugo, abbassa la fiamma e cuoci coperto per 8-10 minuti girandole a meta': sono pronte quando il cuore non e' piu' rosato e la carne cede alla pressione di un dito.",
-   "Spegni, spolvera con prezzemolo tritato e lascia riposare 2 minuti coperto. Condisci l'insalata con olio, sale e un goccio di limone.",
-   "Servi le bistecche con il loro sugo, le patate e l'insalata: il sugo e' perfetto per la scarpetta."
+   "Accendi il forno a 220 gradi ventilato. Pela le patate, tagliale a spicchi, sciacquale, asciugale e condiscile in teglia con olio, sale e rosmarino tritato.",
+   "Inforna le patate per 30-35 minuti, mescolandole a meta' cottura, fino a quando sono dorate e croccanti.",
+   "Prepara la carne: metti le fettine tra due fogli di carta forno e battile con un batticarne fino a circa 3-4 mm di spessore. Taglia con le forbici il bordo di grasso in qualche punto cosi' non si arricciano in cottura.",
+   "Scalda 3 cucchiai d'olio in una padella ampia con 2 spicchi d'aglio in camicia a fuoco basso per un minuto, finche' l'olio si profuma. Non devono scurire.",
+   "Versa la passata, aggiungi sale e un cucchiaino d'origano e lascia sobbollire a fuoco basso per 15 minuti, mescolando ogni tanto, finche' il sugo e' denso e perde l'acidita'.",
+   "Sistema le fettine nel sugo in un solo strato e cuocile circa 3 minuti per lato, rigirandole con delicatezza. Il maiale e' magro: se cuoce troppo diventa asciutto, quindi fermati appena il centro non e' piu' rosato.",
+   "Togli l'aglio, spegni e aggiungi qualche foglia di basilico spezzettata con le mani. Lascia riposare 2 minuti con il coperchio.",
+   "Condisci l'insalata con olio, sale e un goccio di limone o aceto.",
+   "Servi la carne con tanto sugo, le patate arrosto e l'insalata fresca: il sugo e' ottimo per fare la scarpetta."
   ],
-  "nota": "Per la bimba taglia la carne a pezzetti e servi il sugo ben morbido, senza capperi. Le patate possono andare in forno mentre prepari tutto il resto.",
-  "varianti": "Variante economica: usa fettine di lonza sottili (5 minuti nel sugo). Per i bambini: aggiungi una fetta di mozzarella sopra la carne negli ultimi 2 minuti con il coperchio.",
+  "nota": "Adattamento mio: la ricetta ufficiale (Carne alla pizzaiola, 400 g di fettine di vitello e 400 g di passata per 4) usa il vitello; qui le fettine sono di maiale e le dosi sono ridotte a 3 persone. Le patate in forno sono un contorno aggiunto da me. Per la bimba servi il sugo ben morbido.",
+  "varianti": "Variante economica: usa fettine di lonza o fesa di tacchino. Per i bambini: aggiungi una fetta di mozzarella sulla carne per gli ultimi 2 minuti.",
   "fonte": {
    "nome": "GialloZafferano - Carne alla pizzaiola",
    "url": "https://ricette.giallozafferano.it/Carne-alla-pizzaiola.html"
@@ -239,78 +233,66 @@ const RICETTE = {
   "macro": {
    "p": "Lenticchie e Parmigiano",
    "c": "Patate e crostoni di pane",
-   "v": "Carote, sedano e spinaci"
+   "v": "Porro e pomodorini"
   },
   "ingr": [
    [
     "Lenticchie secche piccole",
-    200,
+    190,
     "g",
     "d"
    ],
    [
-    "Carote",
-    2,
+    "Porro",
+    1,
     "pz",
     "v"
    ],
    [
-    "Sedano",
-    2,
-    "costa",
-    "v"
-   ],
-   [
     "Patate",
-    200,
+    190,
     "g",
     "v"
    ],
    [
-    "Spinaci surgelati",
-    150,
+    "Pomodorini",
+    135,
     "g",
-    "s"
+    "v"
    ],
    [
-    "Passata di pomodoro",
-    60,
-    "ml",
-    "d"
+    "Alloro",
+    2,
+    "foglia",
+    "v"
    ],
    [
     "Pane",
-    150,
+    120,
     "g",
     "d"
    ],
    [
     "Parmigiano",
-    30,
+    20,
     "g",
     "l"
-   ],
-   [
-    "Rosmarino",
-    1,
-    "mazzetto",
-    "v"
    ]
   ],
-  "dispensa": "olio extravergine, sale, pepe, aglio, cipolla, dado vegetale",
+  "dispensa": "olio extravergine, sale, pepe, origano, curcuma in polvere (3/4 di cucchiaino)",
   "passi": [
-   "Metti le lenticchie in un colino e sciacquale sotto l'acqua corrente controllando che non ci siano sassolini. Le lenticchie piccole non richiedono ammollo.",
-   "Prepara il soffritto: trita finemente mezza cipolla, le carote e il sedano. Falli appassire in una pentola capiente con 3 cucchiai d'olio a fuoco medio-basso per 6-7 minuti, mescolando, finche' sono morbidi e profumati.",
-   "Unisci le patate a cubetti da 1 cm e la passata, mescola un minuto, poi versa le lenticchie e 1,2 litri di acqua calda con mezzo cucchiaino di dado vegetale.",
-   "Porta a bollore, abbassa la fiamma, aggiungi un rametto di rosmarino e cuoci a coperchio socchiuso per 25-30 minuti. Non salare troppo presto: il sale a inizio cottura indurisce le bucce.",
-   "Nel frattempo accendi il forno a 200 gradi. Taglia il pane a cubetti o fette, condiscilo con olio, sale e uno spicchio d'aglio schiacciato e fallo tostare 8-10 minuti finche' e' dorato e croccante.",
-   "Dopo 20 minuti di cottura aggiungi gli spinaci surgelati direttamente nella zuppa: bastano 8-10 minuti per scongelarli e cuocerli.",
-   "Assaggia una lenticchia: deve essere tenera ma non sfatta. Regola di sale e pepe. Se la zuppa e' troppo liquida, cuoci a pentola scoperta per qualche minuto.",
-   "Per una consistenza piu' cremosa, togli il rosmarino e frulla con il minipimer 3-4 mestoli di zuppa direttamente nella pentola, poi mescola.",
-   "Servi nelle ciotole con un filo d'olio crudo, una spolverata di Parmigiano e i crostoni a parte, cosi' restano croccanti."
+   "Sciacqua le lenticchie in un colino sotto l'acqua corrente e controlla che non ci siano sassolini. Le lenticchie piccole non hanno bisogno di ammollo.",
+   "Pulisci il porro, elimina la parte verde piu' dura e affettalo a rondelle sottili. Sbuccia le patate e tagliale a dadini di 1 cm. Dimezza i pomodorini.",
+   "In una pentola capiente scalda 3 cucchiai d'olio a fuoco medio-basso e fai appassire il porro per 4-5 minuti, finche' e' morbido e trasparente.",
+   "Aggiungi le patate, le lenticchie, 2 foglie di alloro, la curcuma e 750 ml d'acqua. Porta a bollore, poi abbassa la fiamma e cuoci a fuoco medio-basso con coperchio per 25-30 minuti.",
+   "Quando mancano 10 minuti aggiungi i pomodorini e un pizzico di sale: salare piu' tardi aiuta le lenticchie a mantenersi tenere.",
+   "Intanto accendi il forno a 200 gradi ventilato. Taglia il pane a cubotti, condiscilo con olio, un pizzico di sale e origano e tostalo per circa 8 minuti, finche' e' dorato e croccante.",
+   "Assaggia le lenticchie: devono essere morbide ma non spappolate. Togli l'alloro e, se vuoi una consistenza piu' cremosa, frulla un paio di mestoli di zuppa con il minipimer e rimettili nella pentola.",
+   "Se la zuppa e' troppo liquida, cuoci ancora 3-4 minuti a pentola scoperta; se troppo densa, allunga con acqua calda.",
+   "Servi nelle ciotole con un filo d'olio a crudo, una spolverata di Parmigiano, pepe e i crostoni a parte, cosi' restano croccanti."
   ],
-  "nota": "Per la bimba frulla di piu' la zuppa e servila tiepida con i crostoni a stuzzichino. Avanza bene: il giorno dopo e' ancora piu' buona, ma allungala con un po' d'acqua.",
-  "varianti": "Variante economica: sostituisci gli spinaci con una carota in piu'. Per i bambini: aggiungi pastina piccola negli ultimi 8 minuti e passa tutta la zuppa.",
+  "nota": "Dosi e verdure (porro, patate, pomodorini, curcuma, alloro) seguono la ricetta ufficiale, ridotte a 3 persone; il Parmigiano e' un'aggiunta mia per completare le proteine. Per la bimba frulla piu' zuppa e servila tiepida, con i crostoni a stuzzichino.",
+  "varianti": "Variante economica: sostituisci il porro con la cipolla. Per i bambini: aggiungi pastina piccola negli ultimi 8 minuti e passa tutta la zuppa.",
   "fonte": {
    "nome": "GialloZafferano - Zuppa di lenticchie",
    "url": "https://ricette.giallozafferano.it/Zuppa-di-lenticchie.html"
@@ -338,38 +320,32 @@ const RICETTE = {
   "ingr": [
    [
     "Filetti di merluzzo surgelati",
-    500,
+    450,
     "g",
     "s"
    ],
    [
     "Passata di pomodoro",
-    300,
+    450,
     "ml",
     "d"
    ],
    [
-    "Pomodorini",
-    200,
-    "g",
-    "v"
-   ],
-   [
     "Patate",
-    500,
+    400,
     "g",
     "v"
    ],
    [
-    "Olive nere denocciolate",
-    40,
+    "Farina",
+    50,
     "g",
     "d"
    ],
    [
-    "Capperi sotto sale",
-    1,
-    "pz",
+    "Vino bianco secco",
+    30,
+    "ml",
     "d"
    ],
    [
@@ -385,22 +361,22 @@ const RICETTE = {
     "v"
    ]
   ],
-  "dispensa": "olio extravergine, sale, pepe, aglio, cipolla, peperoncino se gradito",
+  "dispensa": "olio extravergine, sale, pepe, aglio, cipolla",
   "passi": [
-   "Fai scongelare i filetti di merluzzo in frigo dalla sera prima (oppure sigillati in acqua fredda per 30 minuti). Tamponali con carta da cucina: l'acqua in eccesso renderebbe il sugo slavato.",
-   "Pela le patate, tagliale a cubetti di 2 cm e lessale in acqua salata per 12-15 minuti, finche' si infilzano facilmente con la forchetta. Scolale e tienile da parte.",
-   "In una padella larga a bordi alti scalda 3 cucchiai d'olio con 2 spicchi d'aglio schiacciati e un pezzetto di peperoncino, a fuoco dolce per 1-2 minuti.",
-   "Aggiungi i pomodorini tagliati a meta' e cuocili a fuoco vivace per 3 minuti finche' si ammorbidiscono, poi versa la passata e un mestolino d'acqua. Cuoci 10 minuti a fiamma media.",
-   "Unisci le olive e i capperi ben sciacquati dal sale. Assaggia prima di aggiustare di sale: capperi e olive sono gia' salati.",
-   "Infarina leggermente i filetti per non farli sfaldare e adagiali nel sugo senza sovrapporli troppo. Cuoci a fuoco dolce e coperchio socchiuso per 8-10 minuti, girandoli una sola volta con delicatezza.",
-   "Aggiungi le patate lesse nel sugo negli ultimi 3 minuti per farle insaporire. Il pesce e' cotto quando la polpa e' bianca e si separa in lamelle sotto la forchetta.",
-   "Spegni, cospargi con abbondante prezzemolo tritato e un filo d'olio a crudo. Lascia riposare 2 minuti coperto.",
-   "Servi con l'insalata condita con olio e limone, e del pane per la scarpetta."
+   "Scongela i filetti in frigo la sera prima, oppure sigillati in acqua fredda per 30 minuti. Tamponali con carta da cucina: l'acqua in eccesso allunga i tempi e annacqua il sugo.",
+   "Sbuccia le patate e tagliale a cubetti di 1,5 cm. Lessale in acqua salata per circa 8 minuti, finche' sono quasi tenere, poi scolale: finiranno di cuocere nel sugo.",
+   "Trita fine mezza cipolla. In una padella larga con 3 cucchiai d'olio falla appassire a fuoco dolce con uno spicchio d'aglio per 3-4 minuti, finche' e' trasparente.",
+   "Versa la passata, sala leggermente e cuoci a fuoco medio per 15 minuti circa, mescolando ogni tanto, finche' il sugo si addensa.",
+   "Mentre il sugo cuoce, taglia i filetti a pezzi grandi e infarinali leggermente da ogni lato, scuotendo l'eccesso: la farina aiuta il pesce a non sfaldarsi e rende il sugo piu' vellutato.",
+   "Rosola i pezzi di pesce in una padella a parte con un filo d'olio per 1 minuto per lato, poi sfuma con il vino bianco e lascia evaporare per 30 secondi.",
+   "Trasferisci il pesce nel sugo, aggiungi le patate e cuoci a fuoco dolce con coperchio socchiuso per 10-12 minuti, girando una sola volta e con molta delicatezza. Il merluzzo e' cotto quando la polpa e' bianca e si separa in lamelle.",
+   "Spegni, spolvera con abbondante prezzemolo tritato e un filo d'olio crudo e lascia riposare 2 minuti.",
+   "Servi con l'insalata condita con olio e limone e del pane per la scarpetta."
   ],
-  "nota": "Per la bimba controlla con attenzione che non ci siano lische e togli le olive dal suo piatto. Il piatto e' ancora migliore il giorno dopo: si puo' preparare in anticipo e scaldare.",
-  "varianti": "Variante economica: usa il nasello surgelato al posto del merluzzo. Per i bambini: salta il peperoncino, le olive e i capperi.",
+  "nota": "Adattamento mio per cena feriale: la ricetta ufficiale e' un baccala' alla livornese (600 g di baccala' dissalato e 800 g di pelati per 4) con circa 55 minuti di cottura; qui uso merluzzo surgelato, che cuoce in meta' tempo, e passata di pomodoro. Controlla bene che non ci siano lische nel piatto della bimba.",
+  "varianti": "Variante economica: usa il nasello surgelato. Variante classica: aggiungi 30 g di olive nere e un cucchiaio di capperi dissalati (non per la bimba).",
   "fonte": {
-   "nome": "GialloZafferano - Baccalà alla livornese",
+   "nome": "GialloZafferano - Baccala' alla livornese",
    "url": "https://ricette.giallozafferano.it/Baccala-alla-livornese.html"
   }
  },
@@ -414,69 +390,64 @@ const RICETTE = {
   ],
   "macro": {
    "p": "Tonno sott'olio",
-   "c": "Pasta",
+   "c": "Spaghetti",
    "v": "Zucchine e pomodorini"
   },
   "ingr": [
    [
-    "Pasta corta",
-    280,
+    "Spaghetti",
+    240,
     "g",
     "d"
    ],
    [
     "Zucchine",
-    400,
-    "g",
-    "v"
-   ],
-   [
-    "Pomodorini",
     300,
     "g",
     "v"
    ],
    [
+    "Pomodorini",
+    250,
+    "g",
+    "v"
+   ],
+   [
     "Tonno sott'olio",
-    160,
+    240,
     "g",
     "d"
    ],
    [
-    "Limone",
-    1,
-    "pz",
-    "v"
-   ],
-   [
-    "Prezzemolo",
+    "Timo",
     1,
     "mazzetto",
     "v"
    ],
    [
-    "Parmigiano",
-    20,
-    "g",
-    "l"
+    "Olio di arachide per friggere",
+    250,
+    "ml",
+    "d"
    ]
   ],
   "dispensa": "olio extravergine, sale, pepe, aglio, zucchero",
   "passi": [
-   "Accendi il forno a 170 gradi ventilato. Taglia i pomodorini a meta' e disponili con il taglio verso l'alto su una teglia con carta forno.",
-   "Condisci i pomodorini con 3 cucchiai d'olio, un pizzico di sale, mezzo cucchiaino di zucchero (toglie l'acidita'), uno spicchio d'aglio in camicia e un po' di origano o prezzemolo. Inforna per 25-30 minuti finche' sono avvizziti e leggermente caramellati ai bordi: questo e' il confit.",
-   "Intanto lava le zucchine, eliminando le punte, e tagliale a rondelle sottili o a dadini piccoli. Piu' sono piccole, piu' si cuociono in fretta e diventano cremose.",
-   "Scalda in una padella larga 2 cucchiai d'olio con uno spicchio d'aglio. Aggiungi le zucchine con un pizzico di sale e cuoci a fuoco medio-alto per 8-10 minuti mescolando poco, per farle dorare invece di lessarle. Schiaccia con la forchetta circa un quarto delle zucchine per ottenere una cremina.",
-   "Porta a bollore abbondante acqua, salala e cuoci la pasta per 2 minuti meno del tempo indicato sulla confezione. Conserva una tazza di acqua di cottura prima di scolare.",
-   "Scola il tonno dall'olio e sbriciolalo con la forchetta. Togli l'aglio dalla padella delle zucchine e unisci il tonno solo a fuoco spento: il tonno non va cotto, altrimenti diventa asciutto.",
-   "Versa la pasta nella padella delle zucchine, aggiungi un mestolino di acqua di cottura e salta a fuoco vivace per 1-2 minuti, finche' la pasta e' al dente e il condimento la avvolge in modo cremoso.",
-   "Unisci i pomodorini confit con il loro olio, la scorza grattugiata del limone, il prezzemolo tritato e il Parmigiano. Mescola e servi subito."
+   "Accendi il forno a 170 gradi ventilato. Taglia i pomodorini a meta' e sistemali con il taglio verso l'alto su una teglia con carta forno. Condiscili con 2 cucchiai d'olio, sale, un pizzico di zucchero e uno spicchio d'aglio in camicia.",
+   "Inforna i pomodorini per 25-30 minuti, finche' sono avvizziti e leggermente caramellati ai bordi. Questa e' la parte confit, un'aggiunta mia alla ricetta di base.",
+   "Lava le zucchine, taglia le estremita' e affettale a rondelle sottili di 2-3 mm, tutte uguali cosi' friggono in modo omogeneo. Asciugale con carta da cucina.",
+   "Scalda l'olio di arachide in un pentolino fino a 170 gradi (se non hai il termometro, un pezzetto di zucchina deve sfrigolare subito). Friggi le zucchine poche alla volta per 2-3 minuti, finche' sono dorate, e scolale su carta assorbente salandole appena.",
+   "Porta a bollore abbondante acqua salata e cuoci gli spaghetti un minuto in meno del tempo indicato. Tieni da parte una tazza d'acqua di cottura prima di scolare.",
+   "Nel frattempo scalda 2 cucchiai d'olio extravergine in una padella larga con uno spicchio d'aglio a fuoco dolce finche' dorato, poi toglilo. Aggiungi il tonno sgocciolato e sbriciolato e scaldalo appena 1 minuto: non va cotto, altrimenti si secca.",
+   "Scola gli spaghetti, versali nella padella con il tonno e salta a fuoco vivace per 1 minuto con un mestolino di acqua di cottura, finche' la pasta e' al dente e il condimento la avvolge.",
+   "Spegni il fuoco, aggiungi i pomodorini confit con il loro sughetto, le foglioline di timo e un po' di pepe e mescola.",
+   "Unisci le zucchine fritte solo all'ultimo momento, mescolando con delicatezza, e servi subito per mantenerle croccanti."
   ],
-  "nota": "Per la bimba schiaccia piu' zucchine per un condimento cremoso e metti i pomodorini a parte. I pomodorini confit si possono preparare il giorno prima e si conservano in frigo.",
-  "varianti": "Variante economica: usa pomodorini al naturale e tonno in scatola grande. Per i bambini: frulla meta' delle zucchine in crema cosi' non si vedono i pezzetti.",
+  "nota": "Ricetta di base ufficiale: spaghetti con tonno e zucchine (320 g di pasta, 350 g di zucchine e 320 g di tonno per 4, zucchine fritte a 170 gradi), ridotta a 3 persone. I pomodorini confit sono un'aggiunta mia e vanno preparati mentre friggi. Il peperoncino della versione originale e' omesso per la bimba.",
+  "varianti": "Variante economica: zucchine saltate in padella con poco olio invece che fritte. Per i bambini: schiaccia alcune zucchine con la forchetta per un condimento cremoso e usa una pasta corta.",
   "fonte": {
-   "nome": "GialloZafferano (blog) - Pasta zucchine e tonno",
-   "url": "https://blog.giallozafferano.it/lacucinadimarge/ricetta-pasta-zucchine-e-tonno/"
+   "nome": "GialloZafferano - Spaghetti con tonno e zucchine",
+   "url": "https://ricette.giallozafferano.it/Spaghetti-con-tonno-e-zucchine.html"
   }
  },
  "risotto-zucca": {
@@ -501,34 +472,28 @@ const RICETTE = {
     "d"
    ],
    [
-    "Zucca a pezzi",
-    500,
+    "Zucca delica pulita",
+    225,
     "g",
     "v"
    ],
    [
-    "Speck a fette",
-    80,
+    "Speck in un pezzo",
+    110,
     "g",
     "c"
    ],
    [
     "Parmigiano",
-    40,
+    75,
     "g",
     "l"
    ],
    [
     "Burro",
-    25,
+    40,
     "g",
     "l"
-   ],
-   [
-    "Vino bianco secco",
-    60,
-    "ml",
-    "d"
    ],
    [
     "Insalata a foglie",
@@ -537,26 +502,26 @@ const RICETTE = {
     "v"
    ],
    [
-    "Rosmarino",
+    "Prezzemolo",
     1,
     "mazzetto",
     "v"
    ]
   ],
-  "dispensa": "olio extravergine, sale, pepe, cipolla, dado vegetale, aceto o limone per l'insalata",
+  "dispensa": "olio extravergine, sale, pepe, aglio, dado vegetale (per 1,1 litri di brodo), aceto o limone per l'insalata",
   "passi": [
-   "Prepara il brodo: porta a bollore circa 1 litro di acqua con un cucchiaino di dado vegetale e tienilo a fuoco minimo accanto al risotto. Il brodo deve essere sempre caldo per non interrompere la cottura del riso.",
-   "Pulisci la zucca eliminando buccia, semi e filamenti e tagliala a dadini di 1 cm. Tieni da parte un quarto dei dadini e frulla il resto piu' avanti.",
-   "Taglia lo speck a listarelle. Mettilo in una padella antiaderente fredda senza grassi e scaldalo a fuoco medio per 4-5 minuti, girandolo, finche' e' croccante e ha rilasciato il suo grasso. Scolalo su carta assorbente.",
-   "In una casseruola larga soffriggi mezza cipolla tritata finissima con 2 cucchiai d'olio a fuoco dolce per 5 minuti, senza farla scurire. Aggiungi tutta la zucca e cuoci 10 minuti con un mestolo di brodo finche' e' morbida.",
-   "Schiaccia con la forchetta o frulla con il minipimer circa meta' della zucca direttamente nel pentolino, lasciando qualche pezzetto: darai al risotto colore e cremosita' naturale.",
-   "Alza la fiamma, versa il riso e tostalo 2 minuti mescolando, finche' i chicchi sono caldi e traslucidi ai bordi. Sfuma con il vino e lascia evaporare completamente.",
-   "Aggiungi il brodo un mestolo alla volta, mescolando spesso e aspettando che il precedente sia assorbito. Cuoci 16-18 minuti a fiamma medio-bassa. Il riso e' pronto quando e' al dente e il risotto e' cremoso, 'all'onda'.",
-   "Spegni il fuoco e manteca: aggiungi il burro freddo a pezzetti e il Parmigiano, mescola energicamente e lascia riposare coperto 2 minuti.",
-   "Servi il risotto con lo speck croccante sbriciolato sopra, una macinata di pepe e qualche ago di rosmarino tritato. Accompagna con l'insalata condita con olio, sale e aceto."
+   "Prepara 1,1 litri di brodo vegetale sciogliendo il dado in acqua calda e tienilo a fuoco minimo: deve essere sempre caldo quando lo aggiungi al riso, altrimenti la cottura si ferma.",
+   "Elimina buccia e semi dalla zucca e tagliala a cubetti di 1 cm. Taglia lo speck in bastoncini o cubetti.",
+   "Rosola lo speck in una padella antiaderente senza grassi a fuoco medio per 4-5 minuti, girandolo, finche' e' croccante e ha rilasciato il suo grasso. Scolalo su carta assorbente e tienilo da parte.",
+   "Nello stesso grasso (o con un po' d'olio) scalda uno spicchio d'aglio, poi aggiungi la zucca e un mestolo di brodo. Cuoci a fuoco medio per circa 20 minuti, finche' e' morbidissima, aggiungendo brodo se si asciuga.",
+   "Togli l'aglio e schiaccia la zucca con la forchetta o frullane circa meta': il risotto prendera' colore e cremosita' naturale.",
+   "Versa il riso nella zucca e tostalo 2 minuti a fuoco vivace, mescolando, finche' i chicchi sono caldi e opalescenti ai bordi.",
+   "Aggiungi il brodo un mestolo alla volta, mescolando spesso e aspettando che il precedente sia assorbito. Cuoci 16-18 minuti a fiamma medio-bassa: il riso e' pronto quando e' al dente e il risotto scorre morbido nel piatto.",
+   "Spegni il fuoco e manteca con il burro freddo a pezzetti e il Parmigiano, mescolando con energia. Lascia riposare coperto 2 minuti.",
+   "Servi con lo speck croccante e un po' di prezzemolo tritato sopra, accompagnando con l'insalata condita con olio, sale e aceto."
   ],
-  "nota": "Per la bimba lo speck croccante si puo' servire a parte come patatine: di solito lo adora. Se il risotto si asciuga troppo, allungalo con un mestolo di brodo caldo prima di servirlo.",
-  "varianti": "Variante economica: usa pancetta a cubetti al posto dello speck. Per i bambini: sostituisci il vino con altro brodo e usa solo Parmigiano.",
+  "nota": "Dosi e procedimento seguono la ricetta ufficiale (320 g di riso, 300 g di zucca delica, 150 g di speck, 100 g di Grana e 50 g di burro per 4), ridotte a 3 persone; il riso Carnaroli sostituisce il Vialone nano e l'insalata e' un contorno aggiunto da me. Lo speck croccante a parte piace molto ai bambini.",
+  "varianti": "Variante economica: pancetta a cubetti al posto dello speck. Per i bambini: ometti il pepe e passa tutta la zucca per un colore uniforme.",
   "fonte": {
    "nome": "GialloZafferano - Risotto zucca e speck",
    "url": "https://ricette.giallozafferano.it/Risotto-zucca-e-speck.html"
@@ -578,13 +543,19 @@ const RICETTE = {
   },
   "ingr": [
    [
-    "Farina",
-    500,
+    "Farina Manitoba",
+    200,
     "g",
     "d"
    ],
    [
-    "Lievito di birra fresco (cubetto, ne servono 2 g)",
+    "Farina",
+    300,
+    "g",
+    "d"
+   ],
+   [
+    "Lievito di birra fresco (cubetto, ne serve 1 g)",
     1,
     "pz",
     "l"
@@ -597,7 +568,7 @@ const RICETTE = {
    ],
    [
     "Mozzarella",
-    300,
+    250,
     "g",
     "l"
    ],
@@ -609,7 +580,7 @@ const RICETTE = {
    ],
    [
     "Zucchine",
-    200,
+    150,
     "g",
     "v"
    ],
@@ -620,20 +591,20 @@ const RICETTE = {
     "v"
    ]
   ],
-  "dispensa": "olio extravergine, sale, origano, zucchero, aceto o limone per l'insalata",
+  "dispensa": "olio extravergine (circa 35 g nell'impasto + condimento), sale (10 g nell'impasto), origano, aceto o limone per l'insalata",
   "passi": [
-   "Il giorno prima (o 18-24 ore prima di cena): sciogli 2 g di lievito fresco (una piccola briciola grande come un pisello) in 325 ml di acqua fredda con una punta di zucchero. In una ciotola grande versa la farina, aggiungi l'acqua con il lievito e impasta 2-3 minuti, finche' non c'e' piu' farina asciutta.",
-   "Lascia riposare l'impasto 20 minuti coperto, poi aggiungi 12 g di sale (circa 2 cucchiaini) e un cucchiaio d'olio e impasta 8-10 minuti sul piano finche' e' liscio ed elastico. Se e' molto appiccicoso, bagnati le mani invece di aggiungere farina.",
-   "Fai 2-3 giri di pieghe: tira un lembo dell'impasto e ripiegalo verso il centro, ruotando la ciotola di un quarto di giro e ripetendo 4 volte. Falle a distanza di 30 minuti l'una dall'altra, per rinforzare la maglia glutinica.",
-   "Copri la ciotola con pellicola o un piatto e lascia lievitare a temperatura ambiente (circa 20 gradi) per 2 ore, poi trasferisci in frigorifero per 16-20 ore. La lunga lievitazione rende la pizza leggera, digeribile e piena di aroma.",
-   "Al momento di cena, 2-3 ore prima, togli l'impasto dal frigo, dividilo in 3 panetti con il tarocco, formali a palla e mettili in contenitori infarinati, ben coperti. Falli rinvenire a temperatura ambiente finche' raddoppiano di volume.",
-   "Accendi il forno al massimo (250 gradi o piu', statico) con la teglia o la pietra dentro, per almeno 40 minuti. Il forno ben caldo e' il segreto del bordo gonfio e alveolato.",
-   "Prepara il condimento: mescola la passata con un pizzico di sale, un filo d'olio e origano, senza cuocerla. Taglia la mozzarella a dadini e falla sgocciolare su carta assorbente un'ora in frigo, per evitare che la pizza si bagni. Affetta le zucchine a rondelle sottili.",
-   "Stendi ogni panetto con le dita su un piano infarinato, partendo dal centro e lasciando il bordo piu' alto, senza usare il mattarello. Distribuisci la passata, inforna e cuoci 7-9 minuti. A meta' cottura aggiungi mozzarella e, a scelta, zucchine o prosciutto cotto.",
-   "Sforna quando il bordo e' dorato e il fondo croccante. Aggiungi a fine cottura il prosciutto cotto se non l'hai usato prima, un filo d'olio e servi subito con l'insalata condita."
+   "Il giorno prima (18-24 ore prima di cena): sciogli 1 g di lievito fresco (una briciola) in 300 ml di acqua a temperatura ambiente. Questa dose e' per 3 pizze da 28 cm, come nella ricetta di base.",
+   "In una ciotola mescola 200 g di farina Manitoba e 300 g di farina 00, versa l'acqua con il lievito e inizia a impastare, poi aggiungi 10 g di sale e infine, poco alla volta, 35 g d'olio, impastando 10 minuti finche' l'impasto e' liscio, elastico e non appiccica.",
+   "Dai all'impasto una forma tonda, mettilo in una ciotola oliata, copri e lascia 1 ora a temperatura ambiente. Poi fai due giri di pieghe a distanza di 30 minuti, tirando i lembi verso il centro per rinforzare la maglia glutinica.",
+   "Metti la ciotola coperta in frigo per 16-20 ore. Il freddo rallenta la lievitazione: l'impasto matura lentamente, sviluppa aroma e diventa piu' digeribile. La ricetta ufficiale prevede invece 6 ore a temperatura ambiente con 4 g di lievito.",
+   "Il giorno della cena, 2-3 ore prima di infornare, tira fuori l'impasto, dividilo in 3 panetti da circa 265 g, forma delle palline e lasciale riposare coperte su un piano infarinato finche' sono ben gonfie, almeno 30 minuti dopo la formatura.",
+   "Accendi il forno al massimo (250 gradi, statico) con la teglia o la pietra refrattaria dentro per almeno 40 minuti. Mescola la passata con sale, origano e un filo d'olio, senza cuocerla. Taglia la mozzarella a dadini e falla sgocciolare, taglia le zucchine a rondelle sottili.",
+   "Stendi un panetto con le dita su un piano infarinato, dal centro verso l'esterno, lasciando il bordo piu' alto. Trasferiscilo sulla teglia calda con un filo d'olio e cuoci 6 minuti da solo.",
+   "Sforna, condisci con passata e mozzarella (e zucchine o prosciutto cotto) e inforna altri 6 minuti, finche' il bordo e' dorato e la mozzarella fonde. Ripeti con le altre due pizze.",
+   "Servi subito con l'insalata condita con olio, sale e aceto."
   ],
-  "nota": "Il tempo indicato e' quello attivo: l'impasto va preparato il giorno prima, con 18-24 ore di lievitazione. La bimba puo' stendere e condire la sua pizza con le faccine di prosciutto.",
-  "varianti": "Variante economica: solo pomodoro e mozzarella (margherita). Per i bambini: usa il prosciutto cotto e mais come decorazione, senza origano.",
+  "nota": "Adattamento mio: la ricetta ufficiale (Impasto per pizza) prevede 4 g di lievito fresco e circa 6 ore di lievitazione, cottura a 250 gradi per 6 minuti piu' 6 con il condimento; qui riduco il lievito a 1 g e metto l'impasto in frigo per 18-24 ore per la lunga lievitazione. Il tempo indicato e' quello attivo. La bimba puo' condire la sua pizza.",
+  "varianti": "Variante economica: solo pomodoro e mozzarella (margherita). Per i bambini: prosciutto cotto e mais a forma di faccina, senza origano.",
   "fonte": {
    "nome": "GialloZafferano - Impasto per pizza",
    "url": "https://ricette.giallozafferano.it/Impasto-per-pizza.html"
@@ -648,7 +619,7 @@ const RICETTE = {
  "lasagne": {
   "nome": "Lasagne al ragu' alla bolognese con besciamella",
   "emoji": "🥘",
-  "tempo": 120,
+  "tempo": 130,
   "costo": 2,
   "prot": [
    "rossa",
@@ -656,27 +627,33 @@ const RICETTE = {
    "formaggi"
   ],
   "macro": {
-   "p": "Ragu' di carne e Parmigiano",
+   "p": "Ragu' di manzo e pancetta e Parmigiano",
    "c": "Sfoglia di pasta all'uovo",
    "v": "Soffritto di verdure e insalata"
   },
   "ingr": [
    [
     "Lasagne all'uovo secche",
-    200,
+    125,
     "g",
     "d"
    ],
    [
-    "Macinato misto di manzo e maiale",
-    300,
+    "Macinato di manzo",
+    260,
+    "g",
+    "c"
+   ],
+   [
+    "Pancetta fresca",
+    100,
     "g",
     "c"
    ],
    [
     "Carote",
-    1,
-    "pz",
+    40,
+    "g",
     "v"
    ],
    [
@@ -687,37 +664,37 @@ const RICETTE = {
    ],
    [
     "Passata di pomodoro",
-    300,
+    130,
     "ml",
     "d"
    ],
    [
     "Vino rosso",
-    80,
+    40,
     "ml",
     "d"
    ],
    [
     "Burro",
-    50,
+    35,
     "g",
     "l"
    ],
    [
     "Farina",
-    45,
+    20,
     "g",
     "d"
    ],
    [
     "Latte",
-    600,
+    300,
     "ml",
     "l"
    ],
    [
     "Parmigiano",
-    70,
+    55,
     "g",
     "l"
    ],
@@ -728,20 +705,20 @@ const RICETTE = {
     "v"
    ]
   ],
-  "dispensa": "olio extravergine, sale, pepe, cipolla, noce moscata, dado vegetale, aceto o limone per l'insalata",
+  "dispensa": "olio extravergine, sale, pepe, cipolla, noce moscata, dado vegetale (per 130 ml di brodo), concentrato di pomodoro (1 cucchiaio), aceto o limone per l'insalata",
   "passi": [
-   "Prepara il soffritto: trita finissimi mezza cipolla, la carota e il sedano (tritare piccolo e' fondamentale, si devono sciogliere nel ragu'). Falli appassire in una casseruola con 3 cucchiai d'olio e 15 g di burro a fuoco medio-basso per 10 minuti.",
-   "Alza la fiamma, aggiungi il macinato e sgranalo con un cucchiaio di legno. Lascia rosolare senza mescolare troppo, finche' tutta l'acqua e' evaporata e la carne comincia a sfrigolare e a colorirsi.",
-   "Sfuma con il vino rosso e fai evaporare. Aggiungi la passata, un mestolo di acqua calda con un pizzico di dado, sale e pepe. Abbassa al minimo, coperchio socchiuso, e cuoci 60-70 minuti, mescolando ogni tanto e aggiungendo un goccio d'acqua se si asciuga. Alla fine il ragu' deve essere denso e senza liquido in eccesso.",
-   "Mentre il ragu' sobbolle prepara la besciamella: fai sciogliere 35 g di burro in un pentolino, aggiungi la farina e mescola con la frusta 1 minuto a fuoco basso (roux). Versa il latte freddo, un po' alla volta, mescolando senza sosta per evitare i grumi.",
-   "Porta a leggero bollore e cuoci 5-7 minuti mescolando, finche' la besciamella vela il cucchiaio. Aggiusta con sale e una grattata di noce moscata. Se si formano grumi, passala con il frullatore a immersione.",
-   "Accendi il forno a 180 gradi statico. Se la pasta richiede precottura leggi la confezione: molte sfoglie secche vanno direttamente in teglia. In quel caso rendi la besciamella un po' piu' liquida con un goccio di latte.",
-   "Imburra una teglia 20x25 cm. Spalma sul fondo un mestolo di ragu' e un cucchiaio di besciamella, poi alterna: sfoglia, ragu', besciamella, Parmigiano grattugiato. Ripeti per 4-5 strati, finendo con besciamella abbondante, Parmigiano e qualche fiocchetto di burro.",
-   "Copri con carta alluminio e cuoci 25 minuti, poi togli la copertura e cuoci altri 15 minuti finche' la superficie e' dorata a macchie e il bordo e' croccante. Per una crosticina in piu' usa il grill gli ultimi 3 minuti.",
-   "Lascia riposare le lasagne 10-15 minuti fuori dal forno: si compattano e si tagliano in porzioni nette. Servi con l'insalata condita con olio, sale e aceto."
+   "Prepara il soffritto: trita finissimi 40 g di cipolla, la carota e la costa di sedano. Falli appassire in una casseruola con 2 cucchiai d'olio a fuoco medio-basso per 8-10 minuti, finche' sono morbidi. Tagliali piccolissimi: devono sciogliersi nel ragu'.",
+   "Taglia la pancetta a cubetti piccoli e uniscila al soffritto. Alza la fiamma e, dopo 3 minuti, aggiungi il macinato di manzo e sgranalo bene con il cucchiaio di legno, lasciandolo rosolare finche' perde l'acqua e comincia a colorirsi.",
+   "Sfuma con il vino rosso e lascia evaporare completamente. Aggiungi la passata, un cucchiaio di concentrato di pomodoro, 130 ml di brodo caldo (acqua con un pizzico di dado), sale e pepe.",
+   "Abbassa al minimo, copri con il coperchio socchiuso e cuoci per 70-80 minuti a fuoco dolce, mescolando ogni tanto. Il ragu' e' pronto quando e' denso e il grasso affiora ai bordi. (L'originale ne richiede circa 2 ore per una dose per 8.)",
+   "Prepara la besciamella: sciogli 20 g di burro a fuoco basso, aggiungi la farina e mescola con la frusta per 1 minuto, poi versa il latte freddo un po' alla volta, mescolando senza sosta. Cuoci 5-6 minuti finche' vela il cucchiaio. Sala e profuma con noce moscata.",
+   "Accendi il forno a 170 gradi statico. Se le sfoglie secche richiedono precottura, sbollentale 1 minuto in acqua salata e stendile su un canovaccio; altrimenti usale direttamente e rendi la besciamella un po' piu' liquida con un goccio di latte.",
+   "Imburra una teglia da 18x24 cm. Fai il primo strato con un cucchiaio di besciamella, uno di ragu', le sfoglie, ancora ragu', besciamella e Parmigiano. Ripeti per 4 strati, terminando con besciamella, Parmigiano e fiocchetti di burro.",
+   "Cuoci in forno statico a 170 gradi per 35-40 minuti, finche' la superficie e' dorata e il bordo e' croccante. Se si scurisce troppo copri con alluminio.",
+   "Lascia riposare le lasagne 10 minuti fuori dal forno, cosi' si compattano e si tagliano bene. Servi con l'insalata condita con olio, sale e aceto."
   ],
-  "nota": "Il ragu' si puo' fare anche il giorno prima: e' ancora piu' buono e il pomeriggio del weekend si risparmiano 70 minuti. Per la bimba taglia porzioni piccole e lasciale intiepidire bene.",
-  "varianti": "Variante economica: macinato solo di maiale e passata al posto del vino. Per i bambini: aggiungi al ragu' una carota grattugiata in piu' per renderlo piu' dolce.",
+  "nota": "Dosi e tecnica seguono la ricetta ufficiale (ragu' di manzo e pancetta con vino rosso, besciamella e Parmigiano, forno a 170 gradi), riportate da 8 a 3 persone. Adattamento mio: uso sfoglie secche all'uovo al posto della sfoglia verde fatta in casa. Il ragu' si puo' preparare il giorno prima.",
+  "varianti": "Variante economica: ragu' con solo macinato misto e passata senza vino. Per i bambini: aggiungi una carota grattugiata al ragu' per renderlo piu' dolce.",
   "fonte": {
    "nome": "GialloZafferano - Lasagne alla bolognese",
    "url": "https://ricette.giallozafferano.it/Lasagne-alla-Bolognese.html"
@@ -775,62 +752,56 @@ const RICETTE = {
     "l"
    ],
    [
-    "Patate",
-    300,
-    "g",
-    "v"
-   ],
-   [
     "Zucchine",
-    300,
+    350,
     "g",
     "v"
    ],
    [
-    "Provola affumicata",
-    120,
+    "Patate",
+    250,
     "g",
-    "l"
+    "v"
    ],
    [
     "Parmigiano",
-    40,
+    60,
     "g",
     "l"
    ],
    [
-    "Pomodorini",
-    200,
+    "Provola affumicata",
+    100,
     "g",
-    "v"
+    "l"
    ],
    [
-    "Prezzemolo",
+    "Basilico",
     1,
     "mazzetto",
     "v"
    ],
    [
-    "Pane",
-    100,
+    "Pomodorini",
+    150,
     "g",
-    "d"
+    "v"
    ]
   ],
-  "dispensa": "olio extravergine, sale, pepe, cipolla, origano",
+  "dispensa": "olio extravergine, sale, pepe",
   "passi": [
-   "Accendi il forno a 180 gradi ventilato. Pela le patate e affettale sottilmente (3 mm, meglio con la mandolina). Lava le zucchine e tagliale a rondelle sottili.",
-   "Fai appassire mezza cipolla affettata sottile in una padella larga antiaderente con 3 cucchiai d'olio per 4 minuti a fuoco medio-basso. Aggiungi le patate e cuoci coperto 10 minuti, mescolando ogni tanto: devono essere quasi tenere ma non fatte a pezzi.",
-   "Unisci le zucchine, sala e prosegui per 8 minuti a fuoco medio senza coperchio finche' le verdure sono morbide e leggermente dorate. Spegni e lascia intiepidire 5 minuti: se le verdure sono bollenti cuoceranno subito l'uovo.",
-   "Taglia la provola a dadini piccoli e togli parte della sua acqua con carta da cucina. Rompi le uova in una ciotola grande e sbattile con il Parmigiano, il prezzemolo tritato, sale e pepe, senza montarle: devono solo essere uniformi.",
-   "Unisci le verdure intiepidite e meta' della provola al composto di uova e mescola con delicatezza.",
-   "Fodera con carta forno bagnata e strizzata una teglia rotonda di 24 cm (o oliala bene). Versa il composto e distribuisci sopra la provola rimasta.",
-   "Cuoci nel ripiano centrale per 25-30 minuti. La frittata e' pronta quando e' gonfia e dorata e uno stecchino infilato al centro esce pulito, senza uovo liquido.",
-   "Intanto taglia i pomodorini a spicchi e condiscili con olio, sale e origano. Tosta le fette di pane se vuoi servirle come accompagnamento.",
-   "Sforna, lascia riposare 5 minuti e poi taglia a spicchi. Servi tiepida con l'insalata di pomodorini e il pane."
+   "Accendi il forno a 180 gradi statico. Lava le zucchine, togli le estremita' e tagliale a rondelle sottili. Pela le patate e affettale a 3 mm, meglio con la mandolina.",
+   "Scalda 2 cucchiai d'olio in una padella larga antiaderente e cuoci le patate a fuoco medio con coperchio per 8-10 minuti, mescolando, finche' sono quasi tenere.",
+   "Unisci le zucchine con un pizzico di sale e cuoci altri 6-8 minuti senza coperchio finche' sono morbide e leggermente dorate. Lascia intiepidire 5 minuti, altrimenti le verdure bollenti cuociono subito le uova.",
+   "Taglia la provola a dadini piccoli e tamponala con carta da cucina. Spezzetta le foglie di basilico con le mani.",
+   "Rompi le uova in una ciotola capiente e sbattile con il Parmigiano, sale, pepe e un cucchiaio d'olio, senza montarle: devono solo essere uniformi.",
+   "Unisci le verdure intiepidite, il basilico e meta' della provola alle uova e mescola con delicatezza.",
+   "Rivesti una teglia rotonda di 26-28 cm con carta forno bagnata e strizzata, oppure ungila bene. Versa il composto e distribuisci la provola rimasta in superficie.",
+   "Cuoci nel ripiano medio a 180 gradi per circa 30-35 minuti, spostando la teglia sul ripiano alto per gli ultimi 5 minuti per dorare. E' cotta quando e' gonfia, dorata e uno stecchino infilato al centro esce pulito.",
+   "Taglia i pomodorini a spicchi, condiscili con olio, sale e basilico. Lascia riposare la frittata 5 minuti prima di tagliarla e servi con i pomodorini."
   ],
-  "nota": "Perfetta anche tiepida o fredda il giorno dopo, nel panino o nella lunchbox. Per la bimba taglia a quadrotti piccoli e lascia che spezzetti lei stessa la provola filante.",
-  "varianti": "Variante economica: sostituisci la provola con scamorza o mozzarella e aggiungi un pizzico di Parmigiano. Per i bambini: aggiungi prosciutto cotto a dadini.",
+  "nota": "Base dalla ricetta ufficiale della frittata di zucchine al forno (8 uova, 500 g di zucchine, 100 g di formaggio grattugiato, 180 gradi statico, circa 35 minuti), ridotta a 3 persone. Patate e provola sono aggiunte mie per completare il piatto con carboidrati e filante. Ottima anche fredda nella lunchbox.",
+  "varianti": "Variante economica: scamorza o mozzarella al posto della provola. Per i bambini: aggiungi prosciutto cotto a dadini.",
   "fonte": {
    "nome": "GialloZafferano - Frittata di zucchine al forno",
    "url": "https://ricette.giallozafferano.it/Frittata-di-zucchine-al-forno.html"
@@ -845,7 +816,7 @@ const RICETTE = {
  "penne-norma": {
   "nome": "Pasta alla Norma con melanzane e ricotta salata",
   "emoji": "🍆",
-  "tempo": 40,
+  "tempo": 45,
   "costo": 1,
   "prot": [
    "formaggi"
@@ -889,20 +860,21 @@ const RICETTE = {
   ],
   "dispensa": "Olio extravergine, olio di semi di arachide per friggere, aglio, sale, pepe, zucchero (un pizzico)",
   "passi": [
-   "Lava le melanzane, elimina il picciolo e tagliale a cubetti di circa 2 cm, lasciando la buccia. Mettile in uno scolapasta con una bella presa di sale e lasciale riposare 15 minuti: perdono l'acqua amara e assorbono meno olio in frittura.",
-   "Nel frattempo prepara il sugo: in un tegame largo scalda 3 cucchiai di olio extravergine con 1 spicchio d'aglio schiacciato a fuoco dolce per 1 minuto, senza farlo scurire.",
-   "Versa la passata, aggiungi 3-4 foglie di basilico spezzettate, un pizzico di sale e uno di zucchero (corregge l'acidita' e piace ai bambini). Cuoci a fuoco basso, semicoperto, per 15-20 minuti finche' il sugo si restringe e l'olio affiora in superficie. Poi togli l'aglio.",
-   "Strizza le melanzane tamponandole con carta da cucina. Scalda in una padella dai bordi alti circa 2 cm di olio di arachide: e' pronto quando un cubetto vi sfrigola subito (circa 170 gradi).",
-   "Friggi le melanzane a piccoli lotti, a fuoco medio-vivace, 4-5 minuti per lotto, girandole spesso, fino a doratura uniforme. Scolale su carta assorbente e salale appena un poco.",
-   "Porta a bollore abbondante acqua salata e cuoci la pasta 1 minuto in meno rispetto al tempo indicato sulla confezione. Prima di scolare tieni da parte mezzo bicchiere di acqua di cottura.",
-   "Scola la pasta e versala nel tegame del sugo, a fuoco medio, insieme a meta' delle melanzane e a un goccio di acqua di cottura. Mescola energicamente per 1 minuto: la pasta deve risultare lucida e ben legata, non asciutta.",
-   "Impiatta con le melanzane rimaste sopra, una generosa grattugiata di ricotta salata (con una grattugia a fori grandi) e foglie di basilico fresco spezzate a mano. Servi subito."
+   "Lava le melanzane, elimina il picciolo e tagliale a fette spesse circa 8 mm. Disponile in uno scolapasta, cospargile di sale e lasciale spurgare almeno 15 minuti: perdono l'amaro e in padella assorbono meno olio.",
+   "Prepara il sugo: in un tegame largo scalda 3 cucchiai di olio con 1 spicchio d'aglio schiacciato a fuoco dolce per 1 minuto, senza farlo scurire.",
+   "Versa la passata, aggiungi 3-4 foglie di basilico e un pizzico di sale. Cuoci a fuoco basso, con il coperchio socchiuso, per 20-25 minuti, finche' il sugo e' denso e vellutato. Se risulta acidulo, correggilo con un cucchiaino raso di zucchero.",
+   "Asciuga bene le fette di melanzana con carta da cucina. Scalda in una pentola dai bordi alti abbondante olio di arachide: la temperatura giusta e' 170-180 gradi, cioe' quando un pezzetto di melanzana sfrigola subito senza bruciare.",
+   "Friggi poche fette per volta, girandole, per 3-4 minuti, finche' sono ben dorate. Scolale con la pinza e lasciale su carta assorbente; tieni da parte un cucchiaio dell'olio di frittura.",
+   "Togli aglio e basilico cotto dal sugo e aggiungi il cucchiaio di olio di frittura messo da parte: arrotonda il sapore e rende il sugo piu' profondo. Taglia meta' delle melanzane a strisce e uniscile al sugo.",
+   "Porta a bollore acqua salata e cuoci la pasta al dente, seguendo il tempo in confezione meno 1 minuto. Conserva mezzo bicchiere di acqua di cottura.",
+   "Scola la pasta nel tegame, salta a fiamma vivace per 1 minuto con un goccio di acqua di cottura finche' il sugo si lega e la pasta e' lucida.",
+   "Impiatta con le fette di melanzana rimaste, abbondante ricotta salata grattugiata e basilico fresco spezzato a mano. Servi subito."
   ],
   "nota": "Per la bimba taglia le melanzane piu' piccole, cosi' si sciolgono nel sugo, e grattugia la ricotta salata finissima. Puoi friggere le melanzane in anticipo e scaldarle nel sugo all'ultimo.",
   "varianti": "Versione leggera e economica: melanzane al forno a 220 gradi per 25 minuti con poco olio invece che fritte. Per i bimbi diffidenti: frulla meta' del sugo con le melanzane.",
   "fonte": {
-   "nome": "GialloZafferano (blog Patty e i suoi piatti)",
-   "url": "https://blog.giallozafferano.it/pattyeisuoipiatti/pasta-alla-norma-ricetta-tradizionale/"
+   "nome": "GialloZafferano - Pasta alla Norma",
+   "url": "https://ricette.giallozafferano.it/Spaghetti-alla-Norma.html"
   },
   "foto": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Pasta_alla_Norma_-_Wiki_Loves_Sicilia.jpg/960px-Pasta_alla_Norma_-_Wiki_Loves_Sicilia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -918,6 +890,7 @@ const RICETTE = {
   "costo": 2,
   "prot": [
    "rossa",
+   "suino",
    "uova",
    "formaggi"
   ],
@@ -929,21 +902,21 @@ const RICETTE = {
   "ingr": [
    [
     "Carne macinata di manzo",
-    350,
+    200,
+    "g",
+    "c"
+   ],
+   [
+    "Salsiccia fresca di suino",
+    150,
     "g",
     "c"
    ],
    [
     "Pane",
-    60,
+    40,
     "g",
     "d"
-   ],
-   [
-    "Latte",
-    160,
-    "ml",
-    "l"
    ],
    [
     "Uova",
@@ -953,7 +926,7 @@ const RICETTE = {
    ],
    [
     "Parmigiano",
-    70,
+    60,
     "g",
     "l"
    ],
@@ -982,29 +955,35 @@ const RICETTE = {
     "l"
    ],
    [
+    "Latte",
+    100,
+    "ml",
+    "l"
+   ],
+   [
     "Piselli surgelati",
     200,
     "g",
     "s"
    ]
   ],
-  "dispensa": "Olio extravergine, aglio, cipolla, sale, pepe, noce moscata (facoltativa)",
+  "dispensa": "Olio extravergine, cipolla, sale, pepe, origano, noce moscata, basilico (facoltativo)",
   "passi": [
-   "Pela le patate, tagliale a tocchi regolari e mettile in una pentola con acqua fredda salata. Porta a bollore e cuoci 20-25 minuti, finche' una forchetta entra senza resistenza.",
-   "Intanto ammolla la mollica del pane, privata della crosta e sbriciolata, in 60 ml di latte per 5 minuti, poi strizzala bene con le mani.",
-   "In una ciotola amalgama carne, pane strizzato, uovo, 40 g di parmigiano, prezzemolo tritato fine, sale e pepe. Impasta rapidamente, senza maltrattare troppo la carne, che altrimenti indurisce.",
-   "Forma polpette grandi come una noce (circa 18-20), bagnandoti le mani per non farle attaccare. Per la bimba falle piccole: sono piu' facili da mangiare.",
-   "In un tegame scalda 2 cucchiai di olio con mezza cipolla tritata finissima e fai appassire 3 minuti a fuoco dolce. Versa la passata, mezzo bicchiere d'acqua e un pizzico di sale; porta a leggero bollore.",
-   "Immergi le polpette nel sugo caldo senza rosolarle (restano piu' morbide), copri e cuoci a fuoco dolce 20-25 minuti, voltandole una sola volta con delicatezza. Sono pronte quando all'interno non c'e' piu' traccia di rosa.",
-   "A 5 minuti dalla fine unisci i piselli surgelati direttamente al sugo e continua la cottura a pentola semi-coperta.",
-   "Scola le patate e schiacciale subito, ancora calde, con lo schiacciapatate. Rimetti sul fuoco spento con 30 g di burro, 100 ml di latte caldo, 30 g di parmigiano, sale e un'idea di noce moscata; mescola con forza fino a un composto cremoso.",
-   "Servi le polpette con il loro sugo e i piselli accanto a una generosa porzione di pure'."
+   "Pela le patate, tagliale a tocchi regolari e mettile in acqua fredda salata. Dal bollore cuoci 20-25 minuti, finche' una forchetta entra senza resistenza.",
+   "Togli la crosta al pane, sbriciola la mollica e ammollala in 60 ml di acqua per 5 minuti; poi strizzala molto bene: se resta troppo bagnata l'impasto diventa molle.",
+   "Togli il budello alla salsiccia. In una ciotola mescola macinato, salsiccia sgranata, pane strizzato, uovo, 30 g di parmigiano, un cucchiaio di prezzemolo tritato, un pizzico di origano e di noce moscata, sale e pepe. Impasta per qualche minuto fino a un composto uniforme.",
+   "Con le mani bagnate forma palline grandi come una noce piccola (circa 20 g, una ventina in tutto); per la bimba vanno benissimo anche piu' piccole.",
+   "Scalda 2 cucchiai di olio in un largo tegame e rosola le polpette a fuoco alto su tutti i lati, facendole ruotare scuotendo la padella invece di mescolarle: la crosticina le tiene compatte nel sugo.",
+   "Versa la passata, sciacqua la bottiglia con mezzo bicchiere d'acqua e aggiungila. Sala poco, copri e cuoci a fuoco medio-basso per circa 20 minuti, finche' il sugo si e' ristretto e le polpette non hanno traccia di rosa all'interno.",
+   "A 5 minuti dalla fine unisci i piselli surgelati direttamente nel sugo e finisci la cottura.",
+   "Scola le patate e schiacciale subito, ancora calde. Rimettile nella pentola spenta con 30 g di burro, il latte tiepido, 30 g di parmigiano, sale e una punta di noce moscata; mescola con forza finche' e' cremoso.",
+   "Servi le polpette con il sugo e i piselli accanto a un bel mucchio di pure', con basilico fresco e pane per la scarpetta."
   ],
   "nota": "L'impasto delle polpette si puo' preparare il giorno prima e tenere in frigo; il pure' si scalda con un goccio di latte. Per la bimba lascia il pure' un po' piu' morbido.",
-  "varianti": "Economica: meta' manzo e meta' suino macinato. Per bimbi: aggiungi 2 cucchiai di ricotta all'impasto per polpette ancora piu' soffici.",
+  "varianti": "Economica: tutto manzo macinato (o meta' suino). Per bimbi: polpette piu' piccole e un cucchiaio di ricotta nell'impasto per renderle ancora morbide.",
   "fonte": {
-   "nome": "GialloZafferano (blog Dulcisinforno)",
-   "url": "https://blog.giallozafferano.it/dulcisinforno/polpette-al-sugo/"
+   "nome": "GialloZafferano - Polpette al sugo",
+   "url": "https://ricette.giallozafferano.it/Polpette-al-sugo.html"
   },
   "foto": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Hackb%C3%A4llchen_mit_Tomatensugo_%285923210944%29.jpg/960px-Hackb%C3%A4llchen_mit_Tomatensugo_%285923210944%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1035,7 +1014,7 @@ const RICETTE = {
    ],
    [
     "Passata di pomodoro",
-    450,
+    500,
     "ml",
     "d"
    ],
@@ -1047,7 +1026,7 @@ const RICETTE = {
    ],
    [
     "Parmigiano",
-    30,
+    50,
     "g",
     "l"
    ],
@@ -1072,20 +1051,20 @@ const RICETTE = {
   ],
   "dispensa": "Olio extravergine, aglio, cipolla, sale, pepe, aceto o limone per condire",
   "passi": [
-   "Taglia la mozzarella a dadini e mettila a scolare in un colino per 15-20 minuti (meglio ancora se la prepari prima): se e' troppo umida rilascia acqua e il piatto diventa brodoso.",
-   "Accendi il forno a 220 gradi in modalita' statica, con la griglia nella parte alta. Metti a bollire una pentola capiente di acqua salata.",
-   "Prepara il sugo: soffriggi dolcemente in una larga padella 3 cucchiai di olio con mezza cipolla tritata finissima per 3 minuti, versa la passata, sala, aggiungi qualche foglia di basilico e cuoci 12 minuti a fuoco medio-basso.",
-   "Lessa gli gnocchi in piccole quantita', per non raffreddare l'acqua: sono pronti 20-30 secondi dopo che sono tornati a galla. Scolali con la schiumarola direttamente nel sugo.",
-   "Mescola delicatamente per condirli, poi aggiungi meta' della mozzarella e meta' del basilico spezzettato. Il sugo deve essere abbastanza fluido, perche' in forno si asciuga.",
-   "Trasferisci in una pirofila o in 3 coccette individuali, copri con la mozzarella rimasta e il parmigiano grattugiato. Una pioggia di olio a filo sopra aiuta la doratura.",
-   "Inforna per 8-10 minuti, finche' la mozzarella e' filante e in superficie compaiono macchie dorate. Se vuoi una crosticina in piu', accendi il grill per gli ultimi 2 minuti, controllando a vista.",
-   "Mentre gratina, condisci l'insalata con i pomodorini a spicchi, olio, sale e un goccio di limone. Lascia riposare gli gnocchi 3 minuti fuori dal forno prima di servirli, accompagnati dall'insalata."
+   "Metti a scolare la mozzarella tagliata a dadini in un colino per almeno 20 minuti: se e' acquosa rilascia liquido in forno e il piatto diventa brodoso. Porta a bollore una pentola di acqua salata.",
+   "Prepara il sugo: in un tegame versa un filo d'olio, 1 spicchio d'aglio intero e la passata, sala e aggiungi qualche foglia di basilico. Copri e cuoci a fiamma medio-bassa per 20 minuti.",
+   "Accendi il forno statico a 250 gradi con il grill (o alla massima temperatura) e posiziona la griglia nella parte alta.",
+   "Togli l'aglio dal sugo e versa la maggior parte del sugo in una ciotola capiente, lasciandone un mestolo nel tegame.",
+   "Cuoci gli gnocchi in 2-3 riprese in acqua appena fremente, senza far bollire forte: sono pronti quando salgono a galla. Scolali con la schiumarola e passali nel sugo in ciotola, mescolando con delicatezza.",
+   "Spargi il sugo rimasto sul fondo di una pirofila con un filo d'olio. Disponi uno strato di gnocchi, meta' della mozzarella, meta' del parmigiano e basilico spezzettato; ripeti con il secondo strato.",
+   "Inforna per circa 5 minuti sul ripiano alto, finche' la mozzarella e' filante e in superficie compaiono macchie dorate. Tienili d'occhio: il grill brucia in un attimo.",
+   "Nel frattempo condisci insalata e pomodorini a spicchi con olio, sale e limone. Lascia riposare gli gnocchi 3 minuti fuori dal forno e servi con l'insalata."
   ],
   "nota": "Si puo' assemblare tutto la mattina e infornare la sera: aggiungi 3-4 minuti di cottura. Aspetta qualche minuto prima di servire la bimba, la mozzarella resta rovente.",
-  "varianti": "Economica: usa gnocchi surgelati o confezionati (sono ottimi) e fiordilatte al posto della mozzarella di bufala. Per bimbi: aggiungi dadini di prosciutto cotto nel sugo.",
+  "varianti": "Economica: gnocchi confezionati o surgelati e fiordilatte al posto della mozzarella di bufala. Per bimbi: dadini di prosciutto cotto fra gli strati.",
   "fonte": {
-   "nome": "GialloZafferano (blog Amici in cucina)",
-   "url": "https://blog.giallozafferano.it/amicincucina/ricetta-gnocchi-alla-sorrentina-la-ricetta-originale-napoletana/"
+   "nome": "GialloZafferano - Gnocchi alla sorrentina",
+   "url": "https://ricette.giallozafferano.it/Gnocchi-alla-sorrentina.html"
   },
   "foto": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Gnocchi_alla_sorrentina.jpg/960px-Gnocchi_alla_sorrentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1274,19 +1253,19 @@ const RICETTE = {
    ],
    [
     "Salsiccia fresca di suino",
-    250,
+    180,
     "g",
     "c"
    ],
    [
     "Radicchio rosso",
-    300,
+    200,
     "g",
     "v"
    ],
    [
     "Vino bianco secco",
-    100,
+    50,
     "ml",
     "d"
    ],
@@ -1295,31 +1274,25 @@ const RICETTE = {
     50,
     "g",
     "l"
-   ],
-   [
-    "Burro",
-    25,
-    "g",
-    "l"
    ]
   ],
   "dispensa": "Olio extravergine, cipolla, dado vegetale (per il brodo), sale, pepe",
   "passi": [
-   "Prepara 1 litro di brodo vegetale sciogliendo il dado in acqua calda e tienilo sempre sul fuoco a sobbollire: un brodo bollente non interrompe la cottura del riso.",
-   "Lava il radicchio, elimina il torsolo e affettalo a strisce sottili. Sbuccia la salsiccia e sgranala con le mani.",
-   "In una padella ampia scalda 1 cucchiaio d'olio e rosola la salsiccia sgranata a fuoco medio-alto per 5-6 minuti, schiacciandola con la forchetta, finche' e' ben colorita. Tienine da parte un cucchiaio per decorare e trasferisci il resto in un piatto, lasciando il grasso in padella.",
-   "Nello stesso grasso soffriggi mezza cipolla tritata finissima per 4 minuti a fuoco dolce, poi unisci il radicchio e fallo appassire 4-5 minuti, regolando di sale: si ammorbidisce e perde un po' dell'amaro.",
-   "Alza la fiamma, versa il riso e tostalo per 2 minuti mescolando, finche' i chicchi diventano traslucidi ai bordi e sono caldi al tatto. Sfuma con il vino e lascia evaporare completamente.",
-   "Aggiungi un mestolo di brodo alla volta, mescolando spesso e aspettando che sia quasi assorbito prima del successivo. La cottura dura circa 16-18 minuti a fuoco medio.",
-   "A meta' cottura rimetti nel risotto la salsiccia. Assaggia il riso un paio di minuti prima del tempo: deve essere cotto fuori ma ancora un po' sodo al centro (al dente) e il risotto deve risultare all'onda, cioe' fluido.",
-   "Spegni il fuoco e manteca con burro freddo a pezzetti e parmigiano, mescolando con vigore per 1 minuto. Copri e lascia riposare 2 minuti.",
-   "Servi in piatti piani, decorando con la salsiccia tenuta da parte e una macinata di pepe."
+   "Prepara circa 800 ml di brodo vegetale sciogliendo il dado in acqua e tienilo caldo sul fuoco basso: versato bollente non ferma la cottura del riso.",
+   "Lava il radicchio e taglialo a striscioline, eliminando la parte bianca piu' dura del torsolo. Togli il budello alla salsiccia e sgranala con le mani. Trita fine mezza cipolla.",
+   "In una padella ampia fai appassire la cipolla con 1 cucchiaio d'olio a fuoco dolce per 3 minuti.",
+   "Aggiungi la salsiccia e cuocila a fuoco medio-alto per circa 7 minuti, mescolando spesso e schiacciandola con la forchetta, finche' e' ben dorata.",
+   "Unisci il radicchio e cuoci altri 3 minuti: deve appassire e perdere gran parte dell'amaro. Regola di sale e trasferisci tutto in una ciotola.",
+   "Nella stessa padella (o in un tegame largo) tosta il riso a secco per 2 minuti, mescolando: i chicchi devono diventare caldi e traslucidi ai bordi. Sfuma con il vino a fuoco medio-alto e lascia evaporare.",
+   "Aggiungi il brodo un mestolo alla volta, mescolando spesso e attendendo che si assorba prima del successivo. Cuoci per 15-17 minuti, secondo la confezione.",
+   "Due minuti prima della fine assaggia: il riso deve essere al dente. Unisci allora salsiccia e radicchio e mescola bene.",
+   "Spegni il fuoco, manteca con il parmigiano e un filo d'olio crudo, copri 2 minuti e servi all'onda, con una macinata di pepe."
   ],
   "nota": "Il radicchio ben appassito e' meno amaro: per la bimba aggiungine un po' meno e lascia piu' formaggio. Usa salsiccia non piccante.",
-  "varianti": "Economica: sostituisci meta' salsiccia con un porro o una zucchina a dadini. Per bimbi: sostituisci il radicchio con zucca a cubetti, e' piu' dolce.",
+  "varianti": "Economica: aggiungi mezza zucchina a dadini e riduci la salsiccia. Per bimbi: sostituisci il radicchio con zucca a cubetti, piu' dolce.",
   "fonte": {
-   "nome": "GialloZafferano (blog I dolci di Tatam)",
-   "url": "https://blog.giallozafferano.it/idolciditatam/risotto-al-radicchio-e-salsiccia/"
+   "nome": "GialloZafferano - Risotto radicchio e salsiccia",
+   "url": "https://ricette.giallozafferano.it/Risotto-radicchio-e-salsiccia.html"
   }
  },
  "cotolette-tacchino": {
@@ -1352,21 +1325,15 @@ const RICETTE = {
    ],
    [
     "Pangrattato",
-    120,
+    150,
     "g",
     "d"
    ],
    [
-    "Parmigiano",
-    30,
-    "g",
-    "l"
-   ],
-   [
-    "Latte",
-    100,
-    "ml",
-    "l"
+    "Prezzemolo",
+    1,
+    "mazzetto",
+    "v"
    ],
    [
     "Patate",
@@ -1381,41 +1348,34 @@ const RICETTE = {
     "v"
    ],
    [
-    "Insalata a foglie",
-    150,
-    "g",
-    "v"
-   ],
-   [
     "Pomodorini",
-    150,
+    300,
     "g",
     "v"
    ],
    [
-    "Limone",
-    1,
-    "pz",
+    "Insalata a foglie",
+    100,
+    "g",
     "v"
    ]
   ],
-  "dispensa": "Olio extravergine, aglio, sale, pepe, paprika dolce (facoltativa)",
+  "dispensa": "Olio extravergine, aglio, sale, pepe, origano, peperoncino (facoltativo, solo per gli adulti)",
   "passi": [
-   "Metti le fette di tacchino in una ciotola con il latte e un pizzico di sale e lasciale a bagno 20 minuti: il latte rende la carne magra piu' tenera.",
-   "Accendi il forno a 200 gradi ventilato. Pela le patate, tagliale a tocchetti di 2-3 cm e sciacquale per eliminare un po' di amido. Asciugale bene.",
-   "Condisci le patate in una teglia con 3 cucchiai di olio, sale, rosmarino tritato e uno spicchio d'aglio con la buccia. Inforna sul ripiano basso per 45-50 minuti, mescolando a meta'.",
-   "Se le fette sono spesse, battile leggermente con il batticarne fra due fogli di carta forno fino a circa 5-6 mm, per una cottura uniforme.",
-   "Prepara tre piatti fondi: uno con farina (facoltativa), uno con le uova sbattute con un pizzico di sale e uno con pangrattato mescolato a parmigiano e a un po' di paprika. Scola e tampona le fette.",
-   "Passa ogni fetta nell'uovo e poi nel pangrattato, premendo bene con le mani per farlo aderire. Adagiale su una teglia rivestita di carta forno e spruzzale con un filo d'olio.",
-   "Inforna le cotolette sul ripiano alto quando le patate sono a 20 minuti dalla fine. Cuocile 18-20 minuti, girandole a meta' e ungendo di nuovo; sono pronte quando sono dorate e il succo e' limpido, non rosato.",
-   "Intanto lava l'insalata, taglia i pomodorini e condiscili con olio, sale e succo di limone poco prima di servire.",
-   "Fai riposare le cotolette 2 minuti, servile con le patate croccanti, l'insalata e uno spicchio di limone."
+   "Accendi il forno a 200 gradi ventilato. Pela le patate, tagliale a tocchetti di 2-3 cm, sciacquale e asciugale bene. Condiscile in una teglia con 3 cucchiai d'olio, sale e rosmarino tritato, e infornale sul ripiano basso per 45-50 minuti, mescolando a meta'.",
+   "Prepara il contorno: taglia i pomodorini in quarti e condiscili con uno spicchio d'aglio tritato, sale, pepe, origano e un filo d'olio. Copri e metti in frigo, cosi' si insaporiscono.",
+   "Prepara la panure tostata: scalda in una padella 4 cucchiai d'olio con uno spicchio d'aglio schiacciato (e un po' di peperoncino per gli adulti), unisci il pangrattato, alza la fiamma e tostalo 2-3 minuti mescolando di continuo, finche' e' dorato. Elimina l'aglio e aggiungi il prezzemolo tritato. Trasferiscilo in un piatto largo e lascialo intiepidire.",
+   "Se le fette di tacchino sono spesse, appiattiscile con il batticarne fra due fogli di carta forno, fino a 5-6 mm, cosi' cuociono in modo uniforme.",
+   "Sbatti le uova con sale e pepe. Passa ogni fetta nell'uovo e poi nel pangrattato tostato, premendo con il palmo perche' aderisca bene.",
+   "Adagia le cotolette su una teglia rivestita di carta forno e spruzzale con un filo d'olio.",
+   "Quando le patate hanno ancora 20 minuti di cottura, inforna le cotolette sul ripiano alto per 15-18 minuti, girandole a meta': sono pronte quando la panatura e' dorata e croccante e la carne non e' piu' rosata.",
+   "Lascia riposare le cotolette 2 minuti e servile con le patate, i pomodorini marinati e l'insalata condita con olio e sale."
   ],
-  "nota": "Si possono panare in anticipo e tenere in frigo; infornale solo al momento. Per la bimba taglia le cotolette a strisce, come dei finger food.",
-  "varianti": "Economica: fettine di petto di pollo al posto del tacchino. Per bimbi: ripassale con un cucchiaio di ketchup o un velo di crema di formaggio.",
+  "nota": "La panure tostata si prepara in anticipo, ma le cotolette vanno impanate al momento. Per la bimba taglia le cotolette a strisce, come finger food.",
+  "varianti": "Economica: fette di petto di pollo al posto del tacchino. Per adulti curiosi: aggiungi alla panure olive nere e capperi dissalati tritati.",
   "fonte": {
-   "nome": "GialloZafferano (blog Il caldo sapore del Sud)",
-   "url": "https://blog.giallozafferano.it/ilcaldosaporedelsud/cotolette-di-tacchino-al-forno/"
+   "nome": "GialloZafferano - Cotolette di tacchino",
+   "url": "https://ricette.giallozafferano.it/Cotolette-di-tacchino.html"
   }
  },
  "pollo-arrosto": {
@@ -1463,29 +1423,35 @@ const RICETTE = {
     "v"
    ],
    [
+    "Alloro",
+    2,
+    "foglia",
+    "v"
+   ],
+   [
     "Limone",
     1,
     "pz",
     "v"
    ]
   ],
-  "dispensa": "Olio extravergine, aglio, cipolla, sale, pepe, vino bianco o brodo di dado per bagnare",
+  "dispensa": "Olio extravergine, aglio, sale grosso (14 g), pepe, origano",
   "passi": [
-   "Tira fuori il pollo dal frigo 30 minuti prima, elimina le interiora dalla cavita', passalo sotto acqua fredda e asciugalo molto bene, anche dentro: la pelle asciutta diventa croccante.",
-   "Accendi il forno a 200 gradi statico. Trita finemente rosmarino e salvia con 2 spicchi d'aglio, quindi mescola con 4 cucchiai d'olio, sale e pepe.",
-   "Strofina il pollo con meta' del composto, anche sotto la pelle del petto, che puoi sollevare con le dita. Metti nella pancia mezzo limone tagliato, qualche rametto di rosmarino e uno spicchio d'aglio. Lega le zampe con uno spago da cucina.",
-   "Pela patate e carote e tagliale a pezzi di 3-4 cm (le carote in modo che cuociano in tempi simili alle patate). Condiscile con il resto del composto di erbe, sale e mezza cipolla a spicchi.",
-   "Disponi le verdure sul fondo di una teglia capiente e appoggia il pollo sopra, con il petto verso l'alto. Versa mezzo bicchiere di acqua o vino bianco sul fondo.",
-   "Inforna per 20 minuti a 200 gradi, poi abbassa a 180 e continua per un'altra ora circa. Ogni 20 minuti bagna il pollo con il suo fondo e mescola le verdure.",
-   "Il pollo e' cotto quando una coscia punta con uno stecchino rilascia un liquido limpido e, con un termometro, i 75 gradi sono raggiunti nel punto piu' spesso. Se la pelle scurisce troppo, coprila con un foglio di alluminio.",
-   "Negli ultimi 10 minuti porta il forno a 220 gradi (o grill) per far dorare bene pelle e patate.",
-   "Spegni e lascia riposare il pollo 10 minuti coperto con alluminio, cosi' i succhi si redistribuiscono. Trincialo a pezzi e servilo con le verdure e il fondo di cottura."
+   "Tira fuori il pollo dal frigo 30 minuti prima, togli le interiora dalla cavita', sciacqualo e asciugalo molto bene, anche dentro: la pelle asciutta diventa croccante.",
+   "Accendi il forno statico a 180 gradi. Lega il pollo con lo spago da cucina, passandolo attorno alle cosce e dietro al petto, cosi' mantiene la forma.",
+   "Frulla 14 g di sale grosso (circa 10 g per kg di pollo) con 2 spicchi d'aglio, le foglie di salvia e alloro, il rosmarino e un po' di origano, fino a ottenere un composto aromatico sabbioso.",
+   "Metti il pollo in una teglia, ungilo con olio su tutta la superficie e massaggialo con il composto di erbe e sale, anche all'interno. Aggiungi mezzo limone nella pancia.",
+   "Pela patate e carote, tagliale a pezzi di 3-4 cm e condiscile in una seconda teglia con olio, sale, pepe e rosmarino: cuoceranno separate, cosi' non rilasciano acqua e restano dorate.",
+   "Inforna il pollo a 180 gradi per circa 1 ora e 20 minuti (calcola un'ora per kg, piu' un po' perche' e' piu' di 1 kg). Ogni tanto bagnalo con il fondo di cottura.",
+   "A meta' cottura gira il pollo sull'altro lato per dorarlo in modo uniforme, poi rimettilo con il petto in alto per gli ultimi 20 minuti. Inforna le verdure circa 50 minuti prima della fine, mescolandole a meta'.",
+   "Controlla la cottura con un termometro nella parte centrale della coscia: deve segnare 72 gradi. In assenza di termometro, il succo che esce pungendo la coscia deve essere limpido.",
+   "Sforna e lascia riposare il pollo 10 minuti coperto con alluminio. Trincialo e servilo con le verdure e il fondo di cottura filtrato."
   ],
   "nota": "Le erbe si possono preparare e spalmare la sera prima, lasciando il pollo scoperto in frigo: la pelle verra' ancora piu' croccante. Gli avanzi sono ottimi freddi o sfilacciati in insalata per l'indomani.",
-  "varianti": "Economica: usa 4-5 sovracosce di pollo, risparmi e cuoci in 50 minuti. Per bimbi: elimina l'aglio e usa solo una punta di rosmarino.",
+  "varianti": "Economica: 4-5 sovracosce di pollo con lo stesso condimento, cottura circa 50 minuti a 180 gradi. Per bimbi: dosa meno aglio e salvia nel composto.",
   "fonte": {
-   "nome": "GialloZafferano (blog Rilassarsi cucinando)",
-   "url": "https://blog.giallozafferano.it/rilassarsicucinando/arrosto-di-pollo-con-patate/"
+   "nome": "GialloZafferano - Pollo arrosto",
+   "url": "https://ricette.giallozafferano.it/Pollo-arrosto.html"
   },
   "foto": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Max%27s_Roasted_Chicken_-_Evan_Swigart.jpg/960px-Max%27s_Roasted_Chicken_-_Evan_Swigart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1497,7 +1463,7 @@ const RICETTE = {
  "spaghetti-vongole": {
   "nome": "Spaghetti alle vongole",
   "emoji": "🍤",
-  "tempo": 50,
+  "tempo": 60,
   "costo": 3,
   "prot": [
    "mare"
@@ -1516,7 +1482,7 @@ const RICETTE = {
    ],
    [
     "Vongole veraci",
-    1000,
+    800,
     "g",
     "c"
    ],
@@ -1547,21 +1513,20 @@ const RICETTE = {
   ],
   "dispensa": "Olio extravergine, aglio, sale grosso, pepe, peperoncino (facoltativo, non per la bimba), limone o aceto per l'insalata",
   "passi": [
-   "Metti le vongole a spurgare per almeno 30 minuti (meglio un'ora) in una ciotola con acqua fredda e 30 g di sale grosso per litro, al buio. Non lasciarle in acqua dolce: muoiono.",
-   "Sciacquale bene sotto acqua corrente, strofinandole fra loro, e scarta quelle con il guscio rotto o aperte che non si richiudono al tatto.",
-   "In una padella larga con coperchio scalda 4 cucchiai d'olio con 2 spicchi d'aglio schiacciati (e il peperoncino per gli adulti) a fuoco dolce per 2 minuti, senza far dorare l'aglio.",
-   "Alza la fiamma, versa le vongole, copri e dopo 1 minuto sfuma con il vino. Cuoci con il coperchio per 3-4 minuti, scuotendo la padella, finche' tutte le vongole sono aperte. Elimina quelle rimaste chiuse.",
-   "Spegni il fuoco, togli l'aglio e filtra il liquido con un colino a maglie fitte per eliminare ogni granello di sabbia. Tieni da parte meta' delle vongole sgusciate e il resto con il guscio per scenografia.",
-   "Intanto porta a bollore abbondante acqua con poco sale (le vongole sono gia' salate) e cuoci gli spaghetti 3 minuti meno dei tempi indicati.",
-   "Scola gli spaghetti e versali nella padella con il liquido filtrato e, se vuoi, qualche pomodorino a meta'. Cuoci a fiamma vivace per 2-3 minuti, mescolando e scuotendo, finche' la pasta e' al dente e il sugo si e' fatto cremoso. Aggiungi un po' di acqua di cottura se asciuga.",
-   "Fuori dal fuoco, unisci le vongole, prezzemolo tritato, un filo d'olio crudo e una macinata di pepe. Condisci l'insalata con olio, sale e limone e servila a parte.",
-   "Porta in tavola subito: la pasta alle vongole va mangiata calda, e non si serve il formaggio."
+   "Controlla le vongole: scarta quelle con il guscio rotto o che restano aperte. Mettile a spurgare in una ciotola con acqua fredda e sale grosso (circa 30 g per litro), al buio, per almeno 2 ore (meglio 3, preparale prima del lavoro): la sabbia esce solo con tempo.",
+   "Scolale con le mani senza versare il fondo (la sabbia resta sotto), sciacquale ancora sotto l'acqua e strofinale fra loro. Trita il prezzemolo finemente.",
+   "In una padella larga con coperchio scalda 4 cucchiai d'olio con 1 spicchio d'aglio schiacciato (e un po' di peperoncino per gli adulti) a fiamma media, fino a farlo appena imbiondire.",
+   "Versa le vongole nel tegame caldo, copri e cuoci a fiamma alta, scuotendo di tanto in tanto, per 3-4 minuti finche' si aprono tutte. Se vuoi, sfuma con 80 ml di vino bianco appena le vongole sono nel tegame e lascialo evaporare. Elimina quelle rimaste chiuse.",
+   "Spegni il fuoco, togli l'aglio e filtra il liquido con un colino a maglie fitte, per trattenere ogni granello di sabbia. Rimetti il liquido nel tegame. Sguscia meta' delle vongole e lascia le altre intere per la presentazione.",
+   "Porta a bollore abbondante acqua con pochissimo sale, perche' le vongole sono gia' sapide. Cuoci gli spaghetti per meta' del tempo indicato sulla confezione e tieni da parte un po' d'acqua di cottura.",
+   "Scola la pasta nel tegame con il liquido delle vongole e qualche pomodorino a meta' se li usi. Aggiungi un mestolo di acqua di cottura e finisci di cuocere a fiamma viva per 3-4 minuti, mescolando, finche' gli spaghetti sono al dente e il sugo e' cremoso.",
+   "Fuori dal fuoco unisci tutte le vongole, il prezzemolo, un filo d'olio crudo e una macinata di pepe. Salta ancora per 20 secondi e servi subito, senza formaggio. Condisci a parte l'insalata con olio, sale e limone."
   ],
-  "nota": "Per la bimba sguscia le vongole e togli ogni residuo di guscio; se le trova troppo gommose, tagliale a pezzetti. Il pane per la scarpetta del sughetto e' un piacere da non perdere.",
-  "varianti": "Economica: usa vongole surgelate sgusciate o in busta (15 minuti di scongelamento) oppure telline. Per bimbi: versione in bianco, senza vino e con piu' prezzemolo fresco.",
+  "nota": "Mettile a spurgare al mattino prima di uscire: la cena si prepara in 25 minuti. Per la bimba sguscia le vongole e controlla che non ci siano residui di guscio.",
+  "varianti": "Economica: vongole surgelate sgusciate o telline, e senza vino. Per bimbi: versione in bianco senza peperoncino e vino, con piu' prezzemolo e vongole sgusciate.",
   "fonte": {
-   "nome": "GialloZafferano (blog Il chicco di mais)",
-   "url": "https://blog.giallozafferano.it/ilchiccodimais/spaghetti-alle-vongole-il-segreto-per-farli-cremosi/"
+   "nome": "GialloZafferano - Spaghetti alle vongole",
+   "url": "https://ricette.giallozafferano.it/Spaghetti-alle-vongole.html"
   }
  },
  "orecchiette-broccoli": {
@@ -1573,58 +1538,64 @@ const RICETTE = {
    "suino"
   ],
   "macro": {
-   "p": "salsiccia di maiale e Parmigiano",
-   "c": "orecchiette e pangrattato",
+   "p": "salsiccia di maiale",
+   "c": "orecchiette",
    "v": "broccoli"
   },
   "ingr": [
    [
     "Orecchiette",
-    250,
+    240,
     "g",
     "d"
    ],
    [
     "Broccoli",
-    500,
+    400,
     "g",
     "v"
    ],
    [
     "Salsiccia fresca",
-    250,
+    225,
     "g",
     "c"
    ],
    [
-    "Pangrattato",
+    "Vino bianco secco",
     30,
-    "g",
+    "ml",
     "d"
    ],
    [
-    "Parmigiano",
-    30,
-    "g",
-    "l"
+    "Timo",
+    1,
+    "mazzetto",
+    "v"
+   ],
+   [
+    "Rosmarino",
+    1,
+    "mazzetto",
+    "v"
    ]
   ],
-  "dispensa": "olio extravergine, sale, aglio, peperoncino (facoltativo, solo per gli adulti)",
+  "dispensa": "olio extravergine, sale, pepe nero, aglio, peperoncino (facoltativo, solo per gli adulti)",
   "passi": [
-   "Metti sul fuoco una pentola capiente con 3 litri d'acqua. Intanto pulisci i broccoli: stacca le cimette, taglia i gambi duri e pela quelli piu' teneri, poi riduci tutto a pezzetti di 2-3 cm. Lavali e scolali.",
-   "Quando l'acqua bolle, salala (circa 20 g di sale grosso) e butta i broccoli. Cuocili 6-7 minuti dal bollore: devono essere morbidi ma ancora verdi vivo. Non scolare l'acqua, ti servira' per la pasta.",
-   "Mentre i broccoli cuociono, togli il budello alla salsiccia e sgranala con le mani o con una forchetta. In una padella ampia scalda 1 cucchiaio d'olio con 1 spicchio d'aglio schiacciato a fuoco medio e fai rosolare la salsiccia per 6-8 minuti, rompendo i pezzi, finche' diventa dorata e in padella restano pochi liquidi.",
-   "Con una schiumarola pesca meta' dei broccoli dalla pentola e uniscili alla salsiccia. Schiacciali un po' con il dorso della forchetta: in questo modo si sfaldano e creano una cremina che avvolge la pasta. Elimina l'aglio.",
-   "Porta di nuovo a bollore l'acqua dei broccoli e cuoci le orecchiette per il tempo scritto sulla confezione meno 1 minuto (di solito 10-12 minuti). Nel frattempo, in un padellino a fuoco basso, tosta il pangrattato con un cucchiaio d'olio per 3 minuti, mescolando, fino a doratura.",
-   "Prima di scolare, preleva 1 mestolo d'acqua di cottura. Scola le orecchiette e versale nella padella con salsiccia e broccoli, a fuoco vivo.",
-   "Manteca 1-2 minuti aggiungendo un po' di acqua di cottura, poco alla volta, finche' il condimento diventa cremoso e lega la pasta. Spegni, aggiungi il Parmigiano e mescola.",
-   "Impiatta e cospargi con il pangrattato tostato, che da' una nota croccante. Aggiungi un filo d'olio a crudo e, solo per gli adulti, un po' di peperoncino."
+   "Riempi d'acqua una pentola capiente, salala e portala a bollore. Intanto stacca le cime dei broccoli dal torsolo e dividile a meta' (in quattro se sono grosse): pezzi piccoli cuociono in fretta e si sfaldano nel condimento.",
+   "Tuffa i broccoli nell'acqua bollente, copri e cuoci 6-7 minuti. Non buttare l'acqua: servira' per la pasta e per allungare il condimento.",
+   "Mentre cuociono, trita finemente il timo e un rametto di rosmarino (circa un cucchiaino in tutto). Incidi la salsiccia con un coltello, sfila il budello con le dita e sgranala con una forchetta.",
+   "In una padella ampia scalda 2 cucchiai d'olio con 1 spicchio d'aglio schiacciato a fuoco medio. Quando profuma, versa la salsiccia e dopo pochi secondi le erbe tritate. Rosola 4-5 minuti rompendo i pezzi, finche' la carne perde il colore rosa.",
+   "Sfuma col vino bianco, alza un attimo la fiamma e lascia evaporare del tutto: in padella deve restare solo il grasso saporito della salsiccia.",
+   "Con la schiumarola pesca i broccoli e aggiungili alla salsiccia a piccoli gruppi. Cuoci 3-4 minuti schiacciandone qualcuno con la forchetta, cosi' si crea una cremina. Togli l'aglio e aggiungi un giro di pepe.",
+   "Riporta a bollore la stessa acqua e cuoci le orecchiette per il tempo scritto sulla confezione (di solito 12-14 minuti): assaggia un minuto prima, devono essere al dente.",
+   "Scola le orecchiette direttamente nella padella con la schiumarola, tenendo con te un mestolo d'acqua di cottura. Salta a fuoco vivo 1-2 minuti aggiungendo acqua a cucchiai finche' il condimento e' cremoso e avvolge la pasta. Servi subito."
   ],
-  "nota": "Per la bimba schiaccia bene i broccoli nel condimento: cosi' li mangia senza accorgersene. Puoi cuocere i broccoli e rosolare la salsiccia anche il giorno prima.",
-  "varianti": "Economica: sostituisci la salsiccia con 150 g di pancetta a cubetti. Per i bimbi: salsiccia dolce e niente peperoncino, con una manciata di Parmigiano in piu'.",
+  "nota": "Per la bimba schiaccia bene i broccoli nel condimento, quasi non si vedono. Il condimento si prepara anche in anticipo e si conserva un giorno in frigo; la pasta va aggiunta solo al momento.",
+  "varianti": "Economica: sostituisci parte della salsiccia con pancetta a cubetti. Per i bimbi: salsiccia dolce, niente peperoncino e una spolverata di Parmigiano a fine cottura.",
   "fonte": {
-   "nome": "GialloZafferano (blog Cucino per passione)",
-   "url": "https://blog.giallozafferano.it/cucinoperpassione/orecchiette-con-broccoli-e-salsiccia/"
+   "nome": "GialloZafferano - Orecchiette broccoli e salsiccia",
+   "url": "https://ricette.giallozafferano.it/Orecchiette-broccoli-e-salsiccia.html"
   }
  },
  "pollo-yogurt": {
@@ -1642,15 +1613,21 @@ const RICETTE = {
   },
   "ingr": [
    [
-    "Petto di pollo",
-    400,
+    "Cosce di pollo disossate",
+    500,
     "g",
     "c"
    ],
    [
-    "Yogurt bianco intero",
-    125,
+    "Yogurt bianco naturale",
+    220,
     "g",
+    "l"
+   ],
+   [
+    "Latte",
+    40,
+    "ml",
     "l"
    ],
    [
@@ -1679,27 +1656,27 @@ const RICETTE = {
    ],
    [
     "Curry dolce in polvere",
-    8,
+    6,
     "g",
     "d"
    ]
   ],
-  "dispensa": "olio extravergine, sale, pepe, aglio, cipolla, dado vegetale",
+  "dispensa": "olio extravergine, sale, pepe, aglio, cipolla, origano",
   "passi": [
-   "Taglia il pollo a bocconcini di 2-3 cm, eliminando le parti bianche e nervose. In una ciotola mescola lo yogurt, il curry dolce (4 g), il succo di mezzo limone, 1 spicchio d'aglio tritato finissimo, sale e 1 cucchiaio d'olio. Aggiungi il pollo, mescola e lascia marinare 15 minuti a temperatura ambiente.",
-   "Intanto prepara le verdure: pela le carote e tagliale a rondelle sottili di 3 mm, taglia le zucchine a mezze rondelle. Trita mezza cipolla.",
-   "Risciacqua il riso basmati sotto l'acqua fredda finche' l'acqua diventa quasi limpida: elimina l'amido e lo rende sgranato. Mettilo in una pentola con 1 cucchiaio d'olio e tostalo 1 minuto, poi versa 360 ml d'acqua calda e mezzo cucchiaino di sale.",
-   "Copri e cuoci il riso a fuoco dolcissimo per 10 minuti dalla ripresa del bollore. Spegni senza sollevare il coperchio e lascialo riposare altri 8 minuti: assorbira' tutta l'acqua e sara' soffice.",
-   "In una padella larga fai appassire la cipolla con 2 cucchiai d'olio per 3 minuti. Aggiungi le carote e cuoci 4 minuti, poi le zucchine con un pizzico di curry e sale. Fai saltare a fuoco vivace per 6-7 minuti: devono restare leggermente croccanti. Mettile da parte coperte.",
-   "Nella stessa padella scalda 1 cucchiaio d'olio a fuoco vivo. Scola leggermente i bocconcini dall'eccesso di marinata e rosolali 4-5 minuti girandoli, finche' sono dorati su ogni lato.",
-   "Abbassa il fuoco, versa la marinata rimasta con 3 cucchiai d'acqua e cuoci coperto per 5-6 minuti. Il pollo e' cotto quando, tagliando un pezzo, e' bianco all'interno e il succo e' trasparente. La salsa deve diventare una crema leggera: se si separa, e' perche' il fuoco e' troppo alto.",
-   "Sgrana il riso con una forchetta. Servi il pollo con la sua salsa sopra il riso e le verdure di fianco, con uno spicchio di limone."
+   "Taglia le cosce disossate a bocconi di 3-4 cm, eliminando le parti grasse in eccesso. In una ciotola mescola 150 g di yogurt con il latte, 1 cucchiaio d'olio, 1 spicchio d'aglio spremuto, un cucchiaino di origano, il curry, sale e pepe fino a una crema liscia.",
+   "Immergi il pollo nella marinata, girandolo bene, copri e lascia insaporire in frigo mentre prepari il resto. Per un risultato piu' morbido lasciarlo 30 minuti o piu': se puoi, avvia la marinata al mattino.",
+   "Pela le carote e tagliale a rondelle sottili (3 mm), taglia le zucchine a mezze rondelle e trita mezza cipolla.",
+   "Sciacqua il riso basmati finche' l'acqua e' quasi limpida. Mettilo in una pentola con 1 cucchiaio d'olio, tostalo 1 minuto, versa 360 ml d'acqua calda e un pizzico di sale. Copri, cuoci a fuoco minimo 10 minuti, spegni e lascia riposare chiuso 8 minuti.",
+   "In una padella larga fai appassire la cipolla con 2 cucchiai d'olio per 3 minuti, aggiungi le carote e cuoci 4 minuti, poi le zucchine con un pizzico di sale. Salta a fuoco vivace 6-7 minuti: devono restare leggermente croccanti. Tienile in caldo.",
+   "Prepara la salsa fresca: in una ciotolina mescola 70 g di yogurt con il succo di mezzo limone, un po' di scorza grattugiata, un filo d'olio e un pizzico di sale.",
+   "Scalda 1 cucchiaio d'olio in una padella capiente a fuoco medio-vivace. Metti il pollo con parte della marinata e cuoci 12-14 minuti, girando di tanto in tanto, finche' i bocconi sono dorati e la salsa si e' ristretta in una crema.",
+   "Verifica la cottura tagliando un pezzo grosso: dentro deve essere bianco, senza parti rosate, con succo trasparente. Sgrana il riso con la forchetta e servi con pollo, verdure e la salsa al limone."
   ],
-  "nota": "Per la bimba usa curry dolce e non piccante: lo yogurt rende il pollo morbidissimo e la salsa ricorda quella delle crocchette. Puoi marinare il pollo la mattina in frigo per un sapore piu' intenso.",
-  "varianti": "Economica: usa cosce di pollo disossate al posto del petto. Per i bimbi: riduci il curry a un pizzico e aggiungi 1 cucchiaino di miele alla marinata.",
+  "nota": "Per la bimba tieni il curry davvero dolce o ometti del tutto: lo yogurt rende il pollo molto tenero. Il pollo non va congelato dopo la cottura.",
+  "varianti": "Economica: usa sovracosce con osso (aggiungi 10 minuti di cottura coperto). Per i bimbi: niente curry, solo origano e un cucchiaino di miele nella marinata.",
   "fonte": {
-   "nome": "GialloZafferano (blog Rita amor di cucina)",
-   "url": "https://blog.giallozafferano.it/ritaamordicucina/ricetta-del-pollo-allo-yogurt-e-spezie/"
+   "nome": "GialloZafferano - Cosce di pollo allo yogurt",
+   "url": "https://ricette.giallozafferano.it/Cosce-di-pollo-allo-yogurt.html"
   }
  },
  "torta-salata": {
@@ -1736,15 +1713,15 @@ const RICETTE = {
     "l"
    ],
    [
-    "Uova",
-    2,
-    "pz",
+    "Parmigiano",
+    30,
+    "g",
     "l"
    ],
    [
-    "Parmigiano",
-    40,
-    "g",
+    "Uova",
+    1,
+    "pz",
     "l"
    ],
    [
@@ -1760,22 +1737,22 @@ const RICETTE = {
     "d"
    ]
   ],
-  "dispensa": "olio extravergine, sale, pepe, aglio, noce moscata",
+  "dispensa": "olio extravergine, sale, pepe, noce moscata, erba cipollina o timo se disponibili",
   "passi": [
-   "Accendi il forno statico a 200 C. Togli la pasta sfoglia dal frigo, cosi' si ammorbidisce e si srotola senza spaccarsi.",
-   "Metti gli spinaci surgelati ancora congelati in una padella con 1 cucchiaio d'olio e 1 spicchio d'aglio schiacciato. Copri e cuoci a fuoco medio per 8 minuti, poi scopri e fai evaporare l'acqua per altri 3 minuti, mescolando.",
-   "Trasferisci gli spinaci in un colino, elimina l'aglio e strizzali bene premendo con un cucchiaio. Questo e' il trucco per non avere una torta bagnata: devono risultare asciutti. Tritali grossolanamente con un coltello.",
-   "In una ciotola lavora la ricotta con una forchetta, aggiungi 2 uova (tieni da parte 1 cucchiaio di uovo sbattuto se vuoi spennellare), il Parmigiano, una grattata di noce moscata, sale e pepe. Unisci gli spinaci e mescola bene.",
-   "Srotola la sfoglia con la sua carta forno dentro una teglia da 24 cm, lasciando il bordo che sporge. Bucherella il fondo con una forchetta.",
-   "Versa il ripieno e livellalo. Ripiega il bordo verso l'interno, in modo rustico, e spennella la pasta con un po' di uovo o latte per farla dorare.",
-   "Inforna nel terzo basso del forno e cuoci 25-30 minuti, finche' il bordo e' ben dorato e il ripieno e' sodo: se scuoti la teglia non deve ondeggiare.",
-   "Lascia riposare 5 minuti prima di tagliare, cosi' il ripieno si compatta. Servi con insalata condita con olio e sale e il pane."
+   "Accendi il forno ventilato a 190 C. Tira fuori la sfoglia dal frigo cosi' si ammorbidisce.",
+   "Metti gli spinaci ancora surgelati in una padella con 3 cucchiai d'acqua, copri e cuoci a fuoco medio-basso 8 minuti. Scopri e asciuga il liquido per 2-3 minuti mescolando.",
+   "Versali in un colino, lasciali intiepidire 5 minuti e strizzali con forza premendo con un cucchiaio (o dentro un canovaccio). E' il segreto di un ripieno compatto e non acquoso.",
+   "Scola la ricotta in un colino per qualche minuto. Nel frullatore metti gli spinaci, 1 cucchiaio d'olio, la ricotta, il Parmigiano, il tuorlo dell'uovo, sale, pepe e una grattata di noce moscata. Frulla a intermittenza fino a una crema liscia, verde e omogenea.",
+   "Fodera con carta forno uno stampo da 24 cm e adagia la sfoglia lasciando sporgere il bordo. Bucherella il fondo con una forchetta.",
+   "Versa la crema e livellala. Ripiega il bordo verso il centro, in modo rustico. Sbatti l'albume avanzato con un cucchiaio d'olio e spennella i bordi per doratura e croccantezza.",
+   "Inforna nel ripiano medio per 28-30 minuti. La torta e' pronta quando il bordo e' dorato e il centro e' sodo: se muovi lo stampo non ondeggia.",
+   "Lasciala raffreddare 10 minuti prima di tagliare, cosi' il ripieno si assesta. Servi con insalata condita e pane."
   ],
-  "nota": "Si prepara il ripieno la sera prima e si inforna al volo. La bimba puo' aiutarti a ripiegare il bordo e a spennellare.",
-  "varianti": "Economica: usa 150 g di pasta sfoglia fatta con farina e olio (pasta matta) o sfoglia gia' pronta in offerta. Per i bimbi: aggiungi 80 g di prosciutto cotto a dadini nel ripieno.",
+  "nota": "Il ripieno puo' essere frullato la sera prima. La bimba puo' ripiegare i bordi e aiutarti a spennellare. Si conserva 2-3 giorni in frigo.",
+  "varianti": "Economica: usa una pasta matta (farina, olio e acqua) al posto della sfoglia. Per i bimbi: aggiungi 80 g di prosciutto cotto a dadini al ripieno, dopo aver frullato.",
   "fonte": {
-   "nome": "GialloZafferano (blog Pelle di pollo)",
-   "url": "https://blog.giallozafferano.it/pelledipollo/ricetta-torta-salata-con-ricotta-e-spinaci/"
+   "nome": "GialloZafferano - Torta salata ricotta e spinaci",
+   "url": "https://ricette.giallozafferano.it/Torta-salata-ricotta-e-spinaci.html"
   },
   "foto": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Torta_salata_asparagi_e_gamberetti.jpeg/960px-Torta_salata_asparagi_e_gamberetti.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1882,7 +1859,7 @@ const RICETTE = {
   "ingr": [
    [
     "Farina",
-    300,
+    500,
     "g",
     "d"
    ],
@@ -1891,12 +1868,6 @@ const RICETTE = {
     60,
     "g",
     "l"
-   ],
-   [
-    "Lievito istantaneo per torte salate",
-    0.5,
-    "bustina",
-    "d"
    ],
    [
     "Stracchino",
@@ -1923,22 +1894,22 @@ const RICETTE = {
     "v"
    ]
   ],
-  "dispensa": "sale, olio extravergine, acqua tiepida",
+  "dispensa": "sale fino, bicarbonato (1 pizzico), olio extravergine, acqua tiepida",
   "passi": [
-   "Versa a fontana sul piano di lavoro 300 g di farina con mezza bustina di lievito istantaneo e 1 cucchiaino raso di sale (circa 6 g). Aggiungi lo strutto a pezzetti, a temperatura ambiente.",
-   "Strofina farina e strutto tra le dita finche' non senti piu' grumi e il composto sembra sabbia grossa. E' il passaggio che rende la piadina friabile e morbida.",
-   "Versa a poco a poco circa 150 ml d'acqua tiepida impastando. Lavora 5-6 minuti finche' l'impasto e' liscio, elastico e non appiccica. Se e' secco aggiungi acqua a cucchiaini, se e' molle un po' di farina.",
-   "Forma una palla, avvolgila nella pellicola e lasciala riposare 20 minuti a temperatura ambiente: senza questo riposo si ritira quando la stendi.",
-   "Intanto lava la rucola e tagliali a meta' i pomodorini, condendoli con olio e un pizzico di sale. Tieni pronti stracchino e prosciutto.",
-   "Dividi l'impasto in 6 palline da circa 80 g. Stendi ciascuna con il mattarello in un disco sottile di 2-3 mm (circa 20 cm), con un po' di farina sul piano. Bucherella con una forchetta per evitare grosse bolle.",
-   "Scalda bene una padella antiaderente o una piastra a fuoco medio-alto, senza olio. Cuoci ogni piadina 1 minuto e mezzo per lato: sono pronte quando compaiono macchioline scure e qualche bolla. Se si bruciano troppo presto, abbassa il fuoco. Tienile impilate coperte da un canovaccio, restano morbide.",
-   "Spalma meta' di ciascuna piadina calda con lo stracchino (che si scioglie), aggiungi prosciutto, rucola e pomodorini, chiudi a mezzaluna e servi subito."
+   "In una ciotola versa 500 g di farina, 10 g di sale fino, un pizzico di bicarbonato e lo strutto a pezzetti a temperatura ambiente.",
+   "Aggiungi 220 g d'acqua tiepida a poco a poco, impastando con la mano nella ciotola finche' la farina ha assorbito tutto il liquido.",
+   "Rovescia sul piano e lavora 5-6 minuti: l'impasto deve essere liscio, omogeneo e morbido. Coprilo con la ciotola rovesciata e lascialo riposare 25 minuti: senza riposo la pasta si ritira mentre la stendi.",
+   "Intanto lava la rucola e dividi i pomodorini a spicchi, conditi con olio e sale. Tieni a portata stracchino e prosciutto.",
+   "Dividi l'impasto in 6 pezzi uguali (circa 130 g) e forma delle palline ruotandole sul piano. Coprile e lasciale riposare ancora 5 minuti.",
+   "Scalda bene una o due padelle antiaderenti a fuoco medio-alto, senza olio. Schiaccia una pallina con le mani su un piano infarinato e stendila con il mattarello in un disco di 22-24 cm e 2-3 mm di spessore, ruotandolo per tenerlo tondo.",
+   "Appoggia la piadina nella padella ben calda e stendila con la mano. Cuoci circa 2 minuti, poi girala con una spatola e cuoci l'altro lato 1-2 minuti: deve avere macchie dorate e bolle, senza bruciare. Se la fiamma e' troppo alta l'interno resta crudo. Impila le piadine man mano e coprile con un canovaccio.",
+   "Farcisci ancora calde: stracchino spalmato sulla meta', poi prosciutto, rucola e pomodorini. Chiudi a mezzaluna e servi."
   ],
-  "nota": "L'impasto si stende in un attimo: la bimba puo' formare le palline e decidere il ripieno della sua. Le piadine avanzate si congelano tra fogli di carta forno.",
-  "varianti": "Senza strutto: usa 50 ml di olio extravergine e 100 ml di acqua e mezzo bicchiere di latte. Per i bimbi: ripieno di sola mozzarella e prosciutto, rucola a parte.",
+  "nota": "Con due padelle si cuociono due piadine alla volta. La bimba puo' formare le palline e scegliere il suo ripieno; le piadine avanzate si congelano gia' cotte.",
+  "varianti": "Senza strutto: 50 ml d'olio extravergine e un goccio di latte tiepido in piu'. Per i bimbi: farcitura di sola mozzarella e prosciutto cotto, con la rucola a parte.",
   "fonte": {
-   "nome": "GialloZafferano (blog Dulcis in forno)",
-   "url": "https://blog.giallozafferano.it/dulcisinforno/piadina-romagnola/"
+   "nome": "GialloZafferano - Piadina romagnola fatta in casa",
+   "url": "https://ricette.giallozafferano.it/Piadina-romagnola.html"
   },
   "foto": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Piadina.jpg/960px-Piadina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1950,15 +1921,15 @@ const RICETTE = {
  "risotto-pescatora": {
   "nome": "Risotto ai frutti di mare",
   "emoji": "🦐",
-  "tempo": 60,
+  "tempo": 75,
   "costo": 3,
   "prot": [
    "mare"
   ],
   "macro": {
    "p": "frutti di mare",
-   "c": "riso",
-   "v": "zucchine e pomodorini"
+   "c": "riso Carnaroli",
+   "v": "zucchine, carota e sedano"
   },
   "ingr": [
    [
@@ -1969,7 +1940,7 @@ const RICETTE = {
    ],
    [
     "Frutti di mare misti surgelati",
-    400,
+    500,
     "g",
     "s"
    ],
@@ -1980,22 +1951,16 @@ const RICETTE = {
     "v"
    ],
    [
-    "Pomodorini",
-    150,
+    "Carote",
+    50,
     "g",
     "v"
    ],
    [
-    "Passata di pomodoro",
-    100,
-    "ml",
-    "d"
-   ],
-   [
-    "Vino bianco secco",
-    80,
-    "ml",
-    "d"
+    "Sedano",
+    1,
+    "costa",
+    "v"
    ],
    [
     "Prezzemolo",
@@ -2004,40 +1969,41 @@ const RICETTE = {
     "v"
    ],
    [
-    "Burro",
-    20,
-    "g",
-    "l"
+    "Vino bianco secco",
+    70,
+    "ml",
+    "d"
    ],
    [
-    "Limone",
-    1,
-    "pz",
-    "v"
+    "Burro",
+    50,
+    "g",
+    "l"
    ]
   ],
-  "dispensa": "olio extravergine, sale, pepe, aglio, cipolla, dado vegetale",
+  "dispensa": "olio extravergine, sale, pepe nero, aglio, cipolla, dado vegetale, peperoncino (facoltativo)",
   "passi": [
-   "Scongela i frutti di mare in frigo la notte prima o per 1 ora in una ciotola d'acqua fredda. Scolali e tamponali bene con carta assorbente: l'acqua in eccesso renderebbe il risotto slavato.",
-   "Prepara 900 ml di brodo vegetale con il dado e tienilo caldo a fuoco basso. Taglia le zucchine a cubetti da 1 cm e i pomodorini a quarti. Trita finemente mezza cipolla e un po' di prezzemolo.",
-   "In una padella larga scalda 2 cucchiai d'olio con 1 spicchio d'aglio schiacciato. Aggiungi i frutti di mare, alza il fuoco e fai saltare 2-3 minuti, poi sfuma con 40 ml di vino. Quando e' evaporato togli meta' dei frutti di mare con il loro liquido e tienili da parte, e lascia gli altri in padella a cuocere altri 3 minuti.",
-   "In una casseruola scalda 2 cucchiai d'olio e fai appassire la cipolla per 4 minuti a fuoco dolce, senza farla scurire. Aggiungi il riso e tostalo 2 minuti mescolando: i chicchi devono diventare caldi e traslucidi, con il centro ancora bianco.",
-   "Sfuma con i restanti 40 ml di vino e lascialo evaporare del tutto. Unisci la passata, i pomodorini, le zucchine e il contenuto della padella dei frutti di mare cotti per 3 minuti (senza l'aglio).",
-   "Cuoci aggiungendo il brodo a mestoli, solo quando il precedente e' stato assorbito, mescolando spesso e tenendo la fiamma media. Il risotto cuoce circa 16-18 minuti.",
-   "Due minuti prima della fine unisci i frutti di mare tenuti da parte con il loro liquido: cuocendo poco restano morbidi e non gommosi.",
-   "Spegni, aggiungi il burro freddo a pezzetti e mescola energicamente per 1 minuto: e' la mantecatura che rende il risotto all'onda. Copri e lascia riposare 2 minuti. Cospargi con prezzemolo e scorza di limone grattugiata e servi subito."
+   "Scongela i frutti di mare in frigo la notte prima (o 1 ora in acqua fredda). Scolali e asciugali con carta assorbente: l'acqua in eccesso renderebbe il risotto slavato. Prepara 900 ml di brodo vegetale con il dado e tienilo caldo.",
+   "Trita finemente mezza cipolla, la carota, il sedano e un ciuffo di prezzemolo. Taglia le zucchine a cubetti di 1 cm.",
+   "In un tegame largo scalda 3 cucchiai d'olio e metti il trito con 1 spicchio d'aglio intero. Cuoci 8-10 minuti a fiamma bassa mescolando, finche' le verdure sono morbide e profumate. Togli l'aglio.",
+   "Alza la fiamma al massimo, unisci i frutti di mare e salta 2 minuti. Sfuma con 30 ml di vino e lascia evaporare, poi sposta tutto in una ciotola coperta, tenendo da parte anche il liquido che si e' formato.",
+   "Nello stesso tegame versa il riso e tostalo 1-2 minuti a fuoco vivo mescolando di continuo: i chicchi devono diventare caldi e traslucidi. Sfuma con 40 ml di vino e attendi che evapori.",
+   "Aggiungi le zucchine e comincia la cottura a mestoli di brodo caldo, mescolando di tanto in tanto e aggiungendo il liquido filtrato dei frutti di mare. Il risotto cuoce circa 16-18 minuti: attendi che un mestolo sia assorbito prima di aggiungere il successivo.",
+   "A 2 minuti dalla fine rimetti nel risotto i frutti di mare con il loro liquido: cuocendo cosi' poco restano teneri e non gommosi.",
+   "Spegni il fuoco, aggiungi 50 g di burro freddissimo a cubetti, il prezzemolo tritato e una macinata di pepe. Manteca con energia 1 minuto.",
+   "Copri e lascia riposare 2 minuti: il risotto deve essere cremoso e all'onda. Servi subito, senza formaggio."
   ],
-  "nota": "Il risotto e' pronto quando e' cremoso e il chicco ha ancora un piccolo cuore al dente. Non usare formaggio su questo risotto, copre il sapore del mare.",
-  "varianti": "Economica: usa un mix di frutti di mare in offerta e aggiungi 100 g di gamberetti surgelati sgusciati. Per i bimbi: taglia i frutti di mare piccoli e leva i pezzi piu' gommosi dal piatto della bimba.",
+  "nota": "Il burro freddo e' il trucco della cremosita'. Per la bimba taglia a pezzetti i molluschi piu' grandi.",
+  "varianti": "Economica: mix di frutti di mare surgelati in offerta e 150 g di calamari a rondelle. Per i bimbi: abbonda con le zucchine e riduci i molluschi dal piatto.",
   "fonte": {
-   "nome": "GialloZafferano (blog Sapore di Arianna)",
-   "url": "https://blog.giallozafferano.it/saporediarianna/risotto-ai-frutti-di-mare-surgelati-cremoso/"
+   "nome": "GialloZafferano - Risotto ai frutti di mare",
+   "url": "https://ricette.giallozafferano.it/Risotto-ai-frutti-di-mare.html"
   }
  },
  "calzoni": {
   "nome": "Calzoni al forno ripieni di prosciutto cotto, mozzarella e ricotta con insalata",
   "emoji": "🥟",
-  "tempo": 120,
+  "tempo": 130,
   "costo": 2,
   "prot": [
    "salumi",
@@ -2051,14 +2017,14 @@ const RICETTE = {
   "ingr": [
    [
     "Farina",
-    400,
+    500,
     "g",
     "d"
    ],
    [
-    "Lievito di birra secco",
-    1,
-    "bustina",
+    "Lievito di birra fresco",
+    25,
+    "g",
     "d"
    ],
    [
@@ -2075,21 +2041,15 @@ const RICETTE = {
    ],
    [
     "Ricotta",
-    200,
+    150,
     "g",
     "l"
    ],
    [
     "Passata di pomodoro",
-    100,
+    150,
     "ml",
     "d"
-   ],
-   [
-    "Parmigiano",
-    30,
-    "g",
-    "l"
    ],
    [
     "Insalata a foglie",
@@ -2110,23 +2070,23 @@ const RICETTE = {
     "v"
    ]
   ],
-  "dispensa": "olio extravergine, sale, pepe, zucchero, origano",
+  "dispensa": "olio extravergine, sale fino, pepe, zucchero, origano",
   "passi": [
-   "In una ciotola sciogli il lievito di birra secco (7 g) in 250 ml d'acqua tiepida con 1 cucchiaino di zucchero e attendi 5 minuti. Aggiungi 400 g di farina, 1 cucchiaino di sale e 2 cucchiai d'olio.",
-   "Impasta 8-10 minuti sul piano infarinato finche' e' liscio, elastico e si stacca dalle mani. Se e' troppo appiccicoso aggiungi farina a cucchiai.",
-   "Forma una palla, mettila in una ciotola unta, copri con pellicola e lascia lievitare in un luogo tiepido (forno spento con la luce accesa) per 1 ora, finche' raddoppia di volume.",
-   "Prepara il ripieno: scola la mozzarella tagliata a dadini e lasciala in un colino 30 minuti, altrimenti rilascia acqua. Mescola la ricotta con il Parmigiano, pepe e un pizzico di sale. Taglia il prosciutto cotto a striscioline.",
-   "Accendi il forno a 220 C (statico) con una teglia dentro. Sgonfia l'impasto, dividilo in 4 parti e stendi ciascuna in un disco di 20 cm di diametro e 3-4 mm di spessore.",
-   "Spalma poca passata sulla meta' di ogni disco, lasciando 2 cm di bordo libero. Aggiungi ricotta, mozzarella, prosciutto e un pizzico di origano. Non esagerare con il ripieno, o i calzoni si aprono in cottura.",
-   "Inumidisci il bordo con un dito bagnato, ripiega il disco a mezzaluna e sigilla premendo e ripiegando il bordo (o con i rebbi di una forchetta). Fai 2 forellini sulla superficie per fare uscire il vapore e spennella con olio.",
-   "Metti i calzoni su carta forno sulla teglia calda e cuoci 18-20 minuti, finche' sono gonfi e dorati. Lasciali intiepidire 5 minuti, perche' la mozzarella interna e' bollente.",
-   "Servi con insalata mista condita con olio, sale e pomodorini a spicchi e carote a julienne."
+   "Sciogli 25 g di lievito fresco in 300 ml d'acqua tiepida con 1 cucchiaino di zucchero. In una ciotola metti 500 g di farina, aggiungi l'acqua con il lievito, 10 g di sale e 2 cucchiai d'olio.",
+   "Impasta 8-10 minuti sul piano infarinato finche' e' liscio, elastico e non si attacca alle mani.",
+   "Forma una palla, mettila in una ciotola unta e coprila. Lascia lievitare in un posto tiepido e asciutto (forno spento con luce accesa) per circa 2 ore, finche' raddoppia.",
+   "Prepara il ripieno: taglia la mozzarella a cubetti e lasciala scolare in un colino almeno 30 minuti, altrimenti inumidisce l'impasto. Condisci la passata con 1 cucchiaio d'olio, sale e origano. Taglia il prosciutto a pezzetti e lavora la ricotta con un pizzico di sale e pepe.",
+   "Accendi il forno ventilato a 220 C. Sgonfia l'impasto sul piano infarinato, dividilo in 4 pezzi e stendi ciascuno in un disco di circa 22 cm e 3 mm di spessore.",
+   "Su meta' di ogni disco spalma un cucchiaio di passata, lasciando 2 cm di bordo libero, e distribuisci mozzarella, ricotta e prosciutto. Non esagerare col ripieno o si aprira' in cottura.",
+   "Ripiega il disco a mezzaluna, premi i bordi con i rebbi di una forchetta per sigillare bene, fai due piccoli tagli sopra per far uscire il vapore e spennella con olio.",
+   "Adagia i calzoni su una teglia con carta forno e cuoci 18-20 minuti, finche' sono gonfi e dorati. Lasciali intiepidire 5 minuti: il ripieno e' bollente.",
+   "Intanto condisci l'insalata con pomodorini a spicchi e carote a julienne, olio e sale, e servila di fianco."
   ],
-  "nota": "Prepara l'impasto di mattina: lievita lentamente in frigo e ti serve solo stenderlo. La bimba puo' farcire un calzone mini tutto suo.",
-  "varianti": "Economica: usa l'impasto della pizza comprato dal panettiere e mozzarella per pizza a cubetti. Per i bimbi: ripieno di sola ricotta e prosciutto, senza pomodoro.",
+  "nota": "L'impasto si prepara la mattina e lievita lentamente in frigo. La bimba puo' farcire un calzone mini a sua scelta.",
+  "varianti": "Economica: impasto da pizza del panettiere e mozzarella per pizza. Per i bimbi: ripieno di ricotta e prosciutto senza pomodoro.",
   "fonte": {
-   "nome": "GialloZafferano (blog La cucina di Vane)",
-   "url": "https://blog.giallozafferano.it/lacucinadivane/ricetta-calzone-al-forno/"
+   "nome": "GialloZafferano - Mini calzoni al forno",
+   "url": "https://ricette.giallozafferano.it/Mini-calzoni-al-forno.html"
   },
   "foto": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Pizza_Calzone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -2138,7 +2098,7 @@ const RICETTE = {
  "spezzatino-polenta": {
   "nome": "Spezzatino di manzo con piselli e polenta",
   "emoji": "🥘",
-  "tempo": 120,
+  "tempo": 135,
   "costo": 2,
   "prot": [
    "rossa"
@@ -2150,20 +2110,20 @@ const RICETTE = {
   },
   "ingr": [
    [
-    "Spezzatino di manzo",
-    500,
+    "Spalla di manzo a cubetti",
+    600,
     "g",
     "c"
    ],
    [
     "Piselli surgelati",
-    250,
+    300,
     "g",
     "s"
    ],
    [
     "Carote",
-    150,
+    80,
     "g",
     "v"
    ],
@@ -2174,15 +2134,21 @@ const RICETTE = {
     "v"
    ],
    [
-    "Passata di pomodoro",
-    200,
-    "ml",
+    "Concentrato di pomodoro",
+    15,
+    "g",
     "d"
    ],
    [
     "Farina",
-    15,
+    20,
     "g",
+    "d"
+   ],
+   [
+    "Vino bianco secco",
+    80,
+    "ml",
     "d"
    ],
    [
@@ -2196,30 +2162,24 @@ const RICETTE = {
     30,
     "g",
     "l"
-   ],
-   [
-    "Rosmarino",
-    1,
-    "mazzetto",
-    "v"
    ]
   ],
-  "dispensa": "olio extravergine, sale, pepe, cipolla, dado vegetale",
+  "dispensa": "olio extravergine, sale, pepe nero, cipolla, dado vegetale (per 400 ml di brodo)",
   "passi": [
-   "Asciuga bene i pezzi di manzo con carta assorbente: la carne umida non rosola, lessa. Infarinali leggermente passandoli in 15 g di farina e scuoti l'eccesso.",
-   "Trita finemente mezza cipolla, la carota e il sedano. In una casseruola dal fondo spesso scalda 3 cucchiai d'olio e fai appassire il trito per 5 minuti a fuoco dolce, finche' e' morbido e dorato.",
-   "Alza il fuoco e aggiungi la carne a meta' alla volta, per non abbassare la temperatura. Falla rosolare 8-10 minuti, girandola, finche' ogni lato e' ben colorito: questo da' il sapore profondo allo spezzatino.",
-   "Versa la passata diluita con un mestolo d'acqua calda, aggiungi un rametto di rosmarino, sale e pepe. Porta a leggero bollore, copri e cuoci a fuoco bassissimo per 60-70 minuti, mescolando ogni tanto e aggiungendo acqua calda (o brodo) se asciuga troppo.",
-   "Dopo un'ora controlla la carne: e' pronta quando si taglia con la forchetta senza resistenza. Se e' ancora dura prolunga di 15-20 minuti. Aggiungi i piselli surgelati e cuoci altri 15 minuti scoperto, facendo restringere il sugo.",
-   "Mentre lo spezzatino finisce, prepara la polenta: porta a bollore 900 ml d'acqua con 1 cucchiaio di sale. Versa a pioggia 220 g di farina per polenta mescolando con una frusta per evitare i grumi.",
-   "Abbassa la fiamma e cuoci mescolando spesso con un cucchiaio di legno per il tempo indicato sulla confezione (da 8 minuti per la precotta a 40 per la tradizionale). E' pronta quando si stacca dalle pareti della pentola. Unisci il Parmigiano e un filo d'olio.",
-   "Servi la polenta calda in piatti fondi con lo spezzatino e il suo sugo sopra."
+   "Taglia la carne a cubetti di 2-3 cm. Mettila in un sacchetto o in una ciotola con 20 g di farina, mescola bene e trasferiscila in un colino: scuoti per eliminare la farina in eccesso, cosi' lo spezzatino non si impasta.",
+   "Trita finemente mezza cipolla, la carota e il sedano. Prepara 400 ml di brodo con il dado e tienilo caldo.",
+   "In una pentola dal fondo spesso scalda 3 cucchiai d'olio a fiamma vivace e rosola la carne circa 5 minuti, mescolando spesso, finche' e' ben colorita su ogni lato. Sala e pepa. Se la pentola e' piccola, rosola in due volte.",
+   "Sfuma con il vino bianco e lascia evaporare del tutto, poi abbassa leggermente il fuoco e unisci il trito di verdure. Mescola e copri con il brodo caldo: deve arrivare quasi a coprire la carne.",
+   "Aggiungi il concentrato di pomodoro e mescola. Copri e fai sobbollire a fuoco medio-basso circa 85 minuti, mescolando ogni tanto e aggiungendo brodo caldo (o acqua) se asciuga troppo.",
+   "Dopo 85 minuti la carne deve cedere alla forchetta. Scopri, unisci i piselli e cuoci altri 8 minuti a fuoco medio per restringere il sugo, che deve diventare denso e lucido.",
+   "A 20 minuti dalla fine porta a bollore 900 ml d'acqua salata e versa a pioggia la farina per polenta, mescolando con la frusta per evitare i grumi. Cuoci a fuoco basso mescolando spesso per il tempo scritto sulla confezione: e' pronta quando si stacca dalle pareti.",
+   "Unisci alla polenta il Parmigiano e un filo d'olio. Servi in piatti fondi con lo spezzatino e il sugo sopra."
   ],
-  "nota": "Lo spezzatino e' ancora piu' buono il giorno dopo: preparalo in anticipo e scaldalo piano. Per la bimba taglia la carne in pezzetti piccoli con il cucchiaio.",
-  "varianti": "Economica: usa muscolo o reale di manzo, che cuoce di piu' ma costa meno. Per i bimbi: sostituisci la polenta con purè di patate cremoso.",
+  "nota": "Lo spezzatino e' ancora migliore il giorno dopo e si conserva 2-3 giorni in frigo. Taglia la carne in pezzetti piccoli per la bimba.",
+  "varianti": "Economica: usa muscolo o reale di manzo, che cuociono piu' a lungo ma costano meno. Per i bimbi: servi con purea di patate al posto della polenta.",
   "fonte": {
-   "nome": "GialloZafferano (blog Dulcis in forno)",
-   "url": "https://blog.giallozafferano.it/dulcisinforno/spezzatino-di-manzo/"
+   "nome": "GialloZafferano - Spezzatino con piselli",
+   "url": "https://ricette.giallozafferano.it/Spezzatino-con-piselli.html"
   },
   "foto": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/001_Spezzatino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -2231,7 +2191,7 @@ const RICETTE = {
  "minestrone": {
   "nome": "Minestrone di verdure con orzo e crostoni al formaggio",
   "emoji": "🍲",
-  "tempo": 90,
+  "tempo": 100,
   "costo": 1,
   "prot": [
    "legumi",
@@ -2245,25 +2205,25 @@ const RICETTE = {
   "ingr": [
    [
     "Orzo perlato",
-    120,
+    100,
     "g",
     "d"
    ],
    [
     "Fagioli cannellini cotti",
-    240,
+    200,
     "g",
     "d"
    ],
    [
     "Patate",
-    250,
+    200,
     "g",
     "v"
    ],
    [
     "Carote",
-    150,
+    100,
     "g",
     "v"
    ],
@@ -2275,8 +2235,26 @@ const RICETTE = {
    ],
    [
     "Sedano",
-    2,
+    1,
     "costa",
+    "v"
+   ],
+   [
+    "Porro",
+    1,
+    "pz",
+    "v"
+   ],
+   [
+    "Zucca",
+    200,
+    "g",
+    "v"
+   ],
+   [
+    "Pomodorini",
+    150,
+    "g",
     "v"
    ],
    [
@@ -2286,10 +2264,10 @@ const RICETTE = {
     "s"
    ],
    [
-    "Passata di pomodoro",
-    100,
-    "ml",
-    "d"
+    "Rosmarino",
+    1,
+    "mazzetto",
+    "v"
    ],
    [
     "Pane",
@@ -2305,28 +2283,28 @@ const RICETTE = {
    ],
    [
     "Parmigiano",
-    40,
+    50,
     "g",
     "l"
    ]
   ],
-  "dispensa": "olio extravergine, sale, pepe, aglio, cipolla, dado vegetale",
+  "dispensa": "olio extravergine, sale, pepe nero, cipolla, alloro (2 foglie)",
   "passi": [
-   "Pela le patate e le carote, lava le zucchine e il sedano. Taglia tutte le verdure a cubetti di circa 1 cm: la dimensione uniforme garantisce la stessa cottura. Trita mezza cipolla.",
-   "Scola i fagioli cannellini dal liquido e sciacquali sotto l'acqua fredda per eliminare il sapore del liquido di conserva.",
-   "In una pentola alta scalda 3 cucchiai d'olio e fai appassire cipolla, sedano e carote per 6 minuti a fuoco medio. Aggiungi le patate e cuoci altri 2 minuti, poi unisci la passata e mescola.",
-   "Versa 1,5 litri d'acqua calda con 1 cucchiaio di dado vegetale, porta a bollore, copri e cuoci a fuoco dolce per 30 minuti.",
-   "Aggiungi l'orzo perlato (non serve ammollo), le zucchine e meta' dei fagioli. Cuoci altri 25-30 minuti, mescolando ogni tanto: se la zuppa si addensa troppo, allunga con acqua calda.",
-   "Schiaccia gli altri fagioli con una forchetta e uniscili con i piselli surgelati 10 minuti prima della fine: i fagioli schiacciati danno cremosita' al brodo.",
-   "Prepara i crostoni: accendi il grill del forno a 200 C. Taglia il pane a fette spesse 1 cm, condiscile con un filo d'olio e coprile con mozzarella a fettine e Parmigiano grattugiato.",
-   "Gratina 5-6 minuti sotto il grill, finche' il formaggio e' fuso e dorato. Controlla spesso perche' si brucia in fretta.",
-   "Il minestrone e' pronto quando l'orzo e' tenero e le verdure sono morbide ma non sfatte. Spegni, aggiusta di sale, aggiungi un filo d'olio a crudo e lascia riposare 5 minuti. Servi caldo con i crostoni."
+   "Lava le verdure. Pela zucca, patate e carote e tagliale a cubetti di 1 cm. Taglia le zucchine a dadini, affetta il porro finemente e trita il sedano e mezza cipolla. Dividi in quarti i pomodorini. Sciacqua i fagioli cotti.",
+   "Lega 1 rametto di rosmarino e 2 foglie d'alloro con lo spago, cosi' si tolgono facilmente.",
+   "In una pentola capiente scalda 4 cucchiai d'olio e fai appassire a fuoco dolce porro, cipolla, sedano e carota per circa 10 minuti, mescolando spesso, finche' sono morbidi senza colorire.",
+   "Unisci il mazzetto aromatico, poi zucca, patate e orzo perlato. Mescola 1 minuto e copri con 1,6 litri d'acqua. Porta a bollore, copri e cuoci 25-30 minuti a fuoco dolce.",
+   "Aggiungi le zucchine e i fagioli, schiacciandone una parte con la forchetta per dare cremosita' al brodo. Cuoci altri 10 minuti.",
+   "Unisci i piselli surgelati e i pomodorini, regola la densita' con acqua calda, sala e pepa. Prosegui 8-10 minuti, finche' orzo e verdure sono teneri ma non sfatti. Se vuoi, aggiungi una crosta di Parmigiano a fine cottura.",
+   "Accendi il grill del forno a 200 C. Taglia il pane a fette di 1 cm, condiscile con un filo d'olio, coprile con mozzarella a fettine e Parmigiano grattugiato.",
+   "Gratina 5-6 minuti sotto il grill, controllando perche' si brucia in fretta, finche' il formaggio e' fuso e dorato.",
+   "Togli il mazzetto aromatico, aggiusta di sale e aggiungi un filo d'olio a crudo. Servi caldo con i crostoni."
   ],
-  "nota": "Il minestrone migliora il giorno dopo e si congela in porzioni: cucinane il doppio. La bimba puo' intingere i crostoni nella zuppa.",
-  "varianti": "Economica: usa fagioli secchi ammollati (piu' economici) e verdure di stagione. Per i bimbi: frulla meta' del minestrone per renderlo cremoso e nascondere le verdure.",
+  "nota": "Per la bimba frulla o passa col passaverdure una parte del minestrone: con i crostoni croccanti piace subito. Si conserva 2-3 giorni in frigo e si congela senza orzo.",
+  "varianti": "Economica: usa verdure di stagione che hai in frigo e fagioli secchi ammollati. Per i bimbi: passa tutto il minestrone al passaverdure e servi con crostini di pane.",
   "fonte": {
-   "nome": "GialloZafferano (blog Adatta la ricetta)",
-   "url": "https://blog.giallozafferano.it/adattalaricetta/zuppa-di-verdure-e-legumi-con-orzo/"
+   "nome": "GialloZafferano - Minestrone di verdure",
+   "url": "https://ricette.giallozafferano.it/Minestrone-di-verdure.html"
   },
   "foto": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Minestrone_soup.jpg/960px-Minestrone_soup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -2394,21 +2372,21 @@ const RICETTE = {
   ],
   "dispensa": "olio extravergine, sale, pepe, cipolla, zucchero",
   "passi": [
-   "Accendi il forno a 200 gradi statico. Metti sul fuoco una pentola capiente con 3 litri d'acqua: servira' per la pasta.",
-   "Trita finemente mezza cipolla e falla appassire in 3 cucchiai d'olio a fuoco dolce per 5 minuti, senza farla colorire. Se si scurisce diventa amara.",
-   "Lava le zucchine, tagliale a cubetti di circa un centimetro e uniscile alla cipolla. Alza la fiamma a media e rosolale 5 minuti, mescolando, finche' sono appena dorate ai bordi.",
-   "Versa la passata, mezzo cucchiaino di zucchero per togliere l'acidita', un pizzico di sale e qualche foglia di basilico spezzata. Cuoci con coperchio socchiuso per 12 minuti: il sugo deve restare fluido ma non acquoso.",
-   "Intanto sala l'acqua e lessa i rigatoni dandogli solo meta' del tempo scritto sulla confezione, circa 6-7 minuti: finiranno la cottura nel forno. Scolali tenendo da parte un mestolino di acqua di cottura.",
-   "In una ciotola lavora la ricotta con una forchetta, un pizzico di sale, pepe e due cucchiai di Parmigiano finche' e' cremosa. Taglia la mozzarella a dadini e falla sgocciolare su un colino.",
-   "Unisci i rigatoni al sugo, aggiungi meta' della ricotta e la mozzarella e mescola, allungando con un po' di acqua di cottura se e' asciutto. Versa in una teglia unta.",
-   "Distribuisci sopra il resto della ricotta a cucchiaiate, spolvera con il Parmigiano rimasto e inforna per 12-15 minuti, fino a quando la superficie e' dorata e ai bordi il sugo borbotta.",
-   "Fai riposare 5 minuti fuori dal forno: la pasta si assesta e si taglia a porzioni senza sfaldarsi. Completa con basilico fresco."
+   "Accendi il forno statico a 180 gradi e metti sul fuoco una pentola capiente con 3 litri d'acqua per la pasta.",
+   "Trita mezza cipolla e falla appassire in 3 cucchiai d'olio a fuoco dolce per 5 minuti, senza farla colorire: se si scurisce il sugo diventa amaro.",
+   "Taglia le zucchine a cubetti di circa un centimetro, uniscile alla cipolla e rosolale a fiamma media per 5 minuti, mescolando, finche' sono appena dorate ai bordi.",
+   "Versa la passata, mezzo cucchiaino di zucchero per smorzare l'acidita', un pizzico di sale e qualche foglia di basilico spezzata. Cuoci a fuoco basso con il coperchio socchiuso per 12-15 minuti, finche' il sugo e' denso ma ancora fluido.",
+   "Sala l'acqua e lessa i rigatoni per 5-6 minuti soltanto: devono restare molto al dente, perche' finiranno di cuocere in forno. Scolali tenendo da parte un mestolino d'acqua di cottura.",
+   "In una ciotola schiaccia la ricotta con la forchetta insieme a un pizzico di sale, pepe e due cucchiai di Parmigiano, fino a renderla cremosa. Taglia la mozzarella a dadini e lasciala sgocciolare in un colino.",
+   "Condisci i rigatoni con il sugo e meta' della ricotta, aggiungi la mozzarella e, se serve, un goccio d'acqua di cottura. Versa tutto in una teglia unta, livella e distribuisci sopra il resto della ricotta a cucchiaiate e il Parmigiano rimasto.",
+   "Inforna a 180 gradi per 15 minuti. Poi accendi il grill a 240 gradi per 5 minuti, controllando a vista, per ottenere una crosticina dorata senza bruciare la superficie.",
+   "Lascia riposare 5 minuti fuori dal forno cosi' la pasta si compatta e si porziona senza sfaldarsi. Completa con basilico fresco."
   ],
   "nota": "Per la bimba puoi frullare le zucchine nel sugo con il minipimer, cosi' le mangia senza accorgersene. Puoi preparare la teglia al mattino e infornarla la sera, aggiungendo 5 minuti.",
   "varianti": "Economica: sostituisci la mozzarella con un po' di Parmigiano in piu'; per i bimbi: pasta piu' piccola, tipo mezze maniche, e sugo frullato.",
   "fonte": {
-   "nome": "Fatto in casa da Benedetta - Rigatoni al forno",
-   "url": "https://www.fattoincasadabenedetta.it/ricetta/rigatoni-al-forno/"
+   "nome": "GialloZafferano - Pasta al forno (tecnica di cottura; non esiste una pagina ufficiale con ricotta, la versione ricotta e' adattata)",
+   "url": "https://ricette.giallozafferano.it/Pasta-al-forno.html"
   }
  },
  "tacchino-piselli": {
@@ -2422,7 +2400,7 @@ const RICETTE = {
   "macro": {
    "p": "Tacchino",
    "c": "Patate",
-   "v": "Piselli, carota e sedano"
+   "v": "Piselli, carota e pomodoro"
   },
   "ingr": [
    [
@@ -2433,13 +2411,13 @@ const RICETTE = {
    ],
    [
     "Patate",
-    500,
+    450,
     "g",
     "v"
    ],
    [
     "Piselli surgelati",
-    250,
+    200,
     "g",
     "s"
    ],
@@ -2450,20 +2428,14 @@ const RICETTE = {
     "v"
    ],
    [
-    "Sedano",
-    1,
-    "costa",
-    "v"
-   ],
-   [
     "Passata di pomodoro",
-    200,
+    250,
     "ml",
     "d"
    ],
    [
     "Farina",
-    15,
+    30,
     "g",
     "d"
    ],
@@ -2476,20 +2448,20 @@ const RICETTE = {
   ],
   "dispensa": "olio extravergine, sale, pepe, cipolla, dado vegetale",
   "passi": [
-   "Taglia il tacchino a bocconcini di 2-3 centimetri, eliminando eventuali pezzi di cartilagine. Tamponali con carta da cucina: se sono umidi non si rosolano ma bollono.",
-   "Passa i bocconcini in un cucchiaio di farina scuotendoli bene. La farina darà un sugo leggermente legato e una crosticina saporita.",
-   "Trita cipolla, carota e sedano molto fini e falli appassire in 3 cucchiai d'olio in un tegame largo, a fuoco medio-basso, per 6 minuti, finche' il soffritto e' morbido e dorato.",
-   "Alza il fuoco e aggiungi il tacchino. Rosolalo 5 minuti, girandolo, finche' non e' piu' rosa all'esterno su tutti i lati.",
-   "Versa la passata e circa 250 ml di acqua calda in cui hai sciolto un pezzetto di dado. Aggiungi un rametto di rosmarino, copri e cuoci a fiamma bassa per 10 minuti.",
-   "Pela le patate e tagliale a tocchetti di 2 centimetri. Uniscile al tacchino, aggiusta di sale e prosegui con il coperchio per 15 minuti, mescolando una volta a meta'.",
-   "Quando mancano 8-10 minuti, aggiungi i piselli ancora surgelati. Se il sugo si e' ristretto troppo, allungalo con un mestolino d'acqua calda.",
-   "E' pronto quando una forchetta entra senza sforzo nel tacchino e nelle patate, e il sugo e' denso e lucido. Togli il rosmarino e lascia riposare 3 minuti prima di servire."
+   "Metti sul fuoco 250 ml di acqua con un pezzetto di dado: servira' come brodo, e tenerlo caldo fa ripartire subito la cottura. Intanto taglia il tacchino a bocconcini di circa 1,5 centimetri, piu' piccoli della ricetta classica per rispettare i tempi di una cena feriale.",
+   "Trita finemente mezza cipolla e la carota. Pela le patate e tagliale a cubetti di 1 centimetro: cosi' cuoceranno insieme al tacchino.",
+   "Scalda 2 cucchiai d'olio in un tegame e fai dorare cipolla e carota a fuoco medio-alto per 4-5 minuti, mescolando spesso.",
+   "Unisci il tacchino e rosolalo per 2-3 minuti, finche' perde il colore rosa. Cospargilo con la farina e lasciala tostare 2 minuti mescolando: il sugo verra' piu' vellutato.",
+   "Versa la passata e il brodo caldo, aggiungi un rametto di rosmarino, sale e pepe. Copri e cuoci a fuoco dolce per 10 minuti.",
+   "Aggiungi le patate, mescola, copri e prosegui per 10 minuti, mescolando una volta a meta'. Se si restringe troppo, allunga con un mestolino d'acqua calda.",
+   "Unisci i piselli ancora surgelati e cuoci altri 8 minuti con il coperchio.",
+   "E' pronto quando il tacchino e le patate si infilzano senza sforzo e il sugo e' denso e lucido. Togli il rosmarino e lascia riposare 3 minuti prima di servire."
   ],
-  "nota": "Usa le cosce e non il petto: restano morbide anche dopo la cottura in umido, perfette per una bimba di 7 anni. Il giorno dopo e' ancora piu' buono, quindi puoi raddoppiare le dosi.",
-  "varianti": "Economica: usa pollo (sovracosce) al posto del tacchino; per i bimbi: schiaccia qualche patata nel sugo per renderlo piu' cremoso.",
+  "nota": "Usa le cosce o i fusi: restano piu' morbidi del petto, adatti a una bimba di 7 anni. Il giorno dopo e' ancora piu' saporito: se hai tempo, cuoci 15 minuti in piu' per una carne piu' tenera.",
+  "varianti": "Economica: usa sovracosce di pollo al posto del tacchino; per i bimbi: schiaccia qualche patata nel sugo per renderlo piu' cremoso. Il petto richiede 20 minuti in piu' di cottura.",
   "fonte": {
-   "nome": "Fatto in casa da Benedetta - Spezzatino con piselli",
-   "url": "https://www.fattoincasadabenedetta.it/ricetta/spezzatino-con-piselli/"
+   "nome": "GialloZafferano - Spezzatino di tacchino",
+   "url": "https://ricette.giallozafferano.it/Spezzatino-di-tacchino.html"
   }
  },
  "pasta-fagioli": {
@@ -2498,10 +2470,11 @@ const RICETTE = {
   "tempo": 40,
   "costo": 1,
   "prot": [
-   "legumi"
+   "legumi",
+   "salumi"
   ],
   "macro": {
-   "p": "Fagioli borlotti",
+   "p": "Fagioli borlotti e pancetta",
    "c": "Pasta corta",
    "v": "Soffritto e spinaci"
   },
@@ -2514,9 +2487,15 @@ const RICETTE = {
    ],
    [
     "Pasta corta",
-    150,
+    180,
     "g",
     "d"
+   ],
+   [
+    "Pancetta dolce",
+    80,
+    "g",
+    "c"
    ],
    [
     "Carote",
@@ -2532,7 +2511,7 @@ const RICETTE = {
    ],
    [
     "Passata di pomodoro",
-    150,
+    220,
     "ml",
     "d"
    ],
@@ -2555,22 +2534,22 @@ const RICETTE = {
     "l"
    ]
   ],
-  "dispensa": "olio extravergine, sale, pepe, aglio, cipolla, dado vegetale",
+  "dispensa": "olio extravergine, sale, pepe, aglio, cipolla",
   "passi": [
-   "Scola i fagioli e sciacquali sotto l'acqua fredda per eliminare il liquido di conservazione, che e' troppo salato e un po' viscido.",
-   "Trita finemente mezza cipolla, la carota e il sedano. Falli stufare in 4 cucchiai d'olio in una pentola, a fuoco dolce, per 8 minuti, finche' il soffritto e' ben morbido.",
-   "Aggiungi uno spicchio d'aglio schiacciato e un rametto di rosmarino, mescola per un minuto, poi versa la passata e lasciala restringere 3 minuti.",
-   "Unisci i fagioli e 800 ml di acqua calda con mezzo dado sciolto. Porta a bollore e cuoci a fiamma media per 10 minuti.",
-   "Togli l'aglio e il rosmarino. Con il minipimer frulla circa un terzo del contenuto direttamente in pentola: questo e' il trucco per ottenere una minestra cremosa senza panna.",
-   "Aggiungi gli spinaci surgelati e riporta a bollore. Versa la pasta corta e cuocila direttamente nella minestra per il tempo indicato sulla confezione, mescolando spesso perche' non si attacchi sul fondo.",
-   "Se la minestra si addensa troppo, allunga con acqua calda: la pasta continua ad assorbire anche dopo la cottura. Deve risultare cremosa ma ancora scorrevole, non un purè.",
-   "Spegni, copri e lascia riposare 5 minuti. Servi con pepe, un filo d'olio crudo e Parmigiano grattugiato."
+   "Scola i fagioli e sciacquali sotto l'acqua fredda per eliminare il liquido di conservazione, troppo salato. I fagioli in barattolo sono gia' cotti e sostituiscono ammollo e ora di bollitura.",
+   "Trita finemente mezza cipolla, la carota e il sedano. Taglia la pancetta a dadini.",
+   "In una pentola larga fai rosolare la pancetta con un cucchiaio d'olio a fuoco medio per 3-4 minuti, finche' si scioglie il grasso. Aggiungi il soffritto e stufalo 6 minuti a fuoco dolce, fino a farlo ammorbidire.",
+   "Unisci due spicchi d'aglio schiacciati, un rametto di rosmarino e i fagioli. Versa la passata, un pizzico di pepe e lascia insaporire 5 minuti a fuoco medio; poi togli aglio e rosmarino.",
+   "Preleva un mestolo abbondante di fagioli con un po' di liquido e frullali con il minipimer in un bicchiere alto, fino a ottenere una crema. Rimettila in pentola: e' il trucco per una minestra cremosa senza panna.",
+   "Aggiungi 800 ml di acqua calda e gli spinaci surgelati e porta a bollore. Versa la pasta e cuocila direttamente nella minestra per il tempo scritto sulla confezione, mescolando spesso per non farla attaccare.",
+   "Se la minestra si asciuga, aggiungi acqua calda: la pasta continua ad assorbire anche a fuoco spento. Deve risultare densa ma ancora scorrevole.",
+   "Spegni, copri e lascia riposare 5 minuti. Servi con un filo d'olio a crudo, pepe e Parmigiano."
   ],
-  "nota": "Per la bimba frulla un po' di piu' la zuppa e togli il rosmarino: cosi' non trova pezzetti verdi. Se avanza, il giorno dopo si addensa e si scalda con un goccio d'acqua.",
-  "varianti": "Economica: usa i fagioli secchi ammollati la sera prima, costano meta'; con le croste di Parmigiano nella pentola il gusto migliora.",
+  "nota": "Per la bimba frulla un po' di piu' la zuppa e togli il rosmarino: cosi' non trova pezzetti verdi. Se avanza, il giorno dopo si addensa e si scalda con un goccio d'acqua (in frigo dura 1-2 giorni).",
+  "varianti": "Economica: usa i fagioli secchi ammollati la sera prima, costano meta'; vegetariana: elimina la pancetta e aggiungi un po' di olio in piu'.",
   "fonte": {
-   "nome": "Il Cucchiaio d'Argento - Pasta e fagioli",
-   "url": "https://www.cucchiaio.it/ricetta/ricetta-pasta-fagioli/"
+   "nome": "GialloZafferano - Pasta e fagioli con pancetta",
+   "url": "https://ricette.giallozafferano.it/Pasta-e-fagioli-con-pancetta.html"
   },
   "foto": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Pasta_e_fagioli_cannellini.jpg/960px-Pasta_e_fagioli_cannellini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -2638,20 +2617,20 @@ const RICETTE = {
   ],
   "dispensa": "olio extravergine, sale, pepe, aglio",
   "passi": [
-   "Accendi il forno a 200 gradi statico. Se il nasello e' surgelato, scongelalo in frigo la notte prima oppure in acqua fredda nella busta chiusa per 20 minuti; poi tamponalo bene con carta da cucina.",
-   "Pela le patate e le carote, affettale sottili, circa 3 millimetri. Lessa le patate e le carote in acqua salata bollente per 5 minuti: cosi' saranno morbide al momento giusto insieme al pesce.",
-   "Taglia le zucchine a rondelle sottili e i pomodorini a meta'. Trita il prezzemolo con mezzo spicchio d'aglio.",
-   "Ritaglia 3 fogli di carta forno grandi circa 40 centimetri e disponi al centro di ciascuno un letto di patate, carote e zucchine, in modo da fare una base uniforme. Condisci con sale e un filo d'olio.",
-   "Appoggia sopra un filetto di nasello (taglia a pezzi il piu' grande per avere porzioni simili), sala leggermente, aggiungi i pomodorini, il trito di prezzemolo, il succo di mezzo limone e un cucchiaio d'olio.",
-   "Chiudi il cartoccio portando insieme i lembi lunghi, piegali due volte e ripiega le estremita' a caramella: non deve uscire vapore, perche' e' proprio il vapore che cuoce il pesce.",
-   "Sistema i cartocci su una teglia e inforna per 18-20 minuti, finche' la carta e' gonfia e leggermente dorata.",
-   "Porta in tavola i cartocci chiusi e aprili a tavola per far sentire il profumo: il pesce e' cotto quando la polpa e' bianca e si sfalda facilmente con la forchetta. Servi con uno spicchio di limone."
+   "Accendi il forno statico a 200 gradi. Se il nasello e' surgelato, scongelalo in frigo la notte prima oppure in busta chiusa in acqua fredda per 20 minuti; poi tamponalo bene con carta da cucina.",
+   "Pela patate e carote e affettale sottili, circa 3 millimetri. Lessale in acqua salata bollente per 5 minuti e scolale: cosi' saranno tenere nello stesso tempo del pesce.",
+   "Taglia le zucchine a rondelle sottili e i pomodorini a meta'. Trita il prezzemolo con mezzo spicchio d'aglio e affetta mezzo limone a fettine sottili.",
+   "Per ogni porzione prepara un foglio di alluminio e sopra uno di carta forno, grandi circa 40 centimetri: l'alluminio tiene chiuso il pacchetto, la carta evita il contatto con il cibo.",
+   "Al centro di ciascun foglio fai un letto di patate, carote e zucchine, sala e condisci con un filo d'olio. Appoggia un filetto di nasello (taglia il piu' grande per avere porzioni simili), sala leggermente e aggiungi pomodorini, trito di prezzemolo e due fettine di limone.",
+   "Condisci con un cucchiaio d'olio e il succo del limone avanzato. Chiudi il cartoccio unendo i lembi lunghi, piegali due volte e ripiega le estremita' a caramella: non deve uscire vapore, perche' il pesce cuoce proprio nel suo vapore.",
+   "Sistema i cartocci su una teglia e inforna a 200 gradi per 20-25 minuti, finche' il cartoccio e' gonfio.",
+   "Servi i cartocci ancora chiusi e aprili a tavola per sentire il profumo. Il pesce e' cotto quando la polpa e' bianca e si sfalda con la forchetta; se e' ancora traslucida richiudi 3 minuti."
   ],
-  "nota": "Prima di servire alla bimba controlla bene che non ci siano lische rimaste, passando le dita sul filetto. Fai il cartoccio piu' piccolo per lei: la scena di aprire un pacchetto la diverte.",
-  "varianti": "Economica: usa merluzzo surgelato in filetti singoli; per i bimbi: sostituisci i pomodorini con piselli surgelati e togli l'aglio.",
+  "nota": "Prima di servire alla bimba controlla che non ci siano lische sul filetto, passando le dita sulla polpa. Fai per lei un cartoccio piu' piccolo: aprire il pacchetto la diverte.",
+  "varianti": "Economica: usa merluzzo surgelato in filetti; per i bimbi: sostituisci i pomodorini con piselli surgelati e togli l'aglio.",
   "fonte": {
-   "nome": "Il Cucchiaio d'Argento - Tranci di nasello al forno con patate",
-   "url": "https://www.cucchiaio.it/ricetta/tranci-di-nasello-al-forno-con-patate/"
+   "nome": "GialloZafferano - Spigola al cartoccio (tecnica; non c'e' una pagina ufficiale per il nasello, e' adattata)",
+   "url": "https://ricette.giallozafferano.it/Spigola-al-cartoccio.html"
   }
  },
  "uova-purgatorio": {
@@ -2720,26 +2699,26 @@ const RICETTE = {
   ],
   "dispensa": "olio extravergine, sale, pepe, cipolla, origano",
   "passi": [
-   "Trita finemente mezza cipolla e falla appassire in 3 cucchiai d'olio in una padella larga con coperchio, a fuoco dolce, per 5 minuti: deve diventare trasparente, non scurire.",
-   "Versa la passata, aggiungi un pizzico di sale e qualche foglia di basilico. Cuoci a fuoco medio per 12-15 minuti con il coperchio socchiuso, finche' il sugo e' denso e quando passi il cucchiaio sul fondo lascia una striscia.",
-   "Intanto prepara l'insalata: lava le foglie e asciugale bene, taglia i pomodorini a meta' e grattugia la carota. Condisci solo all'ultimo con olio e sale.",
-   "Quando il sugo e' pronto, abbassa il fuoco e incorpora la ricotta a cucchiaiate: fara' un sugo piu' dolce e cremoso, perfetto per i piu' piccoli.",
-   "Con il dorso del cucchiaio forma 6 piccole fossette nel sugo. Rompi ogni uovo prima in una tazzina e fallo scivolare delicatamente in una fossetta, cosi' eviti i gusci e non rompi i tuorli.",
-   "Sala leggermente gli albumi, copri e cuoci a fuoco molto basso per 5-6 minuti, finche' gli albumi sono bianchi e opachi. I tuorli saranno ancora morbidi; per la bimba prolunga di 2 minuti e saranno sodi.",
+   "Trita finemente mezza cipolla e falla appassire in 3 cucchiai d'olio in una padella larga con coperchio, a fuoco dolce, per 5 minuti: deve diventare trasparente e non scurire.",
+   "Versa la passata, aggiungi un pizzico di sale e qualche foglia di basilico. Cuoci a fuoco medio per circa 15 minuti, con il coperchio socchiuso, finche' il sugo si addensa e passando il cucchiaio sul fondo lascia una striscia.",
+   "Intanto prepara l'insalata: lava e asciuga le foglie, taglia i pomodorini a meta' e grattugia la carota. Condisci solo all'ultimo con olio e sale.",
+   "A sugo pronto abbassa la fiamma e incorpora la ricotta a cucchiaiate: renderà il sugo piu' dolce e cremoso, ideale per i piu' piccoli.",
+   "Con il dorso del cucchiaio fai 6 piccole fossette nel sugo. Rompi ogni uovo prima in una tazzina e fallo scivolare delicatamente in una fossetta, cosi' eviti i gusci e non rompi il tuorlo. Distanziale tra loro.",
+   "Sala leggermente gli albumi, copri e cuoci a fuoco medio-basso per circa 4 minuti, finche' gli albumi sono bianchi e opachi e i tuorli restano morbidi. Per la bimba prolunga di 2-3 minuti, fino ad avere il tuorlo sodo.",
    "Mentre le uova cuociono, tosta il pane a fette nel tostapane o in forno a 200 gradi per 5 minuti, fino a doratura.",
-   "Porta la padella direttamente in tavola con un pizzico di origano e pepe. Si mangia facendo la scarpetta con il pane tostato, accompagnata dall'insalata."
+   "Porta la padella direttamente in tavola con un pizzico di origano e pepe, e fai la scarpetta con il pane tostato, accompagnando con l'insalata."
   ],
-  "nota": "Cuoci le uova della bimba un po' di piu', fino a tuorlo sodo, e dille che il pane e' la barchetta per il sugo. Il sugo si puo' fare in anticipo: scaldalo e aggiungi le uova all'ultimo.",
-  "varianti": "Economica: salta la ricotta e usa passata pura; per i bimbi: omettendo il peperoncino e frullando il sugo, e' piu' liscio.",
+  "nota": "Cuoci le uova della bimba un po' di piu', fino a tuorlo sodo, e presenta il pane come barchetta per il sugo. Il sugo si prepara in anticipo: scaldalo e aggiungi le uova all'ultimo.",
+  "varianti": "Di stagione in primavera: aggiungi asparagi saltati in padella 5 minuti sopra le uova; economica: salta la ricotta e usa solo passata.",
   "fonte": {
-   "nome": "Fatto in casa da Benedetta - Uova al purgatorio",
-   "url": "https://www.fattoincasadabenedetta.it/ricetta/uova-al-purgatorio/"
+   "nome": "GialloZafferano - Uova in purgatorio con asparagi",
+   "url": "https://ricette.giallozafferano.it/Uova-in-purgatorio-con-asparagi.html"
   }
  },
  "piselli-seppie": {
   "nome": "Seppie con piselli e polenta",
   "emoji": "🦑",
-  "tempo": 100,
+  "tempo": 80,
   "costo": 2,
   "prot": [
    "mare"
@@ -2747,42 +2726,30 @@ const RICETTE = {
   "macro": {
    "p": "Seppie",
    "c": "Polenta",
-   "v": "Piselli, carota e sedano"
+   "v": "Piselli e pomodoro"
   },
   "ingr": [
    [
     "Seppie pulite",
-    700,
+    750,
     "g",
     "c"
    ],
    [
     "Piselli surgelati",
-    300,
+    350,
     "g",
     "s"
    ],
    [
-    "Carote",
-    1,
-    "pz",
-    "v"
-   ],
-   [
-    "Sedano",
-    1,
-    "costa",
-    "v"
-   ],
-   [
     "Passata di pomodoro",
-    200,
+    350,
     "ml",
     "d"
    ],
    [
     "Vino bianco secco",
-    100,
+    50,
     "ml",
     "d"
    ],
@@ -2799,23 +2766,23 @@ const RICETTE = {
     "v"
    ]
   ],
-  "dispensa": "olio extravergine, sale, pepe, aglio, cipolla",
+  "dispensa": "olio extravergine, sale, pepe, cipolla, dado vegetale",
   "passi": [
-   "Se le seppie sono surgelate, scongelale in frigo la notte prima. Sciacquale, tamponale e tagliale a listarelle larghe 1 centimetro e lunghe circa 4: se sono grandi la cottura sara' piu' lunga, quindi tagliale piu' piccole.",
-   "Trita mezza cipolla, la carota e il sedano finemente. Falli rosolare in 4 cucchiai d'olio con uno spicchio d'aglio schiacciato in un tegame ampio, a fuoco medio-basso, per 8 minuti.",
-   "Alza la fiamma, aggiungi le seppie e rosolale 5 minuti: perderanno acqua, aspetta che evapori quasi del tutto prima di proseguire.",
-   "Sfuma con il vino bianco e lascia evaporare 3-4 minuti, finche' non senti piu' l'odore di alcol.",
-   "Aggiungi la passata diluita con un bicchiere d'acqua, copri e cuoci a fiamma bassissima per 35-40 minuti, mescolando ogni tanto. Non salare ancora: il sale ora indurirebbe i piselli.",
-   "Aggiungi i piselli surgelati e cuoci altri 15-20 minuti. Le seppie sono pronte quando la forchetta entra senza resistenza e il sugo e' denso; se serve, togli il coperchio per restringerlo. Sala ora e togli l'aglio.",
-   "Prepara la polenta 15 minuti prima di servire: porta a bollore 800 ml d'acqua salata, versa la farina a pioggia mescolando con la frusta e cuoci a fuoco basso per il tempo indicato sulla confezione, mescolando di frequente.",
+   "Se le seppie sono surgelate, scongelale in frigo la notte prima. Sciacquale, tamponale e tagliale a listarelle di 1 centimetro e lunghe 4: i tentacoli si cuociono insieme al mantello. Metti sul fuoco un pentolino con acqua e un po' di dado per avere brodo caldo.",
+   "Trita finemente una cipolla media e falla appassire in 4 cucchiai d'olio a fuoco basso, con un mestolino di brodo, per 8-10 minuti, finche' e' morbidissima e non colorita.",
+   "Alza la fiamma, aggiungi le seppie e mescola per qualche minuto: perderanno acqua. Sala poco e pepa.",
+   "Quando il fondo e' quasi asciutto, sfuma con il vino bianco e lascia evaporare completamente, 2-3 minuti.",
+   "Unisci i piselli ancora surgelati (basta sciacquarli) e la passata. Aggiungi un mestolo di brodo, abbassa la fiamma, copri e cuoci per 15-20 minuti, poi controlla.",
+   "Le seppie surgelate o grosse possono volere altri 20-25 minuti: sono cotte quando una forchetta entra nel pezzo piu' spesso senza resistenza. Aggiungi brodo se serve. A cottura finita assaggia e aggiusta di sale, poi aggiungi il prezzemolo tritato.",
+   "Prepara la polenta 15 minuti prima di servire: porta a bollore 800 ml d'acqua salata, versa la farina a pioggia mescolando con la frusta e cuoci a fuoco basso per il tempo indicato sulla confezione, mescolando spesso.",
    "La polenta e' pronta quando si stacca dalle pareti della pentola. Versane un mestolo in ogni piatto, fai un incavo e riempilo con seppie e piselli.",
-   "Completa con prezzemolo tritato e un filo d'olio a crudo."
+   "Completa con un filo d'olio crudo e, se vuoi, qualche fetta di pane casareccio tostato."
   ],
-  "nota": "Per la bimba taglia le seppie in pezzetti piccoli: la polenta morbida compensa la masticazione. Il sugo si puo' preparare il giorno prima, riscaldando con un goccio d'acqua.",
-  "varianti": "Economica: usa calamari o seppioline surgelate; per i bimbi: servi sul riso o su pastina invece della polenta.",
+  "nota": "Per la bimba taglia le seppie in pezzetti piccoli: la polenta morbida compensa la masticazione. Il sugo si prepara il giorno prima e si scalda con un goccio d'acqua.",
+  "varianti": "Economica: usa calamari o seppioline surgelate; per i bimbi: servi su pastina o riso invece della polenta.",
   "fonte": {
-   "nome": "Fatto in casa da Benedetta - Seppie in umido con piselli",
-   "url": "https://www.fattoincasadabenedetta.it/ricetta/seppie-in-umido-con-piselli/"
+   "nome": "GialloZafferano - Seppie con piselli",
+   "url": "https://ricette.giallozafferano.it/Seppie-con-piselli.html"
   }
  },
  "carbonara": {
@@ -2842,19 +2809,19 @@ const RICETTE = {
    ],
    [
     "Guanciale",
-    100,
+    110,
     "g",
     "c"
    ],
    [
     "Uova",
-    4,
+    5,
     "pz",
     "l"
    ],
    [
     "Pecorino romano",
-    50,
+    40,
     "g",
     "l"
    ],
@@ -2873,21 +2840,21 @@ const RICETTE = {
   ],
   "dispensa": "olio extravergine, sale, pepe nero in grani",
   "passi": [
-   "Lava i finocchi, elimina le barbe e il torsolo duro e affettali sottilissimi. Mettili in acqua fredda con ghiaccio per 15 minuti: diventano croccanti e meno amari. Poi scolali e asciugali.",
-   "Condiscili con il succo di mezzo limone, olio, sale e pepe e lasciali da parte in frigo.",
-   "Metti a bollire 3 litri d'acqua. Taglia il guanciale a listarelle spesse circa mezzo centimetro, eliminando la cotenna dura.",
-   "Prepara la crema: in una ciotola rompi 2 uova intere piu' 2 tuorli (conserva gli albumi per una frittata), aggiungi il pecorino grattugiato e abbondante pepe macinato al momento. Mescola con la forchetta fino a ottenere una crema densa.",
-   "Rosola il guanciale in una padella ampia senza olio, a fuoco medio-basso, per 8-10 minuti, finche' e' dorato e croccante fuori e il grasso si e' sciolto. Spegni e lascialo nel suo grasso.",
-   "Sala l'acqua e lessa gli spaghetti 1 minuto meno del tempo scritto sulla confezione. Prima di scolare, tieni da parte una tazza d'acqua di cottura.",
-   "Scola e versa la pasta nella padella con il guanciale, fuori dal fuoco. Mescola 30 secondi per insaporire, poi lascia intiepidire 1 minuto: se la padella e' troppo calda le uova si strapazzano.",
-   "Aggiungi la crema d'uovo e mescola vivacemente, aggiungendo 2-3 cucchiai d'acqua di cottura per ottenere una salsa liscia e lucida che avvolge la pasta.",
-   "Impiatta subito con una macinata di pepe e un po' di pecorino. Servi con l'insalata di finocchi a parte."
+   "Lava i finocchi, elimina barbe e torsolo duro e affettali sottilissimi. Tienili in acqua fredda con ghiaccio per 15 minuti: diventano croccanti e meno amari. Scolali, asciugali e condiscili con succo di mezzo limone, olio, sale e pepe. Mettili in frigo.",
+   "Porta a bollore 3 litri d'acqua in una pentola. Elimina la cotenna dal guanciale, taglialo a fette e poi a listarelle spesse circa un centimetro.",
+   "Separa 5 uova: usa solo i 5 tuorli (gli albumi avanzati vanno in una frittata). In una ciotola sbatti i tuorli con il pecorino grattugiato e abbondante pepe macinato al momento, fino a una crema liscia e densa.",
+   "Rosola il guanciale in una padella antiaderente larga, senza olio, a fiamma medio-alta per circa 10 minuti, finche' e' dorato e croccante fuori ma non bruciato: se si scurisce diventa amaro.",
+   "Intanto sala l'acqua e cuoci gli spaghetti al dente, 1 minuto meno del tempo scritto sulla confezione. Tieni da parte una tazza d'acqua di cottura.",
+   "Spegni il fuoco sotto la padella, togli il guanciale con una schiumarola lasciando il grasso nella padella, e aggiungi una mestolata d'acqua di cottura.",
+   "Scola la pasta direttamente nella padella e saltala un attimo nel grasso.",
+   "Sempre a fuoco spento versa la crema di tuorli e pecorino e mescola in fretta; se serve, aggiungi un cucchiaio d'acqua di cottura per ottenere una salsa liscia e lucida. Il calore residuo basta: sul fuoco le uova si strapazzano.",
+   "Rimetti il guanciale, mescola ancora e servi subito con altro pecorino e pepe, con l'insalata di finocchi a parte."
   ],
-  "nota": "Per la bimba usa meno pepe e cuoci la sua porzione 30 secondi in piu' sul fuoco bassissimo, cosi' l'uovo e' ben cotto. Mescola sempre fuori dal fuoco: e' il segreto per non fare la frittata.",
-  "varianti": "Economica: sostituisci il guanciale con la pancetta tesa; per i bimbi: aggiungi meta' Parmigiano e meta' pecorino per un sapore piu' dolce.",
+  "nota": "Per la bimba usa meno pepe e metti nel suo piatto meta' Parmigiano e meta' pecorino per un sapore piu' dolce; la sua porzione puo' stare 30 secondi in piu' su fuoco bassissimo perche' l'uovo sia ben cotto.",
+  "varianti": "Economica: sostituisci il guanciale con pancetta tesa; per i bimbi: usa meta' Parmigiano al posto del pecorino.",
   "fonte": {
-   "nome": "Il Cucchiaio d'Argento - Spaghetti alla carbonara",
-   "url": "https://www.cucchiaio.it/ricetta/ricetta-spaghetti-carbonara/"
+   "nome": "GialloZafferano - Spaghetti alla Carbonara",
+   "url": "https://ricette.giallozafferano.it/Spaghetti-alla-Carbonara.html"
   },
   "foto": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Espaguetis_carbonara.jpg/960px-Espaguetis_carbonara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -2899,7 +2866,7 @@ const RICETTE = {
  "arista-maiale": {
   "nome": "Arista di maiale al forno con patate e carote",
   "emoji": "🥩",
-  "tempo": 120,
+  "tempo": 105,
   "costo": 2,
   "prot": [
    "suino"
@@ -2941,41 +2908,47 @@ const RICETTE = {
     "v"
    ],
    [
+    "Alloro",
+    2,
+    "foglia",
+    "v"
+   ],
+   [
     "Latte",
-    250,
+    300,
     "ml",
     "l"
    ],
    [
     "Burro",
-    20,
+    30,
     "g",
     "l"
    ],
    [
     "Vino bianco secco",
-    100,
+    80,
     "ml",
     "d"
    ]
   ],
-  "dispensa": "olio extravergine, sale, pepe, aglio",
+  "dispensa": "olio extravergine, sale, pepe, aglio, cipolla",
   "passi": [
-   "Tira fuori l'arista dal frigo almeno 30 minuti prima: la carne a temperatura ambiente cuoce in modo uniforme. Accendi il forno a 180 gradi statico.",
-   "Legala con lo spago da cucina a distanza di 3 centimetri, inserendo sotto un rametto di rosmarino, la salvia e due spicchi d'aglio a fettine. Sala e pepa su tutti i lati.",
-   "In una pentola da forno rosola l'arista con burro e 2 cucchiai d'olio a fuoco vivace per 8 minuti, girandola in modo che sia dorata ovunque: la crosticina sigilla i succhi.",
-   "Sfuma con il vino e lascia evaporare 2 minuti. Versa meta' del latte caldo e inforna a 180 gradi, senza coperchio, per 40 minuti.",
-   "Nel frattempo pela le patate e le carote. Taglia le patate a tocchi di 3 centimetri e le carote a rondelle spesse un centimetro. Condiscile in una ciotola con olio, sale e rosmarino tritato.",
-   "Dopo 40 minuti sistema le verdure intorno alla carne, bagna l'arista con un po' di latte caldo e rimetti in forno per altri 50 minuti, girando le verdure a meta' e aggiungendo latte se il fondo si asciuga.",
-   "Controlla la cottura: infilza la parte piu' spessa con uno stecchino, il succo deve uscire chiaro, oppure verifica che la temperatura interna sia 68-70 gradi. Se serve, prolunga di 10 minuti.",
-   "Togli la carne e lasciala riposare avvolta in alluminio per 10 minuti: cosi' i succhi si ridistribuiscono e le fette non si sfaldano. Se le patate non sono dorate, lascia le verdure in forno ancora qualche minuto a 220 gradi.",
-   "Taglia l'arista a fette di mezzo centimetro, condiscile con il sughetto del fondo (frullato se vuoi una crema) e servi con patate e carote."
+   "Togli l'arista dal frigo 30 minuti prima. Affetta sottile una cipolla media e fai appassire le fette in una casseruola con 2 cucchiai d'olio e un pizzico di sale, a fuoco dolce, per 10 minuti.",
+   "Massaggia la carne con sale e pepe, legala con lo spago da cucina a distanza di circa 3 centimetri e inserisci sotto lo spago un rametto di rosmarino. Accendi il forno statico a 200 gradi.",
+   "Rosola l'arista in una padella con un filo d'olio a fuoco vivace per 8 minuti, girandola finche' e' dorata su tutti i lati: la crosticina trattiene i succhi.",
+   "Togli la carne e sfuma il fondo della padella con il vino, lasciandolo ridurre 2 minuti per far andare via l'alcol. Versa tutto nella casseruola con le cipolle.",
+   "Aggiungi salvia, alloro, l'arista e il latte. Copri e cuoci a fiamma medio-bassa per circa 60 minuti, girando la carne a meta'. Il latte formera' dei grumetti: e' normale e si frulla alla fine.",
+   "Mentre l'arista cuoce, pela patate e carote e tagliale a tocchi di 3 centimetri. Condiscile in teglia con olio, sale e rosmarino tritato e inforna a 200 gradi per 40-45 minuti, girandole a meta', finche' sono dorate e tenere.",
+   "Verifica la cottura dell'arista: la parte piu' spessa deve avere una temperatura interna di 68-70 gradi, oppure uno stecchino deve far uscire succo chiaro.",
+   "Togli la carne, avvolgila in alluminio e lasciala riposare 10 minuti. Elimina le erbe dalla casseruola, frulla il fondo con il minipimer e aggiungi il burro a pezzetti. Se la salsa e' troppo liquida, riducila 10 minuti a fuoco medio.",
+   "Togli lo spago, affetta l'arista a fette di mezzo centimetro e servi con la salsa, le patate e le carote."
   ],
-  "nota": "Il latte rende l'arista tenerissima, adatta a una bimba di 7 anni. Avanzano ottime fette fredde per i panini del giorno dopo.",
-  "varianti": "Economica: usa il lombo di maiale, costa meno; per i bimbi: servi con il fondo di cottura frullato come salsina cremosa.",
+  "nota": "Il latte rende l'arista tenerissima, adatta a una bimba di 7 anni, e la salsa si puo' frullare per renderla liscia. Le fette avanzate sono ottime fredde nei panini, tenute in frigo senza la salsa.",
+  "varianti": "Economica: usa il lombo di maiale, costa meno; per i bimbi: servi con la salsa frullata come crema.",
   "fonte": {
-   "nome": "Il Cucchiaio d'Argento - Arista al forno",
-   "url": "https://www.cucchiaio.it/ricetta/ricetta-arista-forno/"
+   "nome": "GialloZafferano - Arista di maiale al latte",
+   "url": "https://ricette.giallozafferano.it/Arista-di-maiale-al-latte.html"
   }
  },
  "risotto-funghi": {
@@ -3007,7 +2980,7 @@ const RICETTE = {
    ],
    [
     "Funghi porcini secchi",
-    20,
+    30,
     "g",
     "d"
    ],
@@ -3025,19 +2998,19 @@ const RICETTE = {
    ],
    [
     "Parmigiano",
-    50,
+    40,
     "g",
     "l"
    ],
    [
     "Burro",
-    30,
+    25,
     "g",
     "l"
    ],
    [
     "Vino bianco secco",
-    80,
+    50,
     "ml",
     "d"
    ],
@@ -3050,21 +3023,21 @@ const RICETTE = {
   ],
   "dispensa": "olio extravergine, sale, pepe, aglio, cipolla, dado vegetale",
   "passi": [
-   "Metti i porcini secchi a bagno in 250 ml di acqua tiepida per 30 minuti. Poi strizzali, tritali grossolanamente e filtra l'acqua di ammollo con un colino coperto da carta da cucina, per eliminare la sabbia.",
-   "Prepara 1 litro di brodo con il dado e uniscivi l'acqua dei funghi filtrata. Tienilo sul fuoco leggero: deve essere sempre caldo.",
-   "Pulisci gli champignon con un panno umido, senza lavarli, perche' assorbono acqua. Affettali. Rosolali in una padella con un cucchiaio d'olio e uno spicchio d'aglio, a fuoco vivace, per 8 minuti finche' hanno perso l'acqua e sono dorati. Sala alla fine.",
-   "In un'altra padella cuoci gli spinaci surgelati con un filo d'olio e uno spicchio d'aglio per 8 minuti, finche' e' evaporata l'acqua. Tienili da parte.",
-   "In una casseruola larga soffriggi mezza cipolla tritata con 2 cucchiai d'olio per 4 minuti. Aggiungi la salsiccia sbriciolata senza budello e rosolala 5 minuti, pestandola con il cucchiaio.",
-   "Versa il riso e tostalo per 2 minuti a fuoco medio, mescolando: i chicchi devono diventare traslucidi ai bordi e caldi al tatto.",
-   "Sfuma con il vino e lascia evaporare. Aggiungi un mestolo di brodo alla volta, mescolando spesso, per circa 16-18 minuti: ogni volta che il riso e' quasi asciutto, aggiungi altro brodo. A meta' cottura unisci i porcini tritati.",
-   "Cinque minuti prima della fine aggiungi gli champignon. Controlla la cottura assaggiando: il chicco deve essere tenero fuori e ancora leggermente sodo al centro.",
-   "Spegni, aggiungi burro freddo a pezzetti e il Parmigiano, copri e lascia riposare 2 minuti. Mescola energicamente per mantecare: deve risultare cremoso e all'onda. Completa con prezzemolo tritato e servi con gli spinaci saltati a parte."
+   "Metti i porcini secchi in ammollo in 250 ml d'acqua tiepida per 15-20 minuti. Strizzali, tritali grossolanamente e filtra l'acqua di ammollo con un colino foderato di carta da cucina, per eliminare la sabbia.",
+   "Prepara circa 900 ml di brodo con il dado e uniscivi l'acqua dei funghi filtrata. Tienilo a fuoco leggero: deve essere sempre caldo quando lo versi nel riso.",
+   "Pulisci gli champignon con un panno umido (non lavarli, assorbirebbero acqua) e affettali. Rosolali con un cucchiaio d'olio e uno spicchio d'aglio a fuoco vivace per 8 minuti, finche' hanno perso l'acqua e sono dorati; sala solo alla fine.",
+   "In un'altra padella cuoci gli spinaci surgelati con un filo d'olio e uno spicchio d'aglio per 8 minuti, finche' l'acqua e' evaporata. Tienili da parte al caldo.",
+   "In una casseruola larga fai stufare mezza cipolla tritata con 2 cucchiai d'olio a fuoco basso per 4 minuti, finche' e' trasparente. Aggiungi la salsiccia sbriciolata senza budello e rosolala 5 minuti, schiacciandola con il cucchiaio.",
+   "Versa il riso e tostalo per 2-3 minuti a fuoco medio, mescolando: i chicchi devono diventare caldi e traslucidi ai bordi.",
+   "Alza un po' la fiamma, sfuma con il vino e lascia evaporare del tutto. Poi aggiungi il brodo un mestolo alla volta, mescolando spesso e aspettando che il liquido sia assorbito prima di versarne altro. Il riso cuoce in circa 18-20 minuti.",
+   "A meta' cottura unisci i porcini tritati e, 5 minuti prima della fine, gli champignon. Assaggia: il chicco deve essere tenero fuori e ancora leggermente sodo al centro.",
+   "Spegni il fuoco, manteca con il burro freddo a pezzetti e il Parmigiano, copri e lascia riposare 2 minuti, poi mescola con energia. Il risotto deve essere cremoso e all'onda. Completa con prezzemolo tritato e servi con gli spinaci a parte."
   ],
-  "nota": "Per la bimba assicurati che i funghi siano tagliati sottili e saltali un po' di piu'. Salva un cucchiaio di porcini ammollati: aggiungono un sapore forte che potrebbe sorprenderla.",
-  "varianti": "Economica: aumenta gli champignon a 400 g e riduci i porcini a 10 g; per i bimbi: lascia fuori la salsiccia e aggiungi piselli surgelati.",
+  "nota": "Per la bimba taglia i funghi sottili e togli i porcini piu' grossi se non le piacciono. Servi il risotto subito: riscaldato diventa colloso.",
+  "varianti": "Economica: aumenta gli champignon a 400 g e riduci i porcini a 15 g; per i bimbi: lascia fuori la salsiccia e aggiungi piselli surgelati. Con una bustina di zafferano diventa la versione classica di GialloZafferano.",
   "fonte": {
-   "nome": "Il Cucchiaio d'Argento - Risotto ai funghi porcini secchi",
-   "url": "https://www.cucchiaio.it/ricetta/risotto-ai-funghi-porcini-secchi/"
+   "nome": "GialloZafferano - Risotto zafferano e funghi",
+   "url": "https://ricette.giallozafferano.it/Risotto-zafferano-e-funghi.html"
   }
  },
  "pollo-peperoni": {
