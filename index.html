@@ -52,7 +52,8 @@
           <li><strong>Un piatto, tre gruppi.</strong> Ogni pasto ha una fonte di proteine (P), una di carboidrati (C) e verdure o frutta (V).</li>
           <li><strong>Pochi minuti, pochi fornelli.</strong> Le cene in settimana si fanno in 10-35 minuti. I piatti più lunghi sono nel weekend.</li>
           <li><strong>Spesa leggera.</strong> Si usano poche materie prime di base (passata, patate, uova, legumi, pasta, verdure di stagione) e ogni ingrediente compare più volte nel mese.</li>
-          <li><strong>Un mese in 4 settimane.</strong> Poi si ricomincia: ripetere le ricette riduce sprechi e costi.</li>
+          <li><strong>Nessuna ripetizione.</strong> In 4 settimane (28 giorni) ogni piatto compare una sola volta, quindi non torna mai prima di 15 giorni. Poi il ciclo ricomincia.</li>
+          <li><strong>Foto e fonti.</strong> Le foto sono indicative, da Wikimedia Commons con licenza libera (autore e licenza sotto ogni foto); per i piatti senza foto vedi l'icona. Le ricette sono rielaborate con parole nostre a partire da ricette di riferimento, indicate in fondo alla scheda.</li>
         </ul>
       </div>
 
@@ -108,6 +109,10 @@
         <button type="button" class="close" id="r-close" aria-label="Chiudi la ricetta">×</button>
       </header>
       <div class="sheet-body">
+        <figure class="fig" id="r-fig" hidden>
+          <img id="r-img" alt="" width="640" height="427">
+          <figcaption id="r-cap"></figcaption>
+        </figure>
         <div class="meta" id="r-meta"></div>
         <div class="macro" id="r-macro"></div>
         <h3>Ingredienti <span class="muted">per 3 persone</span></h3>
@@ -116,6 +121,8 @@
         <h3>Preparazione</h3>
         <ol class="steps" id="r-steps"></ol>
         <p class="tip" id="r-nota"></p>
+        <p class="muted small" id="r-var"></p>
+        <p class="muted small" id="r-fonte"></p>
       </div>
     </article>
   </dialog>

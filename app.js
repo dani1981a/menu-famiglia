@@ -131,11 +131,22 @@
     var used = weekMeals(week);
     var weekday = idx < 5;
     var prot = mainProt(original);
+    // nel piano ogni ricetta compare una sola volta ogni 28 giorni: le alternative sono le ricette di riserva,
+    // purché non siano già state scelte nei 14 giorni prima o dopo (mai ripetizioni a meno di 15 giorni)
+    var date = addDays(weekStart(week), idx);
+    var swaps = load(STORE_SWAPS, {});
+    var near = {};
+    Object.keys(swaps).forEach(function (k) {
+      if (k === slotKey(week, idx, slot)) return;
+      if (Math.abs(diffDays(fromISO(k.split('|')[0]), date)) <= 14) near[swaps[k]] = true;
+    });
     var pool = Object.keys(RICETTE).filter(function (id) {
       if (id === original) return true;
+      if (!RICETTE[id].riserva) return false;
       if (mainProt(id) !== prot) return false;
+      if (near[id]) return false;
       if (id !== current && used.indexOf(id) !== -1) return false;
-      if (weekday && RICETTE[id].tempo > 40) return false;
+      if (weekday && RICETTE[id].tempo > 45) return false;
       return true;
     });
     pool.sort();
@@ -180,6 +191,18 @@
   /* ---------- rendering: giorni ---------- */
   function costString(n) { return new Array(n + 1).join('€'); }
 
+  function thumb(r) {
+    var box = el('span', { class: 'emoji', 'aria-hidden': 'true', text: r.emoji });
+    if (r.foto) {
+      var img = el('img', { src: r.foto.url, alt: '', loading: 'lazy', width: '56', height: '56' });
+      img.onerror = function () { img.remove(); };
+      box.textContent = '';
+      box.classList.add('has-photo');
+      box.appendChild(img);
+    }
+    return box;
+  }
+
   function mealButton(label, week, idx, slot) {
     var id = mealId(week, idx, slot);
     var r = RICETTE[id];
@@ -190,7 +213,7 @@
       'aria-haspopup': 'dialog',
       onclick: function () { openRecipe(id, label); }
     }, [
-      el('span', { class: 'emoji', 'aria-hidden': 'true', text: r.emoji }),
+      thumb(r),
       el('span', {}, [
         el('span', { class: 'label', text: label + (changed ? ' · cambiato' : '') }),
         el('span', { class: 'name', text: r.nome }),
@@ -275,6 +298,30 @@
     steps.textContent = '';
     r.passi.forEach(function (p) { steps.appendChild(el('li', { text: p })); });
     $('r-nota').textContent = r.nota;
+    $('r-var').textContent = r.varianti ? 'Variante: ' + r.varianti : '';
+
+    var fig = $('r-fig');
+    var cap = $('r-cap');
+    cap.textContent = '';
+    if (r.foto) {
+      var img = $('r-img');
+      img.onerror = function () { fig.hidden = true; };
+      img.src = r.foto.url;
+      img.alt = 'Foto indicativa: ' + r.nome;
+      cap.appendChild(document.createTextNode('Foto indicativa · '));
+      cap.appendChild(el('a', { href: r.foto.pagina, target: '_blank', rel: 'noopener noreferrer', text: (r.foto.autore || 'Wikimedia Commons') + ', ' + r.foto.lic }));
+      fig.hidden = false;
+    } else {
+      fig.hidden = true;
+    }
+
+    var fonte = $('r-fonte');
+    fonte.textContent = '';
+    if (r.fonte && /^https?:\/\//.test(r.fonte.url)) {
+      fonte.appendChild(document.createTextNode('Ricetta rielaborata dalla tradizione; riferimento: '));
+      fonte.appendChild(el('a', { href: r.fonte.url, target: '_blank', rel: 'noopener noreferrer', text: r.fonte.nome }));
+      fonte.appendChild(document.createTextNode('.'));
+    }
 
     $('r-kicker').scrollTop = 0;
     dlg.showModal();
