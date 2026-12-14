@@ -89,6 +89,37 @@ button, input { font: inherit; color: inherit; }
 
 main { max-width: 760px; margin: 0 auto; padding: 14px 14px 40px; }
 
+.cycle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.cyc {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.cyc-t { flex: 1; text-align: center; line-height: 1.25; }
+.cyc-t b { display: block; font-size: .95rem; }
+.cyc-t span { font-size: .8rem; color: var(--muted); }
+
+.season { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 14px; margin-bottom: 14px; }
+.season summary { cursor: pointer; font-weight: 600; min-height: 28px; }
+.season p { margin: 6px 0 0; font-size: .92rem; }
+
+.extra-row { background: var(--brand-soft); }
+.extra-row .meal { min-height: 56px; }
+.extra-row .emoji { font-size: 1.6rem; }
+.fruit { margin: 0; padding: 10px 14px; border-top: 1px solid var(--line); font-size: .9rem; color: var(--muted); }
+.fruit strong { color: var(--ink); }
+
 /* selezione settimana */
 .weeks {
   display: grid;

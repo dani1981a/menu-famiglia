@@ -64,27 +64,77 @@
     save(STORE_START, startISO);
   }
   var start = fromISO(startISO);
-  var cycleLen = SETTIMANE.length * 7;
+  var cycleLen = 28;
+  var state = { week: 0, view: 'menu', cycle: 0 };
 
-  function cycleStart() {
-    var diff = diffDays(today, start);
-    return addDays(start, Math.floor(diff / cycleLen) * cycleLen);
-  }
+  // numero del ciclo di 4 settimane (0 = quello in cui cade la data di inizio), più lo scostamento scelto
+  function cycleIndex() { return Math.floor(diffDays(today, start) / cycleLen) + state.cycle; }
+  function cycleStart() { return addDays(start, cycleIndex() * cycleLen); }
+  function menu() { var n = MENUS.length; return MENUS[((cycleIndex() % n) + n) % n]; }
+  function W(i) { return menu().settimane[i]; }
   function currentWeek() {
-    var diff = diffDays(today, start);
-    var w = Math.floor(diff / 7) % SETTIMANE.length;
-    return (w + SETTIMANE.length) % SETTIMANE.length;
+    var w = Math.floor(diffDays(today, start) / 7) % 4;
+    return (w + 4) % 4;
   }
   function weekStart(i) { return addDays(cycleStart(), i * 7); }
+  state.week = currentWeek();
 
-  var state = { week: currentWeek(), view: 'menu' };
+  /* ---------- rendering: ciclo (mese) ---------- */
+  function renderCycle() {
+    var box = $('cycle');
+    box.textContent = '';
+    var s = cycleStart();
+    var e = addDays(s, cycleLen - 1);
+    var months = {};
+    for (var d = 0; d < cycleLen; d += 7) months[addDays(s, d).getMonth()] = true;
+    var title = state.cycle === 0 ? 'Questo mese' : state.cycle > 0 ? 'Mese successivo' : 'Mese precedente';
+    box.appendChild(el('button', { type: 'button', class: 'cyc', 'aria-label': 'Mese precedente', onclick: function () { state.cycle--; state.week = state.cycle === 0 ? currentWeek() : 0; renderAll(); } }, ['‹']));
+    box.appendChild(el('div', { class: 'cyc-t' }, [
+      el('b', { text: title + ' · ' + menu().nome }),
+      el('span', { text: fmtShort(s) + ' – ' + fmtShort(e) })
+    ]));
+    box.appendChild(el('button', { type: 'button', class: 'cyc', 'aria-label': 'Mese successivo', onclick: function () { state.cycle++; state.week = state.cycle === 0 ? currentWeek() : 0; renderAll(); } }, ['›']));
+  }
+
+  /* ---------- stagione, frutta, antipasti ---------- */
+  function monthOf(date) { return date.getMonth() + 1; }
+  function dayNum(date) { return Math.floor(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / DAY_MS); }
+
+  function fruitOf(date) {
+    var list = STAGIONE[monthOf(date)].frutta;
+    return list[dayNum(date) % list.length];
+  }
+
+  function inSeason(item, date) { return !item.mesi || item.mesi.indexOf(monthOf(date)) !== -1; }
+
+  // sabato: antipasto prima della cena; domenica: tagliere prima del pranzo. Ruotano per non ripetersi.
+  function extraOf(date, idx) {
+    if (idx < 5) return null;
+    var tipo = idx === 5 ? 'antipasto' : 'tagliere';
+    var ids = Object.keys(EXTRA).filter(function (id) { return EXTRA[id].tipo === tipo && inSeason(EXTRA[id], date); });
+    if (!ids.length) return null;
+    return ids[Math.floor(dayNum(date) / 7) % ids.length];
+  }
+
+  function fruitQty(idx) { return idx < 5 ? 450 : 750; }
+
+  function renderSeason() {
+    var box = $('season');
+    var m = monthOf(addDays(weekStart(state.week), 3));
+    var s = STAGIONE[m];
+    box.textContent = '';
+    box.appendChild(el('summary', { text: 'Di stagione a ' + MESI[m - 1] }));
+    box.appendChild(el('p', {}, [el('strong', { text: 'Frutta: ' }), s.frutta.join(', ').toLowerCase() + '.']));
+    box.appendChild(el('p', {}, [el('strong', { text: 'Verdura: ' }), s.verdura.join(', ') + '.']));
+  }
 
   /* ---------- rendering: settimane ---------- */
   function renderWeeks() {
     var box = $('weeks');
     box.textContent = '';
-    var now = currentWeek();
-    SETTIMANE.forEach(function (w, i) {
+    var now = state.cycle === 0 ? currentWeek() : -1;
+    renderCycle();
+    menu().settimane.forEach(function (w, i) {
       var s = weekStart(i);
       var label = fmtShort(s) + '–' + fmtShort(addDays(s, 6));
       var b = el('button', {
@@ -106,12 +156,12 @@
   function mealId(week, idx, slot) {
     var swaps = load(STORE_SWAPS, {});
     var id = swaps[slotKey(week, idx, slot)];
-    return id && RICETTE[id] ? id : SETTIMANE[week].giorni[idx][slot];
+    return id && RICETTE[id] ? id : W(week).giorni[idx][slot];
   }
 
   function weekMeals(i) {
     var out = [];
-    SETTIMANE[i].giorni.forEach(function (g, idx) {
+    W(i).giorni.forEach(function (g, idx) {
       if (g.pranzo) out.push(mealId(i, idx, 'pranzo'));
       if (g.cena) out.push(mealId(i, idx, 'cena'));
     });
@@ -126,7 +176,7 @@
   // equivalenti: stessa fonte principale di proteine, non già presenti nella settimana,
   // e in settimana solo piatti veloci. Si include sempre l'originale per poter tornare indietro.
   function swapPool(week, idx, slot) {
-    var original = SETTIMANE[week].giorni[idx][slot];
+    var original = W(week).giorni[idx][slot];
     var current = mealId(week, idx, slot);
     var used = weekMeals(week);
     var weekday = idx < 5;
@@ -143,6 +193,7 @@
     var pool = Object.keys(RICETTE).filter(function (id) {
       if (id === original) return true;
       if (!RICETTE[id].riserva) return false;
+      if (!inSeason(RICETTE[id], date)) return false;
       if (mainProt(id) !== prot) return false;
       if (near[id]) return false;
       if (id !== current && used.indexOf(id) !== -1) return false;
@@ -206,7 +257,7 @@
   function mealButton(label, week, idx, slot) {
     var id = mealId(week, idx, slot);
     var r = RICETTE[id];
-    var changed = id !== SETTIMANE[week].giorni[idx][slot];
+    var changed = id !== W(week).giorni[idx][slot];
     var main = el('button', {
       type: 'button',
       class: 'meal',
@@ -233,11 +284,30 @@
     return el('div', { class: 'meal-row' }, [main, swap]);
   }
 
+  function extraRow(id) {
+    var x = EXTRA[id];
+    var label = x.tipo === 'tagliere' ? 'Tagliere per iniziare' : 'Antipasto';
+    return el('div', { class: 'meal-row extra-row' }, [
+      el('button', {
+        type: 'button', class: 'meal meal-extra', 'aria-haspopup': 'dialog',
+        onclick: function () { openRecipe(id, label, true); }
+      }, [
+        el('span', { class: 'emoji', 'aria-hidden': 'true', text: x.emoji }),
+        el('span', {}, [
+          el('span', { class: 'label', text: label }),
+          el('span', { class: 'name', text: x.nome }),
+          el('span', { class: 'mini', text: x.tempo + ' min · ' + costString(x.costo) })
+        ]),
+        el('span', { class: 'go', 'aria-hidden': 'true', text: '›' })
+      ])
+    ]);
+  }
+
   function renderDays() {
     var box = $('days');
     box.textContent = '';
     var ws = weekStart(state.week);
-    SETTIMANE[state.week].giorni.forEach(function (g, idx) {
+    W(state.week).giorni.forEach(function (g, idx) {
       var date = addDays(ws, idx);
       var isToday = diffDays(date, today) === 0;
       var title = el('h2', { text: GIORNI[idx] });
@@ -245,8 +315,16 @@
       var day = el('article', { class: 'day' + (isToday ? ' today' : '') }, [
         el('div', { class: 'day-head' }, [title, el('span', { class: 'date', text: fmtShort(date) })])
       ]);
+      var xid = extraOf(date, idx);
+      if (xid && idx === 6) day.appendChild(extraRow(xid));
       if (g.pranzo) day.appendChild(mealButton('Pranzo', state.week, idx, 'pranzo'));
+      if (xid && idx === 5) day.appendChild(extraRow(xid));
       if (g.cena) day.appendChild(mealButton('Cena', state.week, idx, 'cena'));
+      day.appendChild(el('p', { class: 'fruit' }, [
+        el('span', { 'aria-hidden': 'true', text: '🍎 ' }),
+        el('strong', { text: 'Frutta di stagione: ' }),
+        fruitOf(date).toLowerCase()
+      ]));
       box.appendChild(day);
     });
   }
@@ -263,8 +341,8 @@
     return q + ' ' + u;
   }
 
-  function openRecipe(id, label) {
-    var r = RICETTE[id];
+  function openRecipe(id, label, isExtra) {
+    var r = isExtra ? EXTRA[id] : RICETTE[id];
     lastFocus = document.activeElement;
     $('r-kicker').textContent = label;
     $('r-title').textContent = r.nome;
@@ -273,14 +351,14 @@
     meta.textContent = '';
     meta.appendChild(el('span', { class: 'chip', text: '⏱ ' + r.tempo + ' min' }));
     meta.appendChild(el('span', { class: 'chip', title: 'Costo relativo' }, [el('span', { class: 'cost', text: costString(r.costo) })]));
-    r.prot.forEach(function (p) {
+    (r.prot || []).forEach(function (p) {
       var info = PROTEINE[p];
       meta.appendChild(el('span', { class: 'chip', text: info.emoji + ' ' + info.label }));
     });
 
     var macro = $('r-macro');
     macro.textContent = '';
-    [['p', 'Proteine', r.macro.p], ['c', 'Carboidrati', r.macro.c], ['v', 'Vitamine e fibre', r.macro.v]].forEach(function (m) {
+    (r.macro ? [['p', 'Proteine', r.macro.p], ['c', 'Carboidrati', r.macro.c], ['v', 'Vitamine e fibre', r.macro.v]] : []).forEach(function (m) {
       macro.appendChild(el('div', {}, [
         el('span', { class: 'dot ' + m[0], 'aria-hidden': 'true', text: m[0].toUpperCase() }),
         el('span', {}, [el('strong', { text: m[1] + ': ' }), m[2]])
@@ -337,13 +415,19 @@
   /* ---------- spesa ---------- */
   function shoppingList(week) {
     var map = {};
-    weekMeals(week).forEach(function (id) {
-      RICETTE[id].ingr.forEach(function (i) {
-        var key = i[0] + '|' + i[2];
-        if (!map[key]) map[key] = { nome: i[0], q: 0, u: i[2], rep: i[3], key: key };
-        map[key].q += i[1];
-      });
-    });
+    function add(i) {
+      var key = i[0] + '|' + i[2];
+      if (!map[key]) map[key] = { nome: i[0], q: 0, u: i[2], rep: i[3], key: key };
+      map[key].q += i[1];
+    }
+    weekMeals(week).forEach(function (id) { RICETTE[id].ingr.forEach(add); });
+    // frutta di stagione di ogni giorno e antipasti/taglieri del weekend
+    for (var idx = 0; idx < 7; idx++) {
+      var date = addDays(weekStart(week), idx);
+      add([fruitOf(date), fruitQty(idx), 'g', 'f']);
+      var xid = extraOf(date, idx);
+      if (xid) EXTRA[xid].ingr.forEach(add);
+    }
     var groups = {};
     Object.keys(map).forEach(function (k) {
       var it = map[k];
@@ -374,7 +458,7 @@
 
   function renderShop() {
     var s = weekStart(state.week);
-    $('shop-title').textContent = 'Spesa · ' + SETTIMANE[state.week].nome;
+    $('shop-title').textContent = 'Spesa · ' + W(state.week).nome;
     $('shop-note').textContent = 'Dal ' + fmtShort(s) + ' al ' + fmtShort(addDays(s, 6)) + '. Quantità per 3 persone, già sommate. Spunta mentre compri.';
     var groups = shoppingList(state.week);
     var checks = getChecks();
@@ -402,7 +486,7 @@
 
   function shopText() {
     var groups = shoppingList(state.week);
-    var lines = ['Spesa ' + SETTIMANE[state.week].nome];
+    var lines = ['Spesa ' + W(state.week).nome];
     Object.keys(REPARTI).forEach(function (rep) {
       if (!groups[rep]) return;
       lines.push('', REPARTI[rep].toUpperCase());
@@ -482,6 +566,7 @@
   function renderAll() {
     renderWeeks();
     renderBalance();
+    renderSeason();
     renderDays();
     if (state.view === 'spesa') renderShop();
   }

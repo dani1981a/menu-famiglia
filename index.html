@@ -25,10 +25,12 @@
 
   <p id="live" class="sr" role="status" aria-live="polite"></p>
   <main>
+    <div class="cycle" id="cycle" role="group" aria-label="Scegli il mese"></div>
     <div class="weeks" id="weeks" role="group" aria-label="Scegli la settimana"></div>
 
     <section id="view-menu" role="tabpanel" aria-labelledby="tab-menu">
       <div id="balance" class="balance"></div>
+      <details id="season" class="season"></details>
       <div id="days"></div>
     </section>
 
@@ -53,6 +55,9 @@
           <li><strong>Pochi minuti, pochi fornelli.</strong> Le cene in settimana si fanno in 10-35 minuti. I piatti più lunghi sono nel weekend.</li>
           <li><strong>Spesa leggera.</strong> Si usano poche materie prime di base (passata, patate, uova, legumi, pasta, verdure di stagione) e ogni ingrediente compare più volte nel mese.</li>
           <li><strong>Nessuna ripetizione.</strong> In 4 settimane (28 giorni) ogni piatto compare una sola volta, quindi non torna mai prima di 15 giorni. Poi il ciclo ricomincia.</li>
+          <li><strong>Stagione.</strong> Le ricette di questo menu usano verdura e frutta invernali (dicembre-febbraio). Sotto il riepilogo di ogni settimana trovi l'elenco di ciò che è di stagione nel mese, e ogni giorno una frutta di stagione, che finisce anche nella lista della spesa.</li>
+          <li><strong>Extra del weekend.</strong> Il sabato sera c'è un antipasto veloce e la domenica a pranzo un tagliere, scelti secondo la stagione.</li>
+          <li><strong>Il mese dopo.</strong> Con le frecce in alto vedi il mese precedente e quello successivo, con la sua spesa. Al momento il menu invernale si ripete ogni 28 giorni; ogni nuovo menu aggiunto cambia i piatti del mese.</li>
           <li><strong>Foto e fonti.</strong> Le foto sono indicative, da Wikimedia Commons con licenza libera (autore e licenza sotto ogni foto); per i piatti senza foto vedi l'icona. Le ricette sono rielaborate con parole nostre a partire da ricette di riferimento, indicate in fondo alla scheda.</li>
         </ul>
       </div>
@@ -128,6 +133,7 @@
   </dialog>
 
   <script src="data.js"></script>
+  <script src="extra.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
