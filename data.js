@@ -14,7 +14,9 @@ const PROTEINE = {
   pesce: { label: 'Pesce', emoji: '🐟', obiettivo: '2 volte' },
   legumi: { label: 'Legumi', emoji: '🫘', obiettivo: '2 volte' },
   bianca: { label: 'Carni bianche', emoji: '🍗', obiettivo: '1-2 volte' },
-  rossa: { label: 'Carne rossa', emoji: '🥩', obiettivo: 'max 1-2 volte' },
+  suino: { label: 'Maiale', emoji: '🐖', obiettivo: '1 volta' },
+  mare: { label: 'Frutti di mare', emoji: '🦐', obiettivo: '1 volta' },
+  rossa: { label: 'Manzo', emoji: '🥩', obiettivo: 'max 1-2 volte' },
   uova: { label: 'Uova', emoji: '🥚', obiettivo: '1-2 volte' },
   formaggi: { label: 'Formaggi', emoji: '🧀', obiettivo: '1-2 volte' },
   salumi: { label: 'Salumi', emoji: '🥓', obiettivo: 'poco' }
@@ -152,7 +154,7 @@ const RICETTE = {
   },
 
   'broccoli-salsiccia': {
-    nome: 'Pasta con broccoli e salsiccia', emoji: '🥦', tempo: 25, costo: 2, prot: ['rossa'],
+    nome: 'Pasta con broccoli e salsiccia', emoji: '🥦', tempo: 25, costo: 2, prot: ['suino'],
     macro: { p: 'Salsiccia', c: 'Pasta', v: 'Broccoli' },
     ingr: [['Pasta corta', 240, 'g', 'd'], ['Broccoli', 450, 'g', 'v'], ['Salsiccia fresca', 200, 'g', 'c'], ['Parmigiano', 30, 'g', 'l']],
     dispensa: 'olio, sale, aglio, peperoncino (facoltativo)',
@@ -403,8 +405,92 @@ const RICETTE = {
     nota: 'Piatto unico in due padelle: ottimo quando c\'è poco tempo.'
   },
 
+  'bistecche-maiale': {
+    nome: 'Bistecche di maiale alla pizzaiola con patate', emoji: '🥩', tempo: 30, costo: 2, prot: ['suino'],
+    macro: { p: 'Bistecche di maiale', c: 'Patate', v: 'Pomodoro e insalata' },
+    ingr: [['Bistecche o braciole di maiale (lonza)', 450, 'g', 'c'], ['Passata di pomodoro', 250, 'g', 'd'], ['Patate', 600, 'g', 'v'], ['Insalata a foglie', 150, 'g', 'v']],
+    dispensa: 'olio, sale, aglio, origano',
+    passi: [
+      'Taglia le patate a spicchi, condiscile con olio e sale e cuocile in forno a 200° per 30 minuti.',
+      'Scalda una padella con un filo d\'olio e rosola le bistecche 3 minuti per lato, poi tienile da parte.',
+      'Nella stessa padella fai scaldare aglio, passata, origano e sale per 5 minuti.',
+      'Rimetti le bistecche nel sugo, copri e cuoci 5 minuti. Servi con patate e insalata.'
+    ],
+    nota: 'Non cuocere troppo la lonza o diventa dura: bastano pochi minuti per lato e 5 nel sugo.'
+  },
+
+  'risotto-salsiccia': {
+    nome: 'Risotto con salsiccia e radicchio', emoji: '🍚', tempo: 35, costo: 2, prot: ['suino', 'formaggi'],
+    macro: { p: 'Salsiccia e parmigiano', c: 'Riso', v: 'Radicchio' },
+    ingr: [['Riso Carnaroli o Arborio', 210, 'g', 'd'], ['Salsiccia fresca', 200, 'g', 'c'], ['Radicchio rosso', 1, 'pz', 'v'], ['Parmigiano', 40, 'g', 'l']],
+    dispensa: 'olio, sale, pepe, cipolla, dado',
+    passi: [
+      'Soffriggi la cipolla tritata, aggiungi la salsiccia sgranata e rosolala 5 minuti.',
+      'Unisci il radicchio a listarelle e cuocilo 3 minuti, poi tosta il riso 2 minuti.',
+      'Versa il brodo caldo (circa 700 ml) un mestolo alla volta e cuoci 16 minuti mescolando.',
+      'Manteca fuori dal fuoco con parmigiano e un filo d\'olio.'
+    ],
+    nota: 'Se il radicchio è troppo amaro per la bimba, usa zucchine o spinaci al posto suo.'
+  },
+
+  'risotto-pescatora': {
+    nome: 'Risotto ai frutti di mare', emoji: '🦐', tempo: 40, costo: 3, prot: ['mare'],
+    macro: { p: 'Frutti di mare misti', c: 'Riso', v: 'Pomodorini e prezzemolo' },
+    ingr: [['Riso Carnaroli o Arborio', 210, 'g', 'd'], ['Frutti di mare misti surgelati', 400, 'g', 's'], ['Pomodorini', 150, 'g', 'v'], ['Prezzemolo', 1, 'mazzetto', 'v'], ['Insalata a foglie', 150, 'g', 'v']],
+    dispensa: 'olio, sale, aglio, pepe, dado',
+    passi: [
+      'Scongela i frutti di mare e saltali 5 minuti in padella con olio e aglio. Tienine da parte qualcuno intero per il piatto.',
+      'In un\'altra pentola tosta il riso 2 minuti con un filo d\'olio e aggiungi i pomodorini a pezzetti.',
+      'Versa un mestolo alla volta di brodo caldo (circa 700 ml), unendo il liquido dei frutti di mare, per 16 minuti.',
+      'A fine cottura aggiungi i frutti di mare e il prezzemolo tritato, mescola e servi con un\'insalata.'
+    ],
+    nota: 'Per la bimba taglia i frutti di mare a pezzetti piccoli: se non li ama, falla assaggiare solo il riso.'
+  },
+
+  'risotto-funghi': {
+    nome: 'Risotto ai funghi', emoji: '🍄', tempo: 35, costo: 2, prot: ['formaggi'],
+    macro: { p: 'Parmigiano e burro', c: 'Riso', v: 'Funghi e insalata' },
+    ingr: [['Riso Carnaroli o Arborio', 210, 'g', 'd'], ['Funghi champignon', 300, 'g', 'v'], ['Parmigiano', 50, 'g', 'l'], ['Burro', 20, 'g', 'l'], ['Insalata a foglie', 150, 'g', 'v']],
+    dispensa: 'olio, sale, pepe, aglio, prezzemolo, dado',
+    passi: [
+      'Affetta i funghi e saltali in padella con olio e aglio a fuoco vivace per 8 minuti.',
+      'In un\'altra pentola tosta il riso 2 minuti, poi cuocilo con brodo caldo (circa 700 ml) per 16 minuti.',
+      'A metà cottura unisci i funghi.',
+      'Manteca con burro e parmigiano, profuma con prezzemolo e servi con insalata.'
+    ],
+    nota: 'Aggiungi 100 g di prosciutto cotto a dadini se vuoi più proteine.'
+  },
+
+  'spaghetti-vongole': {
+    nome: 'Spaghetti alle vongole', emoji: '🍝', tempo: 25, costo: 3, prot: ['mare'],
+    macro: { p: 'Vongole', c: 'Spaghetti', v: 'Pomodorini e finocchi' },
+    ingr: [['Spaghetti', 280, 'g', 'd'], ['Vongole veraci (fresche o surgelate)', 800, 'g', 'c'], ['Pomodorini', 150, 'g', 'v'], ['Prezzemolo', 1, 'mazzetto', 'v'], ['Finocchi', 2, 'pz', 'v']],
+    dispensa: 'olio, sale, aglio, peperoncino (facoltativo)',
+    passi: [
+      'Lava le vongole fresche in acqua e sale per 30 minuti, poi sciacquale. Se sono surgelate, scongelale.',
+      'In una padella larga scalda olio e aglio, aggiungi le vongole e i pomodorini a metà, copri e cuoci 5 minuti finché si aprono.',
+      'Lessa gli spaghetti molto al dente e finisci la cottura in padella con un po\' d\'acqua di cottura.',
+      'Spolvera di prezzemolo e servi con finocchi crudi a spicchi.'
+    ],
+    nota: 'Per la bimba sgancia alcune vongole dal guscio: si mangiano più facilmente e senza rischi.'
+  },
+
+  'piselli-seppie': {
+    nome: 'Seppie con piselli e polenta', emoji: '🦑', tempo: 50, costo: 2, prot: ['mare'],
+    macro: { p: 'Seppie', c: 'Polenta', v: 'Piselli e pomodoro' },
+    ingr: [['Seppie pulite surgelate', 500, 'g', 's'], ['Piselli surgelati', 300, 'g', 's'], ['Passata di pomodoro', 200, 'g', 'd'], ['Polenta istantanea', 200, 'g', 'd'], ['Prezzemolo', 1, 'mazzetto', 'v']],
+    dispensa: 'olio, sale, pepe, cipolla',
+    passi: [
+      'Scongela le seppie, tagliale a strisce e lessale 1 minuto per eliminare l\'acqua in eccesso.',
+      'Soffriggi la cipolla tritata in olio, aggiungi le seppie e cuoci 5 minuti.',
+      'Unisci la passata e 1 bicchiere d\'acqua, copri e cuoci 20 minuti; aggiungi i piselli e cuoci altri 15 minuti.',
+      'Prepara la polenta istantanea (5 minuti) e servila con le seppie e il prezzemolo tritato.'
+    ],
+    nota: 'Si può servire anche con pane tostato al posto della polenta.'
+  },
+
   'arista-maiale': {
-    nome: 'Arista di maiale al forno con patate e carote', emoji: '🍖', tempo: 80, costo: 2, prot: ['rossa'],
+    nome: 'Arista di maiale al forno con patate e carote', emoji: '🍖', tempo: 80, costo: 2, prot: ['suino'],
     macro: { p: 'Maiale', c: 'Patate', v: 'Carote e insalata' },
     ingr: [['Arista o lonza di maiale', 600, 'g', 'c'], ['Patate', 700, 'g', 'v'], ['Carote', 300, 'g', 'v'], ['Rosmarino', 1, 'mazzetto', 'v'], ['Insalata a foglie', 150, 'g', 'v']],
     dispensa: 'olio, sale, pepe, aglio',
@@ -423,12 +509,12 @@ const SETTIMANE = [
   {
     nome: 'Settimana 1',
     giorni: [
-      { cena: 'pomodoro-ricotta' },
       { cena: 'pollo-limone' },
+      { cena: 'bistecche-maiale' },
       { cena: 'zuppa-lenticchie' },
       { cena: 'merluzzo-couscous' },
       { cena: 'zucchine-tonno' },
-      { pranzo: 'carbonara', cena: 'pizza' },
+      { pranzo: 'risotto-zucca', cena: 'pizza' },
       { pranzo: 'lasagne', cena: 'frittata-zucchine' }
     ]
   },
@@ -440,19 +526,19 @@ const SETTIMANE = [
       { cena: 'gnocchi' },
       { cena: 'platessa-impanata' },
       { cena: 'pasta-legumi' },
-      { pranzo: 'broccoli-salsiccia', cena: 'cotolette-tacchino' },
-      { pranzo: 'pollo-arrosto', cena: 'vellutata-zucca' }
+      { pranzo: 'risotto-salsiccia', cena: 'cotolette-tacchino' },
+      { pranzo: 'pollo-arrosto', cena: 'spaghetti-vongole' }
     ]
   },
   {
     nome: 'Settimana 3',
     giorni: [
-      { cena: 'piadine' },
+      { cena: 'broccoli-salsiccia' },
       { cena: 'pollo-yogurt' },
       { cena: 'torta-salata' },
       { cena: 'salmone-riso' },
-      { cena: 'uova-pomodoro' },
-      { pranzo: 'pasta-forno', cena: 'pizza' },
+      { cena: 'piadine' },
+      { pranzo: 'risotto-pescatora', cena: 'pizza' },
       { pranzo: 'spezzatino-polenta', cena: 'minestrone' }
     ]
   },
@@ -463,9 +549,9 @@ const SETTIMANE = [
       { cena: 'tacchino-piselli' },
       { cena: 'pasta-legumi' },
       { cena: 'merluzzo-couscous' },
-      { cena: 'piadine' },
-      { pranzo: 'carbonara', cena: 'platessa-impanata' },
-      { pranzo: 'arista-maiale', cena: 'torta-salata' }
+      { cena: 'uova-pomodoro' },
+      { pranzo: 'piselli-seppie', cena: 'carbonara' },
+      { pranzo: 'arista-maiale', cena: 'risotto-funghi' }
     ]
   }
 ];
