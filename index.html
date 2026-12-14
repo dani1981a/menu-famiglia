@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2f6f4e">
+  <meta name="description" content="Menu mensile equilibrato per la famiglia: cene in settimana, pranzi e cene nel weekend, con ricette e lista della spesa.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <title>Menu di famiglia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <h1>Menu di famiglia</h1>
+      <p class="sub">Cene in settimana, weekend completo</p>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Sezioni">
+      <button role="tab" id="tab-menu" aria-controls="view-menu" aria-selected="true" data-view="menu">Menu</button>
+      <button role="tab" id="tab-spesa" aria-controls="view-spesa" aria-selected="false" data-view="spesa" tabindex="-1">Spesa</button>
+      <button role="tab" id="tab-info" aria-controls="view-info" aria-selected="false" data-view="info" tabindex="-1">Info</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="weeks" id="weeks" role="group" aria-label="Scegli la settimana"></div>
+
+    <section id="view-menu" role="tabpanel" aria-labelledby="tab-menu">
+      <div id="balance" class="balance"></div>
+      <div id="days"></div>
+    </section>
+
+    <section id="view-spesa" role="tabpanel" aria-labelledby="tab-spesa" hidden>
+      <div class="shop-head">
+        <h2 id="shop-title">Lista della spesa</h2>
+        <p id="shop-note" class="muted"></p>
+        <div class="shop-actions">
+          <button type="button" class="btn" id="btn-copy">Copia o condividi</button>
+          <button type="button" class="btn btn-ghost" id="btn-reset">Azzera spunte</button>
+        </div>
+        <p id="shop-status" class="muted" role="status" aria-live="polite"></p>
+      </div>
+      <div id="shop-list"></div>
+    </section>
+
+    <section id="view-info" role="tabpanel" aria-labelledby="tab-info" hidden>
+      <div class="card">
+        <h2>Come è pensato il menu</h2>
+        <ul class="plain">
+          <li><strong>Un piatto, tre gruppi.</strong> Ogni pasto ha una fonte di proteine (P), una di carboidrati (C) e verdure o frutta (V).</li>
+          <li><strong>Pochi minuti, pochi fornelli.</strong> Le cene in settimana si fanno in 10-35 minuti. I piatti più lunghi sono nel weekend.</li>
+          <li><strong>Spesa leggera.</strong> Si usano poche materie prime di base (passata, patate, uova, legumi, pasta, verdure di stagione) e ogni ingrediente compare più volte nel mese.</li>
+          <li><strong>Un mese in 4 settimane.</strong> Poi si ricomincia: ripetere le ricette riduce sprechi e costi.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Settimana tipo</h2>
+        <ul class="plain">
+          <li>Pesce 2 volte (fresco, surgelato o tonno in scatola)</li>
+          <li>Legumi 1-2 volte, anche come piatto unico</li>
+          <li>Carni bianche 1-2 volte, carne rossa al massimo 1-2 volte</li>
+          <li>Uova 1-2 volte, formaggi e salumi con moderazione</li>
+          <li>Verdura a ogni pasto, frutta fresca di stagione come dessert</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Per la bimba di 7 anni</h2>
+        <ul class="plain">
+          <li>Le quantità degli ingredienti sono calcolate per 3 persone: la bimba mangia circa 2/3 di una porzione da adulto.</li>
+          <li>Colazione e merenda completano la giornata: latte o yogurt, frutta, pane o cereali integrali, ogni tanto frutta secca.</li>
+          <li>Al pranzo fuori casa (scuola o mensa) i pasti di questo menu servono a compensare: cena con verdure e legumi in più.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Risparmio</h2>
+        <ul class="plain">
+          <li>Il simbolo € nella scheda indica il costo relativo: <span class="cost">€</span> economico, <span class="cost">€€</span> medio, <span class="cost">€€€</span> più caro.</li>
+          <li>Pesce e verdure surgelati sono ottimi, costano meno e non si sprecano.</li>
+          <li>Compra la sera o il weekend per la settimana: la lista della spesa si crea da sola dal tab "Spesa".</li>
+          <li>Cucina doppio e congela una porzione (polpette, vellutate, ragù, pasta e legumi).</li>
+        </ul>
+        <p class="muted small">Dispensa di base data per presente: <span id="dispensa-base"></span>.</p>
+      </div>
+
+      <div class="card">
+        <h2>Inizio del ciclo</h2>
+        <p class="muted">Il menu parte dalla "Settimana 1" nel giorno scelto e si ripete ogni 4 settimane. L'app apre da sola la settimana corrente.</p>
+        <label class="field" for="start-date">La Settimana 1 inizia il (lunedì)</label>
+        <input type="date" id="start-date">
+        <p class="muted small">Il menu è una proposta generale: non sostituisce il parere del pediatra o di un nutrizionista, in caso di allergie, intolleranze o esigenze particolari.</p>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="recipe" aria-labelledby="r-title">
+    <article class="sheet">
+      <header class="sheet-head">
+        <div>
+          <p class="r-kicker" id="r-kicker"></p>
+          <h2 id="r-title"></h2>
+        </div>
+        <button type="button" class="close" id="r-close" aria-label="Chiudi la ricetta">×</button>
+      </header>
+      <div class="sheet-body">
+        <div class="meta" id="r-meta"></div>
+        <div class="macro" id="r-macro"></div>
+        <h3>Ingredienti <span class="muted">per 3 persone</span></h3>
+        <ul class="ingr" id="r-ingr"></ul>
+        <p class="muted small" id="r-dispensa"></p>
+        <h3>Preparazione</h3>
+        <ol class="steps" id="r-steps"></ol>
+        <p class="tip" id="r-nota"></p>
+      </div>
+    </article>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

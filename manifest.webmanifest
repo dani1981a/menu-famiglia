@@ -1,0 +1,14 @@
+{
+  "name": "Menu di famiglia",
+  "short_name": "Menu",
+  "description": "Menu mensile equilibrato con ricette e lista della spesa",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "it",
+  "background_color": "#faf6ee",
+  "theme_color": "#2f6f4e",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
