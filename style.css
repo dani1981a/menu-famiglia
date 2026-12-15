@@ -902,3 +902,34 @@ input[type="date"] {
 @media (min-width: 700px) {
   .lang { position: static; order: 2; flex: none; }
 }
+
+/* ---------- pulsante installa app ---------- */
+.install {
+  position: absolute;
+  top: calc(10px + env(safe-area-inset-top));
+  right: 108px;
+  z-index: 2;
+  min-height: 40px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, .8);
+  background: #fff;
+  color: var(--brand);
+  font: inherit;
+  font-weight: 800;
+  font-size: .85rem;
+  cursor: pointer;
+}
+.install[hidden] { display: none; }
+.install:active { filter: brightness(.92); }
+.help { max-width: min(92vw, 420px); border: 0; border-radius: 20px; padding: 20px; background: var(--surface); color: var(--ink, inherit); box-shadow: 0 20px 60px rgba(0, 0, 0, .35); }
+.help::backdrop { background: rgba(0, 0, 0, .45); }
+.help h2 { margin-bottom: 8px; }
+.help p { margin: 0 0 16px; line-height: 1.5; }
+@media (max-width: 699px) {
+  .install { position: static; display: block; margin: -8px 20px 16px; }
+  .top h1 { padding-right: 88px; }
+}
+@media (min-width: 700px) {
+  .install { position: static; order: 1; flex: none; }
+}

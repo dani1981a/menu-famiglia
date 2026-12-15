@@ -677,6 +677,7 @@
     b.textContent = '🌐 ' + t('lang_btn');
     b.setAttribute('aria-label', t('lang_aria'));
     applyInfo();
+    if (typeof refreshInstall === 'function') refreshInstall();
     if (LANG === 'ro') loadRO();
   }
 
@@ -688,6 +689,48 @@
     renderAll();
   });
 
+  /* ---------- installa app ---------- */
+  var deferredInstall = null;
+  var installBtn = $('install');
+  var ihDlg = $('install-help');
+  function isStandalone() {
+    return (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+  }
+  function refreshInstall() {
+    installBtn.textContent = t('inst_btn');
+    installBtn.hidden = isStandalone();
+  }
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    deferredInstall = e;
+  });
+  window.addEventListener('appinstalled', function () {
+    deferredInstall = null;
+    installBtn.hidden = true;
+    $('live').textContent = t('inst_ok');
+  });
+  installBtn.addEventListener('click', function () {
+    if (deferredInstall) {
+      var p = deferredInstall;
+      deferredInstall = null;
+      p.prompt();
+      return;
+    }
+    var ua = navigator.userAgent || '';
+    var ios = /iPad|iPhone|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    var android = /Android/.test(ua);
+    $('ih-title').textContent = t('inst_title');
+    $('ih-body').textContent = ios ? t('inst_ios') : android ? t('inst_android') : t('inst_desktop');
+    $('ih-close').textContent = t('inst_close');
+    ihDlg.showModal();
+  });
+  $('ih-close').addEventListener('click', function () { ihDlg.close(); });
+  ihDlg.addEventListener('click', function (e) { if (e.target === ihDlg) ihDlg.close(); });
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    navigator.serviceWorker.register('sw.js').catch(function () { /* senza service worker resta l'aggiunta manuale */ });
+  }
+
   applyLang();
+  refreshInstall();
   renderAll();
 })();

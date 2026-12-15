@@ -10,7 +10,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <title>Menu di famiglia</title>
-  <link rel="stylesheet" href="style.css?v=20261216a">
+  <link rel="stylesheet" href="style.css?v=20261216c">
 </head>
 <body>
   <header class="top">
@@ -18,6 +18,7 @@
       <h1 data-i18n="title">Menu di famiglia</h1>
       <p class="sub" data-i18n="sub">Cene in settimana, weekend completo</p>
     </div>
+    <button type="button" class="install" id="install" hidden>⬇ Installa app</button>
     <button type="button" class="lang" id="lang" aria-label="Cambia lingua: rumeno">🌐 RO</button>
     <nav class="tabs" role="tablist" aria-label="Sezioni" data-i18n-aria="aria_tabs">
       <button role="tab" id="tab-menu" aria-controls="view-menu" aria-selected="true" data-view="menu" data-i18n="tab_menu">Menu</button>
@@ -107,6 +108,12 @@
     </section>
   </main>
 
+  <dialog id="install-help" class="help" aria-labelledby="ih-title">
+    <h2 id="ih-title"></h2>
+    <p id="ih-body"></p>
+    <button type="button" class="btn" id="ih-close"></button>
+  </dialog>
+
   <dialog id="recipe" aria-labelledby="r-title">
     <article class="sheet">
       <header class="sheet-head">
@@ -135,11 +142,11 @@
     </article>
   </dialog>
 
-  <script>window.ASSET_V="20261216a";</script>
-  <script src="data.js?v=20261216a"></script>
-  <script src="extra.js?v=20261216a"></script>
-  <script src="i18n.js?v=20261216a"></script>
-  <script src="prezzi.js?v=20261216a"></script>
-  <script src="app.js?v=20261216a"></script>
+  <script>window.ASSET_V="20261216c";</script>
+  <script src="data.js?v=20261216c"></script>
+  <script src="extra.js?v=20261216c"></script>
+  <script src="i18n.js?v=20261216c"></script>
+  <script src="prezzi.js?v=20261216c"></script>
+  <script src="app.js?v=20261216c"></script>
 </body>
 </html>
