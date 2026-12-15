@@ -10,25 +10,26 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <title>Menu di famiglia</title>
-  <link rel="stylesheet" href="style.css?v=20261215d">
+  <link rel="stylesheet" href="style.css?v=20261216a">
 </head>
 <body>
   <header class="top">
     <div class="top-inner">
-      <h1>Menu di famiglia</h1>
-      <p class="sub">Cene in settimana, weekend completo</p>
+      <h1 data-i18n="title">Menu di famiglia</h1>
+      <p class="sub" data-i18n="sub">Cene in settimana, weekend completo</p>
     </div>
-    <nav class="tabs" role="tablist" aria-label="Sezioni">
-      <button role="tab" id="tab-menu" aria-controls="view-menu" aria-selected="true" data-view="menu">Menu</button>
-      <button role="tab" id="tab-spesa" aria-controls="view-spesa" aria-selected="false" data-view="spesa" tabindex="-1">Spesa</button>
-      <button role="tab" id="tab-info" aria-controls="view-info" aria-selected="false" data-view="info" tabindex="-1">Info</button>
+    <button type="button" class="lang" id="lang" aria-label="Cambia lingua: rumeno">🌐 RO</button>
+    <nav class="tabs" role="tablist" aria-label="Sezioni" data-i18n-aria="aria_tabs">
+      <button role="tab" id="tab-menu" aria-controls="view-menu" aria-selected="true" data-view="menu" data-i18n="tab_menu">Menu</button>
+      <button role="tab" id="tab-spesa" aria-controls="view-spesa" aria-selected="false" data-view="spesa" tabindex="-1" data-i18n="tab_spesa">Spesa</button>
+      <button role="tab" id="tab-info" aria-controls="view-info" aria-selected="false" data-view="info" tabindex="-1" data-i18n="tab_info">Info</button>
     </nav>
   </header>
 
   <p id="live" class="sr" role="status" aria-live="polite"></p>
   <main>
-    <div class="cycle" id="cycle" role="group" aria-label="Scegli il mese"></div>
-    <div class="weeks" id="weeks" role="group" aria-label="Scegli la settimana"></div>
+    <div class="cycle" id="cycle" role="group" aria-label="Scegli il mese" data-i18n-aria="aria_month"></div>
+    <div class="weeks" id="weeks" role="group" aria-label="Scegli la settimana" data-i18n-aria="aria_week"></div>
 
     <section id="view-menu" role="tabpanel" aria-labelledby="tab-menu">
       <div id="balance" class="balance"></div>
@@ -39,10 +40,11 @@
     <section id="view-spesa" role="tabpanel" aria-labelledby="tab-spesa" hidden>
       <div class="shop-head">
         <h2 id="shop-title">Lista della spesa</h2>
+        <div id="shop-total" class="shop-total"></div>
         <p id="shop-note" class="muted"></p>
         <div class="shop-actions">
-          <button type="button" class="btn" id="btn-copy">Copia o condividi</button>
-          <button type="button" class="btn btn-ghost" id="btn-reset">Azzera spunte</button>
+          <button type="button" class="btn" id="btn-copy" data-i18n="btn_copy">Copia o condividi</button>
+          <button type="button" class="btn btn-ghost" id="btn-reset" data-i18n="btn_reset">Azzera spunte</button>
         </div>
         <p id="shop-status" class="muted" role="status" aria-live="polite"></p>
       </div>
@@ -91,6 +93,7 @@
           <li>Il simbolo € nella scheda indica il costo relativo: <span class="cost">€</span> economico, <span class="cost">€€</span> medio, <span class="cost">€€€</span> più caro.</li>
           <li>Pesce e verdure surgelati sono ottimi, costano meno e non si sprecano.</li>
           <li>Compra la sera o il weekend per la settimana: la lista della spesa si crea da sola dal tab "Spesa".</li>
+          <li><strong>Costo stimato.</strong> Nel tab "Spesa" e nella scheda di ogni ricetta trovi una stima in euro, calcolata con prezzi medi dei supermercati italiani. È indicativa: i prezzi cambiano da negozio a negozio, con le offerte e con la stagione, e non include i prodotti di dispensa di base.</li>
           <li>Cucina doppio e congela una porzione (polpette, vellutate, ragù, pasta e legumi).</li>
         </ul>
         <p class="muted small">Dispensa di base data per presente: <span id="dispensa-base"></span>.</p>
@@ -111,7 +114,7 @@
           <p class="r-kicker" id="r-kicker"></p>
           <h2 id="r-title"></h2>
         </div>
-        <button type="button" class="close" id="r-close" aria-label="Chiudi la ricetta">×</button>
+        <button type="button" class="close" id="r-close" aria-label="Chiudi la ricetta" data-i18n-aria="close_recipe">×</button>
       </header>
       <div class="sheet-body">
         <figure class="fig" id="r-fig" hidden>
@@ -120,10 +123,10 @@
         </figure>
         <div class="meta" id="r-meta"></div>
         <div class="macro" id="r-macro"></div>
-        <h3>Ingredienti <span class="muted">per 3 persone</span></h3>
+        <h3><span data-i18n="ing_h">Ingredienti</span> <span class="muted" data-i18n="per3">per 3 persone</span></h3>
         <ul class="ingr" id="r-ingr"></ul>
         <p class="muted small" id="r-dispensa"></p>
-        <h3>Preparazione</h3>
+        <h3 data-i18n="prep">Preparazione</h3>
         <ol class="steps" id="r-steps"></ol>
         <p class="tip" id="r-nota"></p>
         <p class="muted small" id="r-var"></p>
@@ -132,8 +135,11 @@
     </article>
   </dialog>
 
-  <script src="data.js?v=20261215d"></script>
-  <script src="extra.js?v=20261215d"></script>
-  <script src="app.js?v=20261215d"></script>
+  <script>window.ASSET_V="20261216a";</script>
+  <script src="data.js?v=20261216a"></script>
+  <script src="extra.js?v=20261216a"></script>
+  <script src="i18n.js?v=20261216a"></script>
+  <script src="prezzi.js?v=20261216a"></script>
+  <script src="app.js?v=20261216a"></script>
 </body>
 </html>

@@ -35,6 +35,36 @@
     try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* modalità privata */ }
   }
 
+  /* ---------- lingua ---------- */
+  var LANG = load('menu.lang', 'it');
+  if (LANG !== 'ro') LANG = 'it';
+  function t(k) { var v = I18N[LANG][k]; return v != null ? v : I18N.it[k]; }
+  function RO() { return LANG === 'ro' && window.RO_DATA ? window.RO_DATA : null; }
+  function rTxt(id, field, fallback, extra) {
+    var R = RO();
+    var o = R && (extra ? R.x : R.r)[id];
+    return o && o[field] != null ? o[field] : fallback;
+  }
+  function ingName(n) { var R = RO(); return (R && R.ing[n]) || n; }
+  function monthName(m) { return t('mesi')[m - 1]; }
+  function dayName(i) { return t('giorni')[i]; }
+  function recName(id) { return rTxt(id, 'nome', RICETTE[id].nome); }
+  function cap(x) { return x.charAt(0).toUpperCase() + x.slice(1); }
+
+  /* ---------- costi stimati ---------- */
+  function itemCost(name, q, u) {
+    var p = typeof PREZZI !== 'undefined' ? PREZZI[name + '|' + u] : null;
+    if (p == null) return 0;
+    return (u === 'g' || u === 'ml') ? q / 1000 * p : q * p;
+  }
+  function recipeCost(r) {
+    return r.ingr.reduce(function (a, i) { return a + itemCost(i[0], i[1], i[2]); }, 0);
+  }
+  function eur(n, step) {
+    var v = step ? Math.round(n / step) * step : n;
+    return new Intl.NumberFormat(t('locale'), { minimumFractionDigits: 0, maximumFractionDigits: step && step < 1 ? 1 : 0 }).format(v) + '\u00a0€';
+  }
+
   function toISO(d) {
     var m = String(d.getMonth() + 1).padStart(2, '0');
     var g = String(d.getDate()).padStart(2, '0');
@@ -52,7 +82,7 @@
   }
   function diffDays(a, b) { return Math.round((startOfDay(a) - startOfDay(b)) / DAY_MS); }
   function fmtShort(d) {
-    return d.toLocaleDateString('it-IT', { day: 'numeric', month: 'short' });
+    return d.toLocaleDateString(t('locale'), { day: 'numeric', month: 'short' });
   }
 
   /* ---------- stato ---------- */
@@ -88,13 +118,15 @@
 
   // menu del mese; se quello del mese esatto non è ancora pronto si usa il più recente disponibile
   function menuFor(m) {
-    if (MENU_MESI[m]) return { menu: MENU_MESI[m], esatto: true };
+    if (MENU_MESI[m]) return { menu: MENU_MESI[m], esatto: true, mk: m };
     for (var k = 1; k < 12; k++) {
       var p = ((m - 1 - k + 12) % 12) + 1;
-      if (MENU_MESI[p]) return { menu: MENU_MESI[p], esatto: false };
+      if (MENU_MESI[p]) return { menu: MENU_MESI[p], esatto: false, mk: p };
     }
   }
   function menu() { return menuFor(state.m).menu; }
+  function menuName(mk) { return LANG === 'ro' ? t('menu_of') + monthName(mk) : MENU_MESI[mk].nome; }
+  function weekName(i) { return W(i).nome.replace('Settimana', t('settimana')); }
   function W(i) { return menu().settimane[i % 4]; }
 
   function shiftMonth(n) {
@@ -110,21 +142,22 @@
     var box = $('cycle');
     box.textContent = '';
     var dm = monthDelta();
-    var title = dm === 0 ? 'Questo mese' : dm === 1 ? 'Mese successivo' : dm === -1 ? 'Mese precedente' : '';
+    var title = dm === 0 ? t('this_month') : dm === 1 ? t('next_month') : dm === -1 ? t('prev_month') : '';
     var info = menuFor(state.m);
-    var name = MESI[state.m - 1].charAt(0).toUpperCase() + MESI[state.m - 1].slice(1) + ' ' + state.y;
-    box.appendChild(el('button', { type: 'button', class: 'cyc', 'aria-label': 'Mese precedente', onclick: function () { shiftMonth(-1); } }, ['‹']));
+    var name = cap(monthName(state.m)) + ' ' + state.y;
+    box.appendChild(el('button', { type: 'button', class: 'cyc', 'aria-label': t('prev_month'), onclick: function () { shiftMonth(-1); } }, ['‹']));
     box.appendChild(el('div', { class: 'cyc-t' }, [
       el('b', { text: name }),
-      el('span', { text: info.esatto ? (title ? title + ' · ' : '') + info.menu.nome : 'Menu di ' + MESI[state.m - 1] + ' in preparazione: mostro ' + info.menu.nome.toLowerCase() })
+      el('span', { text: info.esatto ? (title ? title + ' · ' : '') + menuName(info.mk) : (LANG === 'ro' ? cap(menuName(state.m)) + t('in_prep') + menuName(info.mk).toLowerCase() : 'Menu di ' + monthName(state.m) + t('in_prep') + menuName(info.mk).toLowerCase()) })
     ]));
-    box.appendChild(el('button', { type: 'button', class: 'cyc', 'aria-label': 'Mese successivo', onclick: function () { shiftMonth(1); } }, ['›']));
+    box.appendChild(el('button', { type: 'button', class: 'cyc', 'aria-label': t('next_month'), onclick: function () { shiftMonth(1); } }, ['›']));
   }
 
   /* ---------- stagione, frutta, antipasti ---------- */
   function monthOf(date) { return date.getMonth() + 1; }
   function dayNum(date) { return Math.floor(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / DAY_MS); }
 
+  function fruitName(date) { return ingName(fruitOf(date)); }
   function fruitOf(date) {
     var list = STAGIONE[monthOf(date)].frutta;
     return list[dayNum(date) % list.length];
@@ -148,9 +181,9 @@
     var m = state.m;
     var s = STAGIONE[m];
     box.textContent = '';
-    box.appendChild(el('summary', { text: 'Di stagione a ' + MESI[m - 1] }));
-    box.appendChild(el('p', {}, [el('strong', { text: 'Frutta: ' }), s.frutta.join(', ').toLowerCase() + '.']));
-    box.appendChild(el('p', {}, [el('strong', { text: 'Verdura: ' }), s.verdura.join(', ') + '.']));
+    box.appendChild(el('summary', { text: t('in_season') + monthName(m) }));
+    box.appendChild(el('p', {}, [el('strong', { text: t('fruit_l') }), s.frutta.map(ingName).join(', ').toLowerCase() + '.']));
+    box.appendChild(el('p', {}, [el('strong', { text: t('veg_l') }), s.verdura.map(ingName).join(', ').toLowerCase() + '.']));
   }
 
   /* ---------- rendering: settimane ---------- */
@@ -166,9 +199,9 @@
       var b = el('button', {
         type: 'button',
         'aria-pressed': String(i === state.week),
-        'aria-label': 'Settimana ' + (i + 1) + ', dal ' + label + (i === now ? ' (questa settimana)' : ''),
+        'aria-label': t('week_aria') + (i + 1) + t('week_from') + label + (i === now ? t('week_now') : ''),
         onclick: function () { state.week = i; renderAll(); }
-      }, [el('b', { text: 'Sett. ' + (i + 1) }), el('span', { text: i === now ? 'Questa' : label })]);
+      }, [el('b', { text: t('sett_short') + (i + 1) }), el('span', { text: i === now ? t('this_week') : label })]);
       box.appendChild(b);
     });
   }
@@ -242,7 +275,7 @@
     renderAll();
     var btn = document.querySelector('[data-swap="' + idx + '-' + slot + '"]');
     if (btn) btn.focus();
-    $('live').textContent = (slot === 'pranzo' ? 'Pranzo' : 'Cena') + ' di ' + GIORNI[idx] + ': ' + RICETTE[next].nome;
+    $('live').textContent = (slot === 'pranzo' ? t('lunch') : t('dinner')) + t('live_of') + dayName(idx) + ': ' + recName(next);
   }
 
   function renderBalance() {
@@ -252,17 +285,23 @@
     });
     var box = $('balance');
     box.textContent = '';
-    box.appendChild(el('h2', { text: 'Equilibrio della settimana' }));
+    box.appendChild(el('h2', { text: t('balance_h') }));
     var chips = el('div', { class: 'chips' });
     Object.keys(PROTEINE).forEach(function (k) {
       var n = counts[k] || 0;
       if (!n) return;
-      var p = PROTEINE[k];
-      chips.appendChild(el('span', { class: 'chip', title: 'Indicativo: ' + p.obiettivo }, [
-        p.emoji + ' ' + p.label + ' ', el('b', { text: String(n) })
+      var p = t('prot')[k];
+      chips.appendChild(el('span', { class: 'chip', title: p.obiettivo }, [
+        PROTEINE[k].emoji + ' ' + p.label + ' ', el('b', { text: String(n) })
       ]));
     });
     box.appendChild(chips);
+    var wc = weekCost(state.week);
+    box.appendChild(el('p', { class: 'balance-cost' }, [
+      el('span', { 'aria-hidden': 'true', text: '🛒 ' }),
+      el('strong', { text: t('cost_week') + ': ≈ ' + eur(wc) }),
+      ' · ≈ ' + eur(wc / 3) + ' ' + t('cost_pp')
+    ]));
   }
 
   /* ---------- rendering: giorni ---------- */
@@ -294,9 +333,9 @@
     }, [
       thumb(r),
       el('span', {}, [
-        el('span', { class: 'label l-' + slot, text: label + (changed ? ' · cambiato' : '') }),
-        el('span', { class: 'name', text: r.nome }),
-        el('span', { class: 'mini', text: r.tempo + ' min · ' + costString(r.costo) })
+        el('span', { class: 'label l-' + slot, text: label + (changed ? t('changed') : '') }),
+        el('span', { class: 'name', text: recName(id) }),
+        el('span', { class: 'mini', text: r.tempo + t('min') + ' · ' + costString(r.costo) })
       ]),
       el('span', { class: 'go', 'aria-hidden': 'true', text: '›' })
     ]);
@@ -306,16 +345,16 @@
       class: 'swap',
       'data-swap': idx + '-' + slot,
       disabled: !alt,
-      title: alt ? null : 'Non ci sono altri piatti equivalenti per questo pasto',
-      'aria-label': alt ? 'Cambia ' + label.toLowerCase() + ' di ' + GIORNI[idx] + ' con un piatto equivalente' : 'Nessun piatto equivalente disponibile',
+      title: alt ? null : t('swap_none'),
+      'aria-label': alt ? t('swap_aria_a') + label.toLowerCase() + t('swap_aria_b') + dayName(idx) + t('swap_aria_c') : t('swap_none_aria'),
       onclick: function () { swapMeal(week, idx, slot); }
-    }, [el('span', { 'aria-hidden': 'true', text: '⇄' }), el('span', { class: 'swap-t', 'aria-hidden': 'true', text: 'Cambia' })]);
+    }, [el('span', { 'aria-hidden': 'true', text: '⇄' }), el('span', { class: 'swap-t', 'aria-hidden': 'true', text: t('swap') })]);
     return el('div', { class: 'meal-row' }, [main, swap]);
   }
 
   function extraRow(id) {
     var x = EXTRA[id];
-    var label = x.tipo === 'tagliere' ? 'Tagliere per iniziare' : 'Antipasto';
+    var label = x.tipo === 'tagliere' ? t('board') : t('starter');
     return el('div', { class: 'meal-row extra-row' }, [
       el('button', {
         type: 'button', class: 'meal meal-extra', 'aria-haspopup': 'dialog',
@@ -324,8 +363,8 @@
         el('span', { class: 'emoji', 'aria-hidden': 'true', text: x.emoji }),
         el('span', {}, [
           el('span', { class: 'label', text: label }),
-          el('span', { class: 'name', text: x.nome }),
-          el('span', { class: 'mini', text: x.tempo + ' min · ' + costString(x.costo) })
+          el('span', { class: 'name', text: rTxt(id, 'nome', x.nome, true) }),
+          el('span', { class: 'mini', text: x.tempo + t('min') + ' · ' + costString(x.costo) })
         ]),
         el('span', { class: 'go', 'aria-hidden': 'true', text: '›' })
       ])
@@ -339,20 +378,20 @@
     W(state.week).giorni.forEach(function (g, idx) {
       var date = addDays(ws, idx);
       var isToday = diffDays(date, today) === 0;
-      var title = el('h2', { text: GIORNI[idx] });
-      if (isToday) title.appendChild(el('span', { class: 'badge-today', text: 'Oggi' }));
+      var title = el('h2', { text: dayName(idx) });
+      if (isToday) title.appendChild(el('span', { class: 'badge-today', text: t('today') }));
       var day = el('article', { class: 'day' + (isToday ? ' today' : '') }, [
         el('div', { class: 'day-head' }, [title, el('span', { class: 'date', text: fmtShort(date) })])
       ]);
       var xid = extraOf(date, idx);
       if (xid && idx === 6) day.appendChild(extraRow(xid));
-      if (g.pranzo) day.appendChild(mealButton('Pranzo', state.week, idx, 'pranzo'));
+      if (g.pranzo) day.appendChild(mealButton(t('lunch'), state.week, idx, 'pranzo'));
       if (xid && idx === 5) day.appendChild(extraRow(xid));
-      if (g.cena) day.appendChild(mealButton('Cena', state.week, idx, 'cena'));
+      if (g.cena) day.appendChild(mealButton(t('dinner'), state.week, idx, 'cena'));
       day.appendChild(el('p', { class: 'fruit' }, [
         el('span', { 'aria-hidden': 'true', text: '🍎 ' }),
-        el('strong', { text: 'Frutta di stagione: ' }),
-        fruitOf(date).toLowerCase()
+        el('strong', { text: t('fruit_day') }),
+        fruitName(date).toLowerCase()
       ]));
       box.appendChild(day);
     });
@@ -363,31 +402,38 @@
   var lastFocus = null;
 
   function formatQty(q, u) {
-    if (u === 'g' && q >= 1000) return (q / 1000).toLocaleString('it-IT', { maximumFractionDigits: 2 }) + ' kg';
-    if (u === 'ml' && q >= 1000) return (q / 1000).toLocaleString('it-IT', { maximumFractionDigits: 2 }) + ' l';
+    var loc = t('locale');
+    if (u === 'g' && q >= 1000) return (q / 1000).toLocaleString(loc, { maximumFractionDigits: 2 }) + ' kg';
+    if (u === 'ml' && q >= 1000) return (q / 1000).toLocaleString(loc, { maximumFractionDigits: 2 }) + ' l';
     if (u === 'g' || u === 'ml') return (Math.round(q / 10) * 10) + ' ' + u;
     if (u === 'pz') return String(q);
-    return q + ' ' + u;
+    var un = t('units')[u];
+    return q + ' ' + (un != null ? un : u);
   }
 
   function openRecipe(id, label, isExtra) {
     var r = isExtra ? EXTRA[id] : RICETTE[id];
+    function tx(f) { return rTxt(id, f, r[f], isExtra); }
+    var R = RO();
+    var rr = R && (isExtra ? R.x : R.r)[id];
     lastFocus = document.activeElement;
     $('r-kicker').textContent = (r.emoji ? r.emoji + '  ' : '') + label;
-    $('r-title').textContent = r.nome;
+    $('r-title').textContent = tx('nome');
 
     var meta = $('r-meta');
     meta.textContent = '';
-    meta.appendChild(el('span', { class: 'chip', text: '⏱ ' + r.tempo + ' min' }));
-    meta.appendChild(el('span', { class: 'chip', title: 'Costo relativo' }, [el('span', { class: 'cost', text: costString(r.costo) })]));
+    meta.appendChild(el('span', { class: 'chip', text: '⏱ ' + r.tempo + t('min') }));
+    meta.appendChild(el('span', { class: 'chip', title: t('rel_cost') }, [el('span', { class: 'cost', text: costString(r.costo) })]));
+    var rc = recipeCost(r);
+    if (rc > 0) meta.appendChild(el('span', { class: 'chip chip-est', title: t('cost_recipe_note') }, ['≈ ' + eur(rc, 0.5)]));
     (r.prot || []).forEach(function (p) {
-      var info = PROTEINE[p];
-      meta.appendChild(el('span', { class: 'chip', text: info.emoji + ' ' + info.label }));
+      var info = t('prot')[p];
+      meta.appendChild(el('span', { class: 'chip', text: PROTEINE[p].emoji + ' ' + info.label }));
     });
 
     var macro = $('r-macro');
     macro.textContent = '';
-    (r.macro ? [['p', 'Proteine', r.macro.p], ['c', 'Carboidrati', r.macro.c], ['v', 'Vitamine e fibre', r.macro.v]] : []).forEach(function (m) {
+    (r.macro ? (function () { var mm = (rr && rr.macro) || r.macro; return [['p', t('p_prot'), mm.p], ['c', t('p_carb'), mm.c], ['v', t('p_veg'), mm.v]]; })() : []).forEach(function (m) {
       macro.appendChild(el('div', {}, [
         el('span', { class: 'dot ' + m[0], 'aria-hidden': 'true', text: m[0].toUpperCase() }),
         el('span', {}, [el('strong', { text: m[1] + ': ' }), m[2]])
@@ -397,15 +443,16 @@
     var ing = $('r-ingr');
     ing.textContent = '';
     r.ingr.forEach(function (i) {
-      ing.appendChild(el('li', {}, [el('span', { text: i[0] }), el('span', { text: formatQty(i[1], i[2]) })]));
+      ing.appendChild(el('li', {}, [el('span', { text: ingName(i[0]) }), el('span', { text: formatQty(i[1], i[2]) })]));
     });
-    $('r-dispensa').textContent = 'Dalla dispensa: ' + r.dispensa + '.';
+    $('r-dispensa').textContent = t('pantry') + tx('dispensa') + '.';
 
     var steps = $('r-steps');
     steps.textContent = '';
-    r.passi.forEach(function (p) { steps.appendChild(el('li', { text: p })); });
-    $('r-nota').textContent = r.nota;
-    $('r-var').textContent = r.varianti ? 'Variante: ' + r.varianti : '';
+    (rr && rr.passi && rr.passi.length === r.passi.length ? rr.passi : r.passi).forEach(function (p) { steps.appendChild(el('li', { text: p })); });
+    $('r-nota').textContent = tx('nota');
+    var vv = tx('varianti');
+    $('r-var').textContent = vv ? t('variant') + vv : '';
 
     var fig = $('r-fig');
     var cap = $('r-cap');
@@ -414,8 +461,8 @@
       var img = $('r-img');
       img.onerror = function () { fig.hidden = true; };
       img.src = r.foto.url;
-      img.alt = 'Foto indicativa: ' + r.nome;
-      cap.appendChild(document.createTextNode('Foto indicativa · '));
+      img.alt = t('photo_alt') + tx('nome');
+      cap.appendChild(document.createTextNode(t('photo')));
       cap.appendChild(el('a', { href: r.foto.pagina, target: '_blank', rel: 'noopener noreferrer', text: (r.foto.autore || 'Wikimedia Commons') + ', ' + r.foto.lic }));
       fig.hidden = false;
     } else {
@@ -425,7 +472,7 @@
     var fonte = $('r-fonte');
     fonte.textContent = '';
     if (r.fonte && /^https?:\/\//.test(r.fonte.url)) {
-      fonte.appendChild(document.createTextNode('Ricetta rielaborata dalla tradizione; riferimento: '));
+      fonte.appendChild(document.createTextNode(t('src')));
       fonte.appendChild(el('a', { href: r.fonte.url, target: '_blank', rel: 'noopener noreferrer', text: r.fonte.nome }));
       fonte.appendChild(document.createTextNode('.'));
     }
@@ -448,6 +495,7 @@
       var key = i[0] + '|' + i[2];
       if (!map[key]) map[key] = { nome: i[0], q: 0, u: i[2], rep: i[3], key: key };
       map[key].q += i[1];
+      map[key].cost = itemCost(i[0], map[key].q, i[2]);
     }
     weekMeals(week).forEach(function (id) { RICETTE[id].ingr.forEach(add); });
     // frutta di stagione di ogni giorno e antipasti/taglieri del weekend
@@ -463,9 +511,15 @@
       (groups[it.rep] = groups[it.rep] || []).push(it);
     });
     Object.keys(groups).forEach(function (g) {
-      groups[g].sort(function (a, b) { return a.nome.localeCompare(b.nome, 'it'); });
+      groups[g].sort(function (a, b) { return ingName(a.nome).localeCompare(ingName(b.nome), t('locale')); });
     });
     return groups;
+  }
+
+  function weekCost(week) {
+    var g = shoppingList(week), tot = 0;
+    Object.keys(g).forEach(function (k) { g[k].forEach(function (it) { tot += it.cost || 0; }); });
+    return tot;
   }
 
   function checkKey() { return toISO(weekStart(state.week)); }
@@ -487,8 +541,14 @@
 
   function renderShop() {
     var s = weekStart(state.week);
-    $('shop-title').textContent = 'Spesa · ' + W(state.week).nome;
-    $('shop-note').textContent = 'Dal ' + fmtShort(s) + ' al ' + fmtShort(addDays(s, 6)) + '. Quantità per 3 persone, già sommate. Spunta mentre compri.';
+    $('shop-title').textContent = t('shop_prefix') + weekName(state.week);
+    $('shop-note').textContent = t('shop_from') + fmtShort(s) + t('shop_to') + fmtShort(addDays(s, 6)) + t('shop_note');
+    var wc = weekCost(state.week);
+    var tot = $('shop-total');
+    tot.textContent = '';
+    tot.appendChild(el('span', { class: 'st-l', text: t('cost_week_long') }));
+    tot.appendChild(el('strong', { class: 'st-v', text: '≈ ' + eur(wc) }));
+    tot.appendChild(el('span', { class: 'st-s', text: '≈ ' + eur(wc / 3) + ' ' + t('cost_pp') + ' · ' + t('cost_note') }));
     var groups = shoppingList(state.week);
     var checks = getChecks();
     var box = $('shop-list');
@@ -496,7 +556,8 @@
     Object.keys(REPARTI).forEach(function (rep) {
       var items = groups[rep];
       if (!items) return;
-      var g = el('section', { class: 'group' }, [el('h3', { text: REPARTI[rep] })]);
+      var sub = items.reduce(function (a, it) { return a + (it.cost || 0); }, 0);
+      var g = el('section', { class: 'group' }, [el('h3', {}, [el('span', { text: t('reparti')[rep] }), el('span', { class: 'g-sub', text: '≈ ' + eur(sub) })])]);
       items.forEach(function (it, n) {
         var id = 'it-' + rep + '-' + n;
         var cb = el('input', { type: 'checkbox', id: id });
@@ -504,7 +565,7 @@
         cb.addEventListener('change', function () { setCheck(it.key, cb.checked); });
         g.appendChild(el('div', { class: 'item' }, [
           cb,
-          el('label', { for: id }, [el('span', { class: 'nm', text: it.nome })]),
+          el('label', { for: id }, [el('span', { class: 'nm', text: ingName(it.nome) })]),
           el('span', { class: 'qty', text: formatQty(it.q, it.u) })
         ]));
       });
@@ -515,11 +576,11 @@
 
   function shopText() {
     var groups = shoppingList(state.week);
-    var lines = ['Spesa ' + W(state.week).nome];
+    var lines = [t('shop_list_title') + weekName(state.week) + ' (≈ ' + eur(weekCost(state.week)) + ')'];
     Object.keys(REPARTI).forEach(function (rep) {
       if (!groups[rep]) return;
-      lines.push('', REPARTI[rep].toUpperCase());
-      groups[rep].forEach(function (it) { lines.push('- ' + it.nome + ': ' + formatQty(it.q, it.u)); });
+      lines.push('', t('reparti')[rep].toUpperCase());
+      groups[rep].forEach(function (it) { lines.push('- ' + ingName(it.nome) + ': ' + formatQty(it.q, it.u)); });
     });
     return lines.join('\n');
   }
@@ -527,10 +588,10 @@
   $('btn-copy').addEventListener('click', function () {
     var text = shopText();
     var status = $('shop-status');
-    function copied() { status.textContent = 'Lista copiata negli appunti.'; }
-    function failed() { status.textContent = 'Non riesco a copiare: tieni premuto sul testo della lista per selezionarlo.'; }
+    function copied() { status.textContent = t('copied'); }
+    function failed() { status.textContent = t('copy_fail'); }
     if (navigator.share) {
-      navigator.share({ title: 'Lista della spesa', text: text }).catch(function () { /* annullato */ });
+      navigator.share({ title: t('share_title'), text: text }).catch(function () { /* annullato */ });
     } else if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(copied, failed);
     } else {
@@ -543,7 +604,7 @@
     delete all[checkKey()];
     save(STORE_CHECKS, all);
     renderShop();
-    $('shop-status').textContent = 'Spunte azzerate.';
+    $('shop-status').textContent = t('reset_done');
   });
 
   /* ---------- tab ---------- */
@@ -574,7 +635,11 @@
   });
 
   /* ---------- info ---------- */
-  $('dispensa-base').textContent = DISPENSA_BASE;
+  var INFO_IT = $('view-info').innerHTML;
+  function applyInfo() {
+    $('view-info').innerHTML = LANG === 'ro' ? t('info_html') : INFO_IT;
+    $('dispensa-base').textContent = t('dispensa_base');
+  }
 
   /* ---------- avvio ---------- */
   var firstPaint = true;
@@ -591,5 +656,38 @@
     }
   }
 
+  /* ---------- cambio lingua ---------- */
+  var roLoading = false;
+  function loadRO() {
+    if (window.RO_DATA || roLoading) return;
+    roLoading = true;
+    var sc = document.createElement('script');
+    sc.src = 'ro-data.js?v=' + (window.ASSET_V || '1');
+    sc.onload = function () { roLoading = false; renderAll(); };
+    sc.onerror = function () { roLoading = false; };
+    document.head.appendChild(sc);
+  }
+
+  function applyLang() {
+    document.documentElement.lang = LANG;
+    document.title = t('title');
+    document.querySelectorAll('[data-i18n]').forEach(function (n) { n.textContent = t(n.getAttribute('data-i18n')); });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function (n) { n.setAttribute('aria-label', t(n.getAttribute('data-i18n-aria'))); });
+    var b = $('lang');
+    b.textContent = '🌐 ' + t('lang_btn');
+    b.setAttribute('aria-label', t('lang_aria'));
+    applyInfo();
+    if (LANG === 'ro') loadRO();
+  }
+
+  $('lang').addEventListener('click', function () {
+    LANG = LANG === 'ro' ? 'it' : 'ro';
+    save('menu.lang', LANG);
+    if (dlg.open) dlg.close();
+    applyLang();
+    renderAll();
+  });
+
+  applyLang();
   renderAll();
 })();
