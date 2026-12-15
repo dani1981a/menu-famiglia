@@ -3,12 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#2f6f4e">
+  <meta name="theme-color" content="#b3361a" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#36130a" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
   <meta name="description" content="Menu mensile equilibrato per la famiglia: cene in settimana, pranzi e cene nel weekend, con ricette e lista della spesa.">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <title>Menu di famiglia</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261215c">
 </head>
 <body>
   <header class="top">
@@ -95,10 +97,8 @@
       </div>
 
       <div class="card">
-        <h2>Inizio del ciclo</h2>
-        <p class="muted">Il menu parte dalla "Settimana 1" nel giorno scelto e si ripete ogni 4 settimane. L'app apre da sola la settimana corrente.</p>
-        <label class="field" for="start-date">La Settimana 1 inizia il (lunedì)</label>
-        <input type="date" id="start-date">
+        <h2>Aggiornamenti</h2>
+        <p class="muted">I menu sono uno per ogni mese di calendario, scelti in base alla stagione. Se aggiungi l'app alla schermata Home non devi reinstallarla per avere le novità: basta aprirla con la connessione attiva.</p>
         <p class="muted small">Il menu è una proposta generale: non sostituisce il parere del pediatra o di un nutrizionista, in caso di allergie, intolleranze o esigenze particolari.</p>
       </div>
     </section>
@@ -132,8 +132,8 @@
     </article>
   </dialog>
 
-  <script src="data.js"></script>
-  <script src="extra.js"></script>
-  <script src="app.js"></script>
+  <script src="data.js?v=20261215c"></script>
+  <script src="extra.js?v=20261215c"></script>
+  <script src="app.js?v=20261215c"></script>
 </body>
 </html>

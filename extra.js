@@ -1,11 +1,15 @@
 /* Stagionalità, frutta, antipasti e taglieri.
    mesi: elenco dei mesi (1 = gennaio) in cui il piatto è di stagione; null = tutto l'anno. */
 
-/* Menu mensili: il ciclo di 4 settimane cambia menu a ogni mese. Con un solo menu il ciclo si ripete.
-   Per aggiungere un menu nuovo basta aggiungere un oggetto { nome, settimane } a questo elenco. */
-const MENUS = [
-  { nome: 'Menu invernale 1', settimane: SETTIMANE }
-];
+/* Menu per mese di calendario (1 = gennaio): ogni menu ha 4 settimane. Una settimana appartiene al mese in cui
+   cade il suo giovedì; se un mese ha 5 settimane la quinta riprende la prima.
+   Dicembre usa le settimane del menu iniziale, ruotate in modo che la settimana del 14 dicembre sia la "Settimana 1".
+   I mesi senza menu proprio mostrano l'ultimo disponibile (con un avviso). */
+const MENU_MESI = {
+  12: { nome: 'Menu di dicembre', settimane: [SETTIMANE[2], SETTIMANE[3], SETTIMANE[0], SETTIMANE[1]] }
+};
+// menu dei mesi successivi (definiti in data.js)
+Object.keys(MENU_NUOVI).forEach(function (m) { MENU_MESI[m] = MENU_NUOVI[m]; });
 
 const MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
 
